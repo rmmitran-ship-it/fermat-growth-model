@@ -1258,6 +1258,9 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
 .wbcall{font-size:14px;color:var(--white);margin:10px 0 0;opacity:.9}
 .wbrev em{color:var(--ink);font-style:normal;font-size:12.5px}
 @media (max-width:860px){.cout{grid-template-columns:1fr 1fr}}
+.ctot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 8px}.ctot>div{background:var(--ink);color:var(--white);padding:14px 16px;display:flex;flex-direction:column;gap:2px}.ctot span{font-size:13px;opacity:.8}.ctot b{font-family:'Inter Tight';font-size:28px;font-weight:600;letter-spacing:-.02em}.ctot em{font-size:12.5px;font-style:normal;opacity:.8}
+.cxa{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--surface);padding:10px 14px;margin:0 0 12px;font-size:13.5px;color:var(--ink)}.cxa em{font-style:normal;color:var(--muted);font-size:12.5px}.cxa b{font-family:'Inter Tight';font-size:22px;min-width:18px;text-align:center}.cxb{width:32px;height:32px;border:1px solid var(--ink);background:var(--white);font-size:18px;cursor:pointer;color:var(--ink)}
+@media (max-width:860px){.ctot{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -2174,8 +2177,9 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-fliptog]')
   document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='rowB')tog(e.target);});})();
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cb]');if(!b)return;S.global.calcBudget=+b.dataset.cb;save();update();});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-abcflip]');if(!b)return;const k=b.dataset.abcflip;window.__abcSel=window.__abcSel===k?null:k;document.querySelectorAll('.abcc').forEach(c=>c.classList.toggle('sel',c.classList.contains(window.__abcSel||'_')));document.querySelectorAll('.abcf [data-abcflip]').forEach(x=>x.textContent=x.dataset.abcflip===window.__abcSel?'Hide the receipt ↑':'See the receipt ↓');const pd=document.getElementById('abcd');if(pd){pd.innerHTML=window.__abcSel?(window.__abcPanels||{})[window.__abcSel]||'':'';pd.style.display=window.__abcSel?'block':'none';if(window.__abcSel)pd.scrollIntoView({block:'nearest'});}});
-document.addEventListener('input',e=>{if(e.target.id!=='csl'||!window.__calcAt)return;const B=+e.target.value;window.__cB=B;const v=document.getElementById('cslv'),r=document.getElementById('cres');if(v)v.textContent=k$(B);if(r)r.innerHTML=window.__calcOut(window.__calcAt(B));});
+document.addEventListener('input',e=>{if(e.target.id!=='csl'||!window.__calcAt)return;const B=+e.target.value;window.__cB=B;const v=document.getElementById('cslv'),r=document.getElementById('cres');if(v)v.textContent=k$(B);if(r)r.innerHTML=window.__calcOut(window.__calcAt(B,window.__cXA||0));});
 document.addEventListener('input',e=>{if(e.target.id!=='rsl')return;const k=+e.target.value;window.__rk=k;const v=document.getElementById('rslv'),b=document.getElementById('rcptBody');if(window.__rcptA&&b)b.innerHTML=window.__rcptA(k);if(v){const t=b&&b.querySelector('tr.sub td.num');v.textContent=t?t.textContent:'';}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cxa]');if(!b||!window.__calcAt)return;const x=Math.max(0,Math.min(3,(window.__cXA||0)+(+b.dataset.cxa)));window.__cXA=x;const v=document.getElementById('cxav'),r=document.getElementById('cres');if(v)v.textContent=x;if(r)r.innerHTML=window.__calcOut(window.__calcAt(window.__cB||350000,x));});
 document.addEventListener('click',e=>{if(e.target.closest('[data-fixjump]'))setTimeout(()=>{const b=document.getElementById('abc');if(b)b.scrollIntoView({block:'start'});},60);});
 document.addEventListener('click',e=>{if(!e.target.closest('[data-pushreset]'))return;S.global.mktPush=0;save();update();});
 function runV(sc,v){const prev=HIRE;HIRE=v;try{return run(sc);}finally{HIRE=prev;}}
@@ -2571,7 +2575,7 @@ function renderAnswer(R){
      ['brG','brD','brM'].forEach(id=>{const x=document.getElementById(id);if(x)x.innerHTML=window.__bridgeHTML;});
      {const c=document.getElementById('rcCap');if(c)c.innerHTML=`<b>What closes in 2027</b> depends on sales capacity: ~${n0(s0.closes)} with today's team, ~${n0(gA.closes)} with the fixes and Plan A. <button class="linkbtn" data-go="model" data-scrollto="brM">See the bridge →</button>`;}}
     const hiresA={sdr:2*num(g.isCost)*1000*sdF,ae:num(g.aeHireCost)*1000*aeF,aeAdds:window.__aeAdd!=null?window.__aeAdd:Math.max(0,aeAddsA)},aBase=totalBudget('A')*1000;
-    const atK=k=>{const r=runMix(k),gx=goalPlanV(R,sc,{...FX,...ALL,fixNewQL:Math.max(0.01,r.leads),...QW(r)});gx.noSDR=goalPlanV(R,sc,{...FX,...HO,lvAE:true,lvAEfrom:2,fixNewQL:Math.max(0.01,r.leads),...QW(r)}).closes;return {r,gx,k};};
+    const atK=(k,xa)=>{xa=xa||0;const r=runMix(k),gx=goalPlanV(R,sc,{...FX,...ALL,fixNewQL:Math.max(0.01,r.leads),...QW(r),...(xa?{aesEU:num(g.aesEU)+xa}:{})});gx.noSDR=goalPlanV(R,sc,{...FX,...HO,lvAE:true,lvAEfrom:2,fixNewQL:Math.max(0.01,r.leads),...QW(r)}).closes;return {r,gx,k};};
     const REF={linkedin:95,google:45,chatgpt:10,reddit:5,events:80,partners:45,abm:25},runBud=bud=>{const keep={...Ab};Object.keys(Ab).forEach(id=>delete Ab[id]);Object.assign(Ab,bud);try{return run('A');}finally{Object.keys(Ab).forEach(id=>delete Ab[id]);Object.assign(Ab,keep);}};
     const rRef=runBud(REF),gl=(r,ids)=>ids.reduce((a,id)=>a+((r.ch[id]||{}).leads||0),0),DIG=['linkedin','google','chatgpt','reddit'],shA=window.__tqS||0.5;
     const fxA=(()=>{const dR=gl(rRef,DIG)||1,dN=gl(rA,DIG);return {p:gl(rA,['partners'])/(gl(rRef,['partners'])||1),e:gl(rA,['events','activations'])/(gl(rRef,['events','activations'])||1),ao:Math.max(0,1+(dN-dR)/(dR*(1-shA)))};})();
@@ -2587,21 +2591,24 @@ function renderAnswer(R){
       <input type="range" id="rsl" min="0.5" max="2.5" step="0.05" value="${kNow}" aria-label="Marketing budget">
       ${curHTML}<p class="small">${sat?`Past ~${k$(curve[curve.indexOf(sat)-1].sp)}, more marketing adds little in 2027: the AEs are full. It still builds pipeline (${M(curve[0].pipe)} at ${k$(curve[0].sp)} → ${M(curve[curve.length-1].pipe)} at ${k$(curve[curve.length-1].sp)}), and more deals carry into 2028. To turn that into 2027 revenue, add sales capacity first.`:'Each step still adds contracts at this level.'}</p></div>`;
     {const aB=num(g.aBuffer)*1000,wE=num(g.ovWinE)/100,wM=num(g.ovWinM)/100,sE=num(g.ovEntSh)/100,wBl=sE*wE+(1-sE)*wM,gm=num(g.gm)/100,eA=num(g.ovEntAcv)*1000,mA2=num(g.ovMmAcv)*1000,kk=v=>'$'+Math.round(v/1000)+'k';
-     const at=B=>{const k=(B-aB)/Math.max(1,aBase),x=atK(k),src=x.r.opps,inf=Math.max(0,(x.r.bl||0)-num(g.baseLeads))*12*num(g.baseL2O)/100,op=src+inf,cpo=B/op,cE=cpo/wE,cM=cpo/wM;return {B,logos:x.gx.closes,src,inf,op,cpo,cE,cM,cB:cpo/wBl,pbE:cE/(eA*gm/12),pbM:cM/(mA2*gm/12)};};
+     const at=(B,xa)=>{xa=xa||0;const k=(B-aB)/Math.max(1,aBase),x=atK(k,xa),src=x.r.opps,inf=Math.max(0,(x.r.bl||0)-num(g.baseLeads))*12*num(g.baseL2O)/100,op=src+inf,cpo=B/op,cE=cpo/wE,cM=cpo/wM;return {B,xa,logos:x.gx.closes,carry:Math.max(0,x.gx.potWins-x.gx.closes),cap:x.gx.ceiling,src,inf,op,cpo,cE,cM,cB:cpo/wBl,pbE:cE/(eA*gm/12),pbM:cM/(mA2*gm/12)};};
      window.__calcAt=at;
      const o350=at(aBase+aB),ex=document.querySelector('#ov [data-pv="Osplit"]');if(ex&&window.__wb)ex.textContent=`today's inbound ~${n0(Math.round((window.__wb.Ot-o350.op)/10)*10)} + new work ~${n0(o350.op)}`;
-     const out=c=>`<div class="cout"><div class="cbig"><span>Logos in 2027</span><b>~${n0(c.logos)}</b><em>of 60 · with the planned sales hires</em></div>
+     const aeK=num(g.aeHireCost)*1000,base0=at(aBase+aB,0),tot=c=>c.B+ppl27+c.xa*aeK;
+     const out=c=>`<div class="ctot"><div><span>Total 2027 spend</span><b>${k$(tot(c))}</b><em>${k$(c.B)} marketing + ${k$(ppl27)} planned hires${c.xa?` + ${k$(c.xa*aeK)} for ${c.xa} more AE${c.xa>1?'s':''}`:''}</em></div><div><span>2027 new ARR</span><b>${M$(c.logos*D.acv)}</b><em>~${n0(c.logos)} logos at ~${k$(D.acv)} average</em></div><div><span>Deals carried into 2028</span><b>~${n0(c.carry)}</b><em>${M$(c.carry*D.acv)} of ARR that closes next year</em></div><div><span>vs. the plan (${k$(tot(base0))}, ~${n0(base0.logos)})</span><b>${Math.abs(tot(c)-tot(base0))<5000?'—':(tot(c)>tot(base0)?'+':'−')+k$(Math.abs(tot(c)-tot(base0)))}</b><em>${Math.abs(tot(c)-tot(base0))<5000?'This is the plan':`${(c.logos-base0.logos)>=0?'+':'−'}${n1(Math.abs(c.logos-base0.logos))} logos in 2027${c.logos-base0.logos>0.3?` · ~${k$((tot(c)-tot(base0))/(c.logos-base0.logos))} per extra logo`:''}`}</em></div></div>
+       <div class="cout"><div class="cbig"><span>Logos in 2027</span><b>~${n0(c.logos)}</b><em>of 60 · AEs can close up to ~${n0(c.cap)}</em></div>
        <div><span>Net new opportunities</span><b>~${n0(c.op)}</b><em>~${n0(c.src)} sourced + ~${n0(c.inf)} influenced</em></div>
        <div><span>Cost per opportunity</span><b>~$${(c.cpo/1000).toFixed(1)}k</b><em>budget ÷ new opportunities</em></div>
        <div><span>CAC · enterprise</span><b>${kk(c.cE)}</b><em>÷ ${n0(wE*100)}% win · ~${n0(c.pbE)} mo payback</em></div>
        <div><span>CAC · mid-market</span><b>${kk(c.cM)}</b><em>÷ ${n0(wM*100)}% win · ~${n0(c.pbM)} mo payback</em></div>
        <div><span>CAC · blended</span><b>${kk(c.cB)}</b><em>average of both</em></div></div>`;
-     window.__calcOut=out;const cb=window.__cB||aBase+aB;
+     window.__calcOut=out;const cb=window.__cB||aBase+aB,cx=window.__cXA||0;
      const el=document.getElementById('calcOut');if(el)el.innerHTML=`<div class="wbh"><span class="wbtt" style="color:var(--ink)">2 · Your marketing budget</span></div>
-       <div class="rsl"><div class="rslh"><b>Marketing budget: <span id="cslv">${k$(cb)}</span></b><span>Sales hires stay fixed at ${k$(ppl27)}</span></div>
+       <div class="rsl"><div class="rslh"><b>Marketing budget: <span id="cslv">${k$(cb)}</span></b><span>Planned sales hires: ${k$(ppl27)} (EMEA AE from Q2, 2 SDRs from Q3)</span></div>
        <input type="range" id="csl" min="210000" max="770000" step="10000" value="${cb}" aria-label="Marketing budget"></div>
-       <div id="cres">${out(at(cb))}</div>
-       <p class="small">Past ~$350k, more marketing adds little in 2027: the AEs are full. Add sales capacity first.</p>
+       <div class="cxa"><span>Extra AEs, in seat from Q1 · ${k$(num(g.aeHireCost)*1000)} each</span><button type="button" class="cxb" data-cxa="-1" aria-label="One AE fewer">−</button><b id="cxav">${cx}</b><button type="button" class="cxb" data-cxa="1" aria-label="One AE more">+</button><em>On top of the EMEA AE and 2 SDRs already in the plan</em></div>
+       <div id="cres">${out(at(cb,cx))}</div>
+       <p class="small">Past ~$420k, more marketing adds little in 2027. Two limits: the AEs fill up, and leads from H2 close in 2028 (the sales cycle is ~4.5 months). An extra AE only helps once marketing is above ~$600k, and only by ~1 logo. The rest of the extra spend becomes 2028 pipeline.</p>
        <p class="small muted">Marketing spend only. Sales hires come on top. Payback at ${n0(gm*100)}% margin on ${k$(eA)} and ${k$(mA2)} deals. CAC = cost per opportunity ÷ win rate.</p>`;}
     window.__abcPanels={a:sliderA+`<div id="rcptBody">${window.__rcptA(kNow)}</div>`,b:rcpt(rB,gB,'B · $310k: the receipt',{}),c:rcpt(rC,gC,'C · $550k: the receipt',{sdr:cSdr,sdrName:'SDR agency (in the budget)'})};
     {const pd=document.getElementById('abcd'),sel=window.__abcSel;if(pd){pd.innerHTML=sel&&window.__abcPanels[sel]?window.__abcPanels[sel]:'';pd.style.display=sel?'block':'none';}}
