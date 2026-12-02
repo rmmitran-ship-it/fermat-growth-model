@@ -1245,6 +1245,15 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
 .vid.pol{aspect-ratio:992/878}
 
 .wbcap{font-size:13px;color:var(--ink);background:#ffd9d9;padding:10px 12px;margin:10px 0 0;max-width:none}
+
+.tc-n{font-size:12px;color:var(--text)}.abcseg em.cdef,.abcm span.cdef{font-size:10.5px;color:var(--muted)}.rcv em.mk{font-size:11px;color:var(--ink)}.rcv em.mx{font-size:11px;font-weight:700;color:var(--ink)}.rc tr.net td{font-size:13px}
+
+.rcv em.pp{border:0;background:none;padding:0;margin:2px 0 0;display:block;box-shadow:none;min-height:0}
+
+.gsb{display:flex;gap:4px;margin:12px 0 14px}.gs{padding:14px 14px 12px;min-width:0}.gs b{display:block;font-family:'Inter Tight';font-size:22px;font-weight:600;color:var(--ink);letter-spacing:-.02em}.gs span{font-size:12.5px;color:var(--ink)}.gs.g1{background:var(--green)}.gs.g2{background:var(--blue-light)}.gs.g3{background:var(--magenta-light)}
+.hyp{display:grid;grid-template-columns:1fr 1.3fr;gap:8px}.hyp>div{background:var(--surface);padding:14px 16px}.hyp b{display:block;font-family:'Inter Tight';font-size:18px;font-weight:600;color:var(--ink);margin:8px 0 4px}.hyp p{font-size:14px;margin:0;max-width:none}
+@media (max-width:640px){.hyp{grid-template-columns:1fr}.gsb{flex-direction:column}}
+.abcc p.cdef2{font-size:11px;color:var(--muted);margin:6px 0 0;max-width:none}
 </style>
 </head>
 <body>
@@ -1270,11 +1279,11 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
     <p class="sub">A short memo for Fermat. Each section links to the full model.</p>
   </header>
   <div class="mm">
-    <p class="mm-ask"><b>The ask:</b> to reach ~$3.1M of new ARR (60 logos) in 2027, I'd spend ~$350k on marketing and ~$125k on sales hires in 2027. Without changes, today's setup lands ~49 logos (~$2.5M).</p>
+    <p class="mm-ask"><b>The ask:</b> to reach ~$3M of new ARR (60 logos) in 2027, I'd spend ~$350k on marketing and ~$125k on sales hires in 2027. With the brief's $310k and no sales changes, the model lands ~49 logos (~$2.5M).</p>
     <ol class="mm-list">
       <li><b>Goal setting.</b> $3.1M means 60 contracts: 15 enterprise at ~$100k and 45 mid-market at ~$35k. That's ~280 opportunities, ~700 qualified leads, and ~7,000 people engaged across a 400–500 brand universe: ~15 per account, so we go deep, not wide. <button class="linkbtn" data-go="answer">Goal setting →</button></li>
-      <li><b>Diagnosis.</b> The model breaks at the hand-off (AEs can call ~45 leads a month of ~49) and at closing (~30 open deals per AE vs 25). New leads go cold before they turn into deals. <button class="linkbtn" data-go="diagnosis">Diagnosis →</button></li>
-      <li><b>Model.</b> The bridge from ~49 to ~60, and three plans. A lands 59–60 of 60 (60 if events and partners close better than paid, as I assume), with a $30k buffer for extra hands. B ($310k as given) falls short at ~49. C ($550k) works if $200k moves to sales. <button class="linkbtn" data-go="model">Model →</button></li>
+      <li><b>Diagnosis.</b> Today is ~44; three AEs can close about 54; the goal is 60. So ten fit in today's team and six need a fourth AE. I think good leads also get lost at the hand-off: first thing to check. <button class="linkbtn" data-go="diagnosis">Diagnosis →</button></li>
+      <li><b>Model.</b> The bridge from ~49 to ~60, and three plans. A lands 60, with $70k held back: $20k assumed released in H2 to events and partners. 59 if events and partners don't close better than paid. B ($310k as given) falls short at ~49. C ($550k) works if $200k moves to sales. <button class="linkbtn" data-go="model">Model →</button></li>
       <li><b>Channels.</b> Partners and events work today; digital is new and gets tested. The EU and the US get different motions. <button class="linkbtn" data-go="channels">Channels →</button></li>
       <li><b>90 days.</b> What I do first, and what I measure before money moves. <button class="linkbtn" data-go="ninety">90 days →</button></li>
     </ol>
@@ -1312,7 +1321,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
 
 <!-- DIAGNOSIS -->
 <section class="page" data-page="diagnosis"><div class="wrap">
-  <h2>Where does the <span class="hl hl-m">model break</span> today?</h2>
+  <h2>Where I think it <span class="hl hl-m">breaks</span> today.</h2>
   <div class="ex" id="ex"></div>
   <h3 class="mt2">How we close the gap</h3>
   <div id="brD" class="mt"></div>
@@ -1326,7 +1335,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
   <h3 class="mt2">Fixes, in this order</h3>
   <p class="dg-land" id="dgLand"></p>
   <div class="mits" id="mits"></div>
-  <p class="s1muted">Hires aren't in the $310k. <button class="linkbtn" data-go="model" data-fixjump>Cost and payback on the next page →</button></p>
+  <p class="s1muted"><span data-hire27></span> Hires aren't in the $310k. <button class="linkbtn" data-go="model" data-fixjump>Cost and payback on the next page →</button></p>
   <details class="more mt" id="sdrBox"><summary>Why the SDRs: engaged accounts need a person</summary>
     <h3 class="acs-h" id="acsH"></h3>
     <div class="acs" id="acs"></div>
@@ -1338,7 +1347,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
     <ul class="clean">
       <li>Which sources turn into deals</li>
       <li>How long a lead waits for a first call</li>
-      <li>How busy each AE is</li>
+      <li>First meetings and closes per AE, per quarter</li>
       <li>Talk to 3 clients we won and 2 we lost</li>
       <li>Agree with sales what counts as a good lead</li>
     </ul>
@@ -1352,7 +1361,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
         <p class="jobs" id="jobs" hidden></p>
         <div class="betc mt" id="rowD"></div>
         <div class="tcard" id="rowT"></div>
-        <p class="s1muted">Do more of what works, test what's missing, and move money each month to the channel with the cheapest opportunities. What each bet costs and earns is in Plan A's receipt.</p>
+        <p class="s1muted">Do more of what works, test what's missing. Money moves once a quarter, at each QBR, toward the cheapest opportunities. Mid-quarter only if something clearly fails, like the ABM pilot missing its day-90 signal. What each bet costs and earns is in Plan A's receipt.</p>
         <div class="measure" hidden><b>How I'll track what ads do for inbound</b><ul><li>Inbound leads vs end of 2026</li><li>How many inbound leads come from our target accounts</li><li>"How did you hear about us?" on the demo form</li><li>People searching for "Fermat"</li></ul><p>If inbound doesn't grow in 6 months, I stop the ads.</p></div>
         <div class="paths mt" id="paths" hidden></div>
         <details class="more mt" id="tierBox" hidden><summary>Digital, by account group</summary><div class="abm mt" id="abmFlow"></div><p class="tiercheck" id="tierCheck"></p></details>
@@ -1367,7 +1376,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
   <p class="small muted mt">Benchmark CAC for sales-led B2B, sales + marketing: mid-market (~$35k deals) $10–25k, payback 12–18 months; enterprise (~$100k deals) $30–70k, payback 18–24 months. Rule of thumb: 0.3–0.7× first-year ACV. Sources: SaaS benchmark summaries (widelly.com, digitalapplied.com).</p>
   <div class="abcd" id="abcd" style="display:none"></div>
   <h3 class="mt3">The brief's budgets: as given vs. how I'd move the money</h3>
-  <p class="small muted">The brief's lines (paid enterprise, additional events, partner program, ABM tools) mapped to my bets. Tools &amp; external production = ABM tools plus an open buffer for extra hands, production and outsourcing.</p>
+  <p class="small muted">The brief's lines (paid enterprise, additional events, partner program, ABM tools) mapped to my bets. Event and creative production (<span data-pa="prod">~$40k</span> in the recommended plan) sits inside events and paid.</p>
   <div class="tw mt" id="realloc"></div>
 
 
@@ -1392,7 +1401,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
   <p class="small muted" id="pcLede" style="margin-bottom:16px"></p>
   <div id="pcBody"></div>
   <div class="tw mt" hidden><table id="cmpTable"></table></div>
-  <div class="card mt2" id="fixBox"><h3>What the fixes cost, and when they pay back</h3><p class="small muted">Not part of the growth budget. Extra logos from the Goal setting plan, one fix at a time.</p>
+  <div class="card mt2" id="fixBox"><h3>What the fixes cost, and when they pay back</h3><p class="small muted">Not part of the growth budget. Extra logos in 2027, each fix on top of the one above, as in the bridge. <span data-hire27></span></p>
     <div class="tw mt"><table id="fixTable"></table></div><ul class="clean mt" id="fixWhy"></ul></div>
   </details>
   <details class="more mt"><summary>Assumptions</summary>
@@ -1443,12 +1452,12 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
     <tbody>
       <tr><td>ABM</td><td>% of the ~467 target accounts seeing ads</td><td>Accounts with 2+ people engaging</td><td>Accounts with a demo request, form or reply</td><td>Opportunities from named accounts</td><td>Keep if engaged accounts convert at 2x non-engaged ones</td></tr>
       <tr><td>Events</td><td>Target accounts invited or met</td><td>People who booked a meeting</td><td>Follow-up meeting within 48 hours</td><td>Opportunities within 60 days</td><td>Cut events with no opportunity in 60 days</td></tr>
-      <tr><td>Partners</td><td>Partners briefed with the kit</td><td>Intros made</td><td>Intros that take a meeting</td><td>Partner-sourced opportunities and win rate</td><td>By Q2, scale the partner types that bring opportunities, drop the rest</td></tr>
+      <tr><td>Partners</td><td>—</td><td>Intros made</td><td>Intros that take a meeting</td><td>Partner-sourced opportunities and win rate</td><td>By Q2, scale the partner types that bring opportunities, drop the rest</td></tr>
       <tr><td>Paid enterprise</td><td>ICP people reached, searches on our terms</td><td>Visits and clicks from ICP accounts</td><td>Demo requests and lead-gen forms</td><td>Cost per opportunity</td><td>Move budget from the highest cost per opportunity to the lowest</td></tr>
       <tr><td>Organic</td><td>Share of AI answers, podcast listens</td><td>ICP site visits, subscribers</td><td>Inbound that mentions the podcast or Pol</td><td>ICP meetings within 2 quarters</td><td>Keep if ICP meetings come from it within 2 quarters</td></tr>
     </tbody>
   </table></div>
-  <p class="mt"><b style="color:var(--ink)">Review monthly.</b> Once a channel has 10+ qualified leads, move 10–20% of budget from the highest cost per opportunity to the lowest. Cut any channel with no opportunities after 2 quarters.</p>
+  <p class="mt"><b style="color:var(--ink)">Money moves once a quarter, at each QBR.</b> Once a channel has 10+ qualified leads, move 10–20% of budget from the highest cost per opportunity to the lowest. Mid-quarter only if something clearly fails, like the ABM pilot missing its day-90 signal. Moving money more often just sends us in circles. Cut any channel with no opportunities after 2 quarters.</p>
   <h3 class="mt3">Partner motion</h3>
   <p class="lede">A partnership has to work three ways: for Fermat, for the partner and for the brand.</p>
   <div class="card m"><div class="eyebrow" style="color:var(--magenta-deep)">Day 30 deliverable</div><h3>Partnership value map.</h3><p>Who refers today and why, which partner types sell to the same buyer, what each side gains, and which partners to pilot first.</p></div>
@@ -1459,7 +1468,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
   </div>
   <p class="mt"><b style="color:var(--ink)">Why now:</b> Fermat just raised, is opening New York, and launched Techpacks, which brings sourcing and production partners in for the first time.</p>
   <div class="tw mt"><table>
-    <thead><tr><th></th><th>Europe: sourcing partners</th><th>US: co-selling partners</th></tr></thead>
+    <thead><tr><th></th><th>Europe: sourcing partners</th><th>US partners · To test in Q1: refer or help close</th></tr></thead>
     <tbody>
       <tr><td>Job</td><td>Bring new accounts</td><td>Help close: do part of what 1 AE can't</td></tr>
       <tr><td>Who</td><td>Agencies and consultancies that design collections, sourcing agents, design schools</td><td>PLM implementers, fashion-tech consultancies already inside brands</td></tr>
@@ -1480,35 +1489,36 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
   </details>
   <details class="more big mt2"><summary>Paid: four channels, four jobs</summary>
   <div class="paidsplit" aria-label="Plan A paid split">
-    <div style="flex:65;background:var(--blue)"><b>LinkedIn</b><span>~$65k</span></div>
-    <div style="flex:60;background:var(--blue-light)"><b>Google</b><span>~$60k</span></div>
-    <div style="flex:10;background:var(--surface-2)"><b>ChatGPT</b><span>~$10k</span></div>
-    <div style="flex:5;background:var(--surface)"><b>Reddit</b><span>~$5k</span></div>
+    <div data-pf="linkedin" style="flex:85;background:var(--blue)"><b>LinkedIn</b><span data-pa="linkedin">~$85k</span></div>
+    <div data-pf="google" style="flex:20;background:var(--blue-light)"><b>Google</b><span data-pa="google">~$20k</span></div>
+    <div data-pf="chatgpt" style="flex:10;background:var(--surface-2)"><b>ChatGPT</b><span data-pa="chatgpt">~$10k</span></div>
+    <div data-pf="reddit" style="flex:5;background:var(--surface)"><b>Reddit</b><span data-pa="reddit">~$5k</span></div>
   </div>
-  <p class="small muted">How Plan A's ~$140k paid digital budget splits. ABM tools ($25k) and the buffer sit in tools &amp; external production.</p>
+  <p class="small"><b>LinkedIn <span data-pa="linkedin">~$85k</span></b> = ABM campaigns $45k + always-on $30k + creator pilot, fashion designers $10k.</p>
+  <p class="small muted">How Plan A's <span data-pa="paid">~$120k</span> paid digital budget splits. ABM tools (<span data-pa="abm">$25k</span>) and the <span data-pa="buf">$70k</span> held back sit outside it.</p>
 
   <div class="grid g2 mt2 pj4">
     <article class="pjob">
-      <div class="pjhead"><span class="pn">1</span><div><div class="eyebrow">LinkedIn</div><h3>Warm the whole buying group</h3></div><div class="pshare"><b>~45%</b><span>~$65k of Plan A</span></div></div>
+      <div class="pjhead"><span class="pn">1</span><div><div class="eyebrow">LinkedIn</div><h3>Warm the whole buying group</h3></div><div class="pshare"><b data-pp="linkedin">46%</b><span><span data-pa="linkedin">~$65k</span> of Plan A</span></div></div>
       <p><b>Why:</b> the ICP is a list we can name. LinkedIn targets it by account and role, so the buying group knows Fermat before sales calls.</p>
       <p><b>Audience:</b> the <span data-acc>~1,000</span> target accounts, ~15 people each across the buying committee. US: named people; EU: companies (GDPR).</p>
       <dl><dt>Leading</dt><dd>% of target accounts reached, accounts with 2+ contacts engaged, buying-group coverage (decision maker / champion / gatekeeper)</dd><dt>Lagging</dt><dd>Opportunities from target accounts; engaged vs non-engaged conversion</dd></dl>
       <div class="keep"><b>Keep or cut</b>Keep if engaged accounts convert to opportunities at 2x the rate of non-engaged ones.</div>
     </article>
     <article class="pjob">
-      <div class="pjhead"><span class="pn">2</span><div><div class="eyebrow">Google search</div><h3>Capture buyers already looking</h3></div><div class="pshare"><b>~45%</b><span>~$60k of Plan A</span></div></div>
+      <div class="pjhead"><span class="pn">2</span><div><div class="eyebrow">Google search</div><h3>Capture buyers already looking</h3></div><div class="pshare"><b data-pp="google">43%</b><span><span data-pa="google">~$60k</span> of Plan A</span></div></div>
       <p><b>Why:</b> some brands already compare AI design tools. Search catches them on category and competitor terms.</p>
       <dl><dt>Leading</dt><dd>Impression share on category and competitor terms, click-through rate, branded search volume for "Fermat" (our awareness score: it rises when every other channel works)</dd><dt>Lagging</dt><dd>Demo requests and qualified leads from search, cost per qualified lead</dd></dl>
       <div class="keep"><b>Keep or cut</b>Cut competitor terms if their cost per qualified lead is 2x category terms.</div>
     </article>
     <article class="pjob">
-      <div class="pjhead"><span class="pn">3</span><div><div class="eyebrow">Paid ChatGPT</div><h3>Create champions inside ICP accounts</h3></div><div class="pshare"><b>~7%</b><span>~$10k test</span></div></div>
+      <div class="pjhead"><span class="pn">3</span><div><div class="eyebrow">Paid ChatGPT</div><h3>Create champions inside ICP accounts</h3></div><div class="pshare"><b data-pp="chatgpt">7%</b><span><span data-pa="chatgpt">~$10k</span> test</span></div></div>
       <p><b>Why:</b> designers ask AI which tools to use. A designer already on Fermat is the warmest way in.</p>
       <dl><dt>Leading</dt><dd>Sign-ups and trials, <b>matched to company domain</b></dd><dt>Lagging</dt><dd>Sign-ups from ICP accounts → handed to sales and added to LinkedIn targeting; opportunities where a champion was already active</dd></dl>
       <div class="keep"><b>Keep or cut</b>Keep if 10%+ of sign-ups come from ICP accounts after one quarter.</div>
     </article>
     <article class="pjob">
-      <div class="pjhead"><span class="pn">4</span><div><div class="eyebrow">Reddit</div><h3>Earn trust in designer communities</h3></div><div class="pshare"><b>~4%</b><span>~$5k, mostly time</span></div></div>
+      <div class="pjhead"><span class="pn">4</span><div><div class="eyebrow">Reddit</div><h3>Earn trust in designer communities</h3></div><div class="pshare"><b data-pp="reddit">4%</b><span><span data-pa="reddit">~$5k</span>, mostly time</span></div></div>
       <p><b>Why:</b> designers trust peers over vendors. Being useful there makes champions.</p>
       <dl><dt>Leading</dt><dd>Mentions, upvoted answers, referral traffic from Reddit</dd><dt>Lagging</dt><dd>Free sign-ups from ICP companies</dd></dl>
       <div class="keep"><b>Keep or cut</b>Pause if there are no ICP sign-ups after one quarter.</div>
@@ -1526,8 +1536,8 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
   <div class="regions"><div class="rgn eu"><span class="k">EU</span><b>Events, SDR outreach support, umbrella campaigns</b><p>More regulated (GDPR) and multi-language. Ads to named people and website visitor ID are limited, so events and dinners do the heavy lifting, SDRs follow up the accounts that engage from H2, and umbrella campaigns (company-level, by language) keep Fermat visible.</p></div><div class="rgn us"><span class="k">US</span><b>Contact-level marketing, plus high-touch events</b><p>Matching contacts is easier, so ads can reach named people (LinkedIn, Influ2, RB2B). The market is noisy, so pair it with bespoke experiences: dinners and one-off events around New York.</p></div></div>
   <div class="phases">
     <div class="phase ph-m"><h4>Q1 · Learn and set up</h4><div class="ph-graph" data-graph="q1"></div><div class="ph-row"><span class="k">Questions</span><ul><li>Why do we win, and why are some conversations hard?</li><li>Lost opportunities because they don't know the product, or don't trust the brand?</li><li>What can we track today?</li><li>In the US, do we build partners to find deals or to help close them?</li></ul></div><div class="ph-row"><span class="k">Big bets</span><ul><li>Lock the 400–500 target brands with Sales and founders (scope: categories, brand vs group level, sub-brands)</li><li>Map ~15 people per account across the buying committee</li><li>One ABM choice by region: US contact-level ABM; EU events, SDR support from H2, umbrella campaigns (GDPR)</li><li>ABM pilot: 90 days from month 2, top 170 accounts, ~$25k</li><li>Fix the hand-off: lead scoring and a hot-lead definition in month 1</li><li>Decide the story: product-led or founder-led</li><li>Every channel measurable by day 30</li><li>Partner value prop and plan by day 60</li><li>US partner lookalikes</li></ul></div><div class="ph-row"><span class="k">Tactics</span><div class="ph-tg"><span class="ph-t">Both</span><ul><li>Interviews with sales, AMs and 3–5 clients</li><li>Score inbound leads before they reach sales</li><li>Email cohorts: 10 companies in the US, 10 in Europe</li><li>$5k LinkedIn story test, lead-gen form, one ad per narrative</li><li>A digital marketing plan for every committed event</li><li>One dashboard for sales and ad data</li></ul></div><div class="ph-tg"><span class="ph-t">EU</span><ul><li>Pre- and post-event plays on committed events</li><li>Talk to partners who already refer</li></ul></div><div class="ph-tg"><span class="ph-t">US</span><ul><li>Target account list</li><li>Google on competitor terms (e.g. "Raspberry AI")</li><li>First "how we're different" blog</li></ul></div></div><div class="ph-row"><span class="k">Who helps</span><ul><li>Sales, AMs, founders (interviews)</li><li>Product experts (demo content)</li></ul></div></div>
-    <div class="phase ph-b"><h4>Q2 · Launch always-on</h4><div class="ph-graph" data-graph="q2"></div><div class="ph-row"><span class="k">Questions</span><ul><li>Which narrative won?</li><li>Which ABM plays can we measure?</li></ul></div><div class="ph-row"><span class="k">Big bets</span><ul><li>Always-on campaign live from month 4, in the winning story, both markets</li><li>Hire the EMEA AE in Q2, ready when AEs fill up in H2</li><li>ABM strategy per segment, agreed with sales</li><li>Partner pilots: EU sourcing + US co-selling</li></ul></div><div class="ph-row"><span class="k">Tactics</span><div class="ph-tg"><span class="ph-t">EU</span><ul><li>Events with activations</li><li>Umbrella campaigns by language; LinkedIn by company</li></ul></div><div class="ph-tg"><span class="ph-t">US</span><ul><li>Physical activations and dinners around the New York office</li><li>Full digital ABM: LinkedIn by account, Influ2 on top accounts, RB2B visitor alerts</li><li>Competitor search + comparison content</li></ul></div><div class="ph-tg"><span class="ph-t">Both</span><ul><li>Case studies</li><li>Podcast</li><li>Keep the ABM tools that passed the pilot</li></ul></div></div><div class="ph-row"><span class="k">Who helps</span><ul><li>Brand and comms: PR, analyst reports, third-party voice, media kit</li><li>Agency for paid at scale, if needed</li><li>Product experts at events</li></ul></div></div>
-    <div class="phase ph-g"><h4>H2 → 2028 · Scale and centralize</h4><div class="ph-graph" data-graph="h2"></div><div class="ph-row"><span class="k">Questions</span><ul><li>Can the current setup carry us?</li><li>When do we need a fuller CRM setup?</li><li>Does the US need more sales cover?</li></ul></div><div class="ph-row"><span class="k">Big bets</span><ul><li>One central marketing and sales data system</li><li>2 SDRs from Q3 to follow up engaged accounts, EU first</li><li>Sales capacity in line with pipeline: US next, if it converts</li></ul></div><div class="ph-row"><span class="k">Tactics</span><div class="ph-tg"><span class="ph-t">Both</span><ul><li>Monthly budget moves to the cheapest opportunities</li><li>Score every target account</li><li>Expand the best plays to the next tier</li></ul></div></div><div class="ph-row"><span class="k">Who helps</span><ul><li>Founders (hiring decisions)</li><li>GTM engineer or ops (systems)</li></ul></div></div>
+    <div class="phase ph-b"><h4>Q2 · Launch always-on</h4><div class="ph-graph" data-graph="q2"></div><div class="ph-row"><span class="k">Questions</span><ul><li>Which narrative won?</li><li>Which ABM plays can we measure?</li></ul></div><div class="ph-row"><span class="k">Big bets</span><ul><li>Always-on campaign live from month 4, in the winning story, both markets</li><li>Hire the EMEA AE in Q2, ready when AEs fill up in H2</li><li>ABM strategy per segment, agreed with sales</li><li>Partner pilots: EU sourcing + US test (refer or help close)</li></ul></div><div class="ph-row"><span class="k">Tactics</span><div class="ph-tg"><span class="ph-t">EU</span><ul><li>Events with activations</li><li>Umbrella campaigns by language; LinkedIn by company</li></ul></div><div class="ph-tg"><span class="ph-t">US</span><ul><li>Physical activations and dinners around the New York office</li><li>Full digital ABM: LinkedIn by account, Influ2 on top accounts, RB2B visitor alerts</li><li>Competitor search + comparison content</li></ul></div><div class="ph-tg"><span class="ph-t">Both</span><ul><li>Case studies</li><li>Podcast</li><li>Keep the ABM tools that passed the pilot</li></ul></div></div><div class="ph-row"><span class="k">Who helps</span><ul><li>Brand and comms: PR, analyst reports, third-party voice, media kit</li><li>Agency for paid at scale, if needed</li><li>Product experts at events</li></ul></div></div>
+    <div class="phase ph-g"><h4>H2 → 2028 · Scale and centralize</h4><div class="ph-graph" data-graph="h2"></div><div class="ph-row"><span class="k">Questions</span><ul><li>Can the current setup carry us?</li><li>When do we need a fuller CRM setup?</li><li>Does the US need more sales cover?</li></ul></div><div class="ph-row"><span class="k">Big bets</span><ul><li>One central marketing and sales data system</li><li>2 SDRs from Q3 to follow up engaged accounts, EU first</li><li>Sales capacity in line with pipeline: US next, if it converts</li></ul></div><div class="ph-row"><span class="k">Tactics</span><div class="ph-tg"><span class="ph-t">Both</span><ul><li>Budget moves once a quarter, at each QBR, to the cheapest opportunities</li><li>Score every target account</li><li>Expand the best plays to the next tier</li></ul></div></div><div class="ph-row"><span class="k">Who helps</span><ul><li>Founders (hiring decisions)</li><li>GTM engineer or ops (systems)</li></ul></div></div>
   </div>
   <h3 class="mt3">The first 90 days, step by step</h3>
   <p class="small muted">Click a step, or use Next.</p>
@@ -1546,7 +1556,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
     <div class="card m"><h3>First 90 days: I build it myself</h3><ul class="clean">
       <li>Strategy, messaging and narratives</li><li>The tracking dashboard</li><li>ABM list, cohorts and paid media</li><li>Lead scoring and the hand-off to AEs</li><li>Case studies, partners and events</li><li>Reporting and budget moves</li></ul></div>
     <div class="card b"><h3>Then: targeted bets, once signals are clear</h3><ul class="clean">
-      <li>One-off US events, once target accounts engage</li><li>A freelance SEO test, once we know which searches convert</li><li>Tools &amp; external production (~$65k in Plan A): Clay and intent tools, video shoots and editing for Pol and creator content, event production and media kits with brand and comms</li></ul>
+      <li>One-off US events, once target accounts engage</li><li>A freelance SEO test, once we know which searches convert</li><li>Tools &amp; production, $95k: $25k tools, $70k held back and released only against a signal. It pays for Clay and intent tools, video shoots and editing for Pol and creator content, event production and media kits with brand and comms</li></ul>
       <p class="small mt">No outsourcing decision is locked in before the first signals.</p></div>
   </div>
 </div></section>
@@ -1631,7 +1641,7 @@ const CUSTOM_GREYS=['#7d7d7d','#a6a6a6','#575757','#bdbdbd','#929292'];
 const STORE='fermat-growth-model-v1';
 
 const DEFAULTS={
-  global:{base40:true,cal40:true,cSdr1:true,aMix1:true,v2:true,inboundLift:10,baseLeads:35,baseL2O:46,baseO2W:23,acv:50,cycle:4.5,gm:65,aes:3,aesEU:2,aesUS:1,usInbound:25,usQ1:50,usFrom2:50,leadCap:25,shPt:25,shEx:35,shDg:40,ptQual:60,exMeet:30,exQual:60,dgEng:10,dgQual:20,out1:5,out2:15,out3:25,out4:30,wbL2O:40,wbO2W:20,aeHireCost:90,isCost:55,isLeads:0,isLift:5,lvAE:false,lvAEfrom:2,lvIS:false,lvISfrom:3,aeRegion:'EU',lvWR:false,wrUp:2,m2s:60,acReach:80,revGoal:3.1,aBuffer:30,cacE:32,cacM:19,ovPerAcc:15,calcBudget:310,ovEntSh:25,ovEntAcv:100,ovMmAcv:35,ovE2H:25,ovH2Q:40,ovE2Q:20,ovQ2O:40,ovWin:22,ovWinE:15,ovWinM:25,sdMeet:30,sdOpp:50,sdTouch:6,lvHO:false,lvCS:false,hoLift:5,hoCut:25,inRaw:1.5,qualCalls:15,isCalls:50,maxDeals:25,csLift:10,inEv:33,inPt:33,inBr:34,tier1:20,tc1:30,tc2:20,tc3:12,ab1E:20,ab2E:11,ab3E:7.5,ab1M:30,ab2M:20,ab3M:15,tier2:150,tier3:245,ptnPer:3,ptnOpps:2.5,ptnWin:25,aeCap:4.5,paybackTarget:18,commission:15,targetLogos:60,targetArr:3,abmThreshold:25,abmUplift:10,entShare:20,entClients:10,smallAvg:32,entLogoShare:20,entAcv:100,abmAccounts:500,cpaMid:12,cpaEnt:30,contact2lead:10,lead2mql:50,mql2sql:40,sql2assign:90,isrCap:2,sdrInCost:55,sdrAgCost:45,sdrLift:5,sdrCapLift:0.5,sdrMin:500,midAcv:35,midOutShare:50,sdrMeetings:10,abmContactMin:50,abmContactUplift:15},
+  global:{base40:true,cal40:true,cSdr1:true,aMix1:true,v2:true,inboundLift:10,baseLeads:35,baseL2O:46,baseO2W:23,acv:51.25,cycle:4.5,gm:65,aes:3,aesEU:2,aesUS:1,usInbound:25,usQ1:50,usFrom2:50,leadCap:25,shPt:25,shEx:35,shDg:40,ptQual:60,exMeet:30,exQual:60,dgEng:10,dgQual:10,out1:5,out2:15,out3:25,out4:30,wbL2O:40,wbO2W:21.43,aeHireCost:90,isCost:55,isLeads:0,isLift:5,lvAE:false,lvAEfrom:2,lvIS:false,lvISfrom:3,aeRegion:'EU',lvWR:false,wrUp:2,m2s:60,acReach:80,revGoal:3.1,aBuffer:70,aRelease:20,cacE:32,cacM:19,ovPerAcc:15,calcBudget:310,ovEntSh:25,ovEntAcv:100,ovMmAcv:35,ovE2H:25,ovH2Q:40,ovE2Q:20,ovQ2O:40,ovWin:22,ovWinE:15,ovWinM:25,sdMeet:30,sdOpp:50,sdTouch:6,lvHO:false,lvCS:false,hoLift:5,hoCut:25,inRaw:1.5,qualCalls:15,isCalls:50,maxDeals:25,csLift:0,inEv:33,inPt:33,inBr:34,tier1:20,tc1:30,tc2:20,tc3:12,ab1E:20,ab2E:11,ab3E:7.5,ab1M:30,ab2M:20,ab3M:15,tier2:150,tier3:243,ptnPer:3,ptnOpps:2.5,ptnWin:25,aeCap:4.5,paybackTarget:18,commission:15,targetLogos:60,targetArr:3.1,abmThreshold:25,abmUplift:10,entShare:20,entClients:10,smallAvg:32,entLogoShare:20,entAcv:100,abmAccounts:500,cpaMid:12,cpaEnt:30,contact2lead:10,lead2mql:50,mql2sql:40,sql2assign:90,isrCap:2,sdrInCost:55,sdrAgCost:45,sdrLift:5,sdrCapLift:0.5,sdrMin:500,midAcv:35,midOutShare:50,sdrMeetings:10,abmContactMin:50,abmContactUplift:15},
   channels:[
     {id:'linkedin',name:'LinkedIn',group:'paid',kind:'lead',cpl:1500,l2o:30,o2w:15,acv:100,entDeal:true,abmBoost:true,diag:true,color:'--blue'},
     {id:'google',name:'Google search',group:'paid',kind:'lead',cpl:1000,l2o:35,o2w:15,acv:50,abmBoost:true,color:'--blue-light'},
@@ -1643,7 +1653,7 @@ const DEFAULTS={
     {id:'abm',name:'ABM tools',kind:'abm',color:'--ink'}
   ],
   scenarios:{
-    A:{budget:{linkedin:65,google:60,chatgpt:10,reddit:5,events:110,partners:45,abm:25},phasing:[25,25,25,25],sdr:0,sdrStart:2},
+    A:{budget:{linkedin:85,google:20,chatgpt:10,reddit:5,events:90,partners:45,abm:25},phasing:[25,25,25,25],sdr:0,sdrStart:2},
     B:{budget:{linkedin:130,google:30,chatgpt:10,reddit:10,events:60,partners:45,abm:25},phasing:[25,25,25,25],sdr:0,sdrStart:2},
     C:{budget:{linkedin:215,google:50,chatgpt:20,reddit:15,events:150,partners:60,abm:40},phasing:[25,25,25,25],sdr:2,sdrStart:2}
   }
@@ -1653,7 +1663,7 @@ const GMETA=[
   {k:'inboundLift',label:'Inbound lift from paid',unit:'%',min:0,max:50,step:1,badge:'Assumed',note:'Applies to baseline leads only when paid enterprise spend > 0.'},
   {k:'baseL2O',label:'Baseline lead → opp',unit:'%',min:10,max:80,step:1,badge:'Assumed',note:'Not in the brief. Calibrated so today ≈ 44 logos a year (brief: three AEs close 10–12 a quarter).'},
   {k:'baseO2W',label:'Baseline opp → won',unit:'%',min:5,max:50,step:1,badge:'Assumed',note:'Not in the brief. Calibrated with lead → opp to match 10–12 logos a quarter.'},
-  {k:'acv',label:'Blended ACV',unit:'$k',min:20,max:120,step:1,badge:'Assumed',note:'Set by the enterprise / mid-market mix in Goal setting Step 1 (the brief said ~$50k).'},
+  {k:'acv',label:'Blended ACV',unit:'$k',min:20,max:120,step:0.25,badge:'Assumed',note:'Set by the enterprise / mid-market mix in Goal setting Step 1 (the brief said ~$50k).'},
   {k:'cycle',label:'Sales cycle',unit:'months',min:1,max:9,step:0.5,badge:'Given',note:'Brief: 3–6. 3 → wins land next quarter, 6 → two quarters out.'},
   {k:'gm',label:'Gross margin',unit:'%',min:40,max:90,step:1,badge:'Given',note:'Brief: 60–70%.'},
   {k:'aesEU',label:'AEs in Europe',unit:'',min:1,max:6,step:1,badge:'Given',note:'From Martí: 2 AEs in Europe.',grid:false},
@@ -1674,10 +1684,10 @@ const GMETA=[
   {k:'out2',label:'Share of qualified leads from new outbound, Q2',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:''},
   {k:'out3',label:'Share of qualified leads from new outbound, Q3',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:''},
   {k:'out4',label:'Share of qualified leads from new outbound, Q4',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:''},
-  {k:'wbO2W',label:'New work: opp → won',unit:'%',min:5,max:50,step:1,badge:'Assumed',note:'Blended from the enterprise / mid-market win rates in Goal setting Step 1 (brief: 15–25%).'},
+  {k:'wbO2W',label:'New work: opp → won',unit:'%',min:5,max:50,step:0.01,badge:'Assumed',note:'Blended from the enterprise / mid-market win rates in Goal setting Step 1 (brief: 15–25%).'},
   {k:'wbL2O',label:'New work: qualified lead → opp',unit:'%',min:10,max:80,step:1,badge:'Given',note:'Set in Goal setting Step 1 (brief: 30–50%).'},
-  {k:'aeHireCost',label:'+1 AE, loaded cost a year',unit:'$k',min:40,max:250,step:5,badge:'Assumed',note:'Sales budget. Half capacity in the first quarter while ramping. Sits in the US, where cover is thinnest.'},
-  {k:'isCost',label:'Inside sales rep, loaded cost a year',unit:'$k',min:20,max:150,step:5,badge:'Assumed',note:'Two reps, in the US.'},
+  {k:'aeHireCost',label:'+1 AE, loaded cost a year',unit:'$k',min:40,max:250,step:5,badge:'Assumed',note:'EMEA AE, from Q2. Sales budget. Half capacity in the first quarter while ramping.'},
+  {k:'isCost',label:'Inside sales rep, loaded cost a year',unit:'$k',min:20,max:150,step:5,badge:'Assumed',note:'Two SDRs from Q3, EU first.'},
   {k:'isLeads',label:'Qualified leads per inside sales rep a month',unit:'leads',min:0,max:40,step:1,badge:'Assumed',note:'After ramp; half in the first quarter.'},
   {k:'isLift',label:'Inside sales lift on baseline lead → opp',unit:'pts',min:0,max:20,step:1,badge:'Assumed',note:'They qualify inbound faster.'},
   {k:'tier1',label:'ABM tier 1:1 accounts',unit:'accounts',min:0,max:300,step:5,badge:'Assumed',note:'',grid:false},
@@ -1692,7 +1702,8 @@ const GMETA=[
   {k:'qualCalls',label:'Qualification calls per AE a month',unit:'calls',min:0,max:80,step:1,badge:'Assumed',note:'',grid:false},
   {k:'isCalls',label:'Qualification calls per inside sales rep a month',unit:'calls',min:0,max:200,step:5,badge:'Assumed',note:'',grid:false},
   {k:'maxDeals',label:'Max active deals per AE',unit:'deals',min:5,max:60,step:1,badge:'Assumed',note:'',grid:false},
-  {k:'csLift',label:'US partner co-selling: extra US closing capacity',unit:'%',min:0,max:50,step:1,badge:'Assumed',note:'Partners support the single US AE on late-stage deals.',grid:false},
+  {k:'aRelease',label:'Held-back money released in H2 (Plan A)',unit:'$k',min:0,max:70,step:1,badge:'Assumed',note:'Part of the $70k held back, released in Q3–Q4 to what works (assumed: events and partners, 2:1). About the least that lands 60 (~$18k), rounded to $20k. The rest pays for production, with no leads.'},
+  {k:'csLift',label:'US partner co-selling: extra US closing capacity',unit:'%',min:0,max:50,step:1,badge:'Assumed',note:'Set to 0: the plan does not count on partners closing. Whether US partners refer, help close or both, I test in Q1. Before: Partners support the single US AE on late-stage deals.',grid:false},
   {k:'m2s',label:'Qualified lead (SQL) → accepted by sales',unit:'%',min:10,max:100,step:1,badge:'Assumed',note:'SQL → opp is derived so the product stays 46% today and 40% for new qualified leads.',grid:false},
   {k:'wrUp',label:'Upside: extra win-rate points from moving open deals',unit:'pts',min:0,max:10,step:0.5,badge:'Assumed',note:'Not committed. Shown only when the upside toggle is on.',grid:false},
   {k:'tc1',label:'ABM 1:1: contacts per account',unit:'contacts',min:1,max:40,step:1,badge:'Assumed',note:'',grid:false},
@@ -1708,8 +1719,8 @@ const GMETA=[
   {k:'ptnOpps',label:'Referred opportunities per partner, first 2 quarters',unit:'opps',min:0,max:10,step:0.5,badge:'Assumed',note:'2–3 each.'},
   {k:'ptnWin',label:'Win rate on referred opportunities',unit:'%',min:5,max:60,step:1,badge:'Assumed',note:''},
   {k:'aeCap',label:'AE capacity / quarter',unit:'logos',min:4,max:5,step:0.1,badge:'Given',note:'Brief: 4–5 per AE.',grid:false},
-  {k:'sdrInCost',label:'In-house SDR, cost a year',unit:'$k',min:20,max:150,step:5,badge:'Assumed',note:'Fully loaded. Prorated from the start quarter. Paid from the marketing budget.'},
-  {k:'sdrAgCost',label:'SDR agency (3 SDRs), Q2–Q4',unit:'$k',min:10,max:200,step:5,badge:'Assumed',note:'Your estimate for Q2 to Q4. Prorated if it starts later. Paid from the marketing budget.'},
+  {k:'sdrInCost',label:'In-house SDR, cost a year',unit:'$k',min:20,max:150,step:5,badge:'Assumed',note:'Fully loaded. Prorated from the start quarter. Plan A: sales budget. Plan C as given: paid from the $550k.'},
+  {k:'sdrAgCost',label:'SDR agency (3 SDRs), Q2–Q4',unit:'$k',min:10,max:200,step:5,badge:'Assumed',note:'Your estimate for Q2 to Q4. Prorated if it starts later. Plan C as given: paid from the $550k.'},
   {k:'sdrLift',label:'SDR uplift on lead → opp',unit:'pts',min:0,max:20,step:1,badge:'Assumed',note:'SDRs qualify and keep conversations warm before the AE hand-off. Applies to new-channel leads from the start quarter.'},
   {k:'sdrCapLift',label:'Extra closes per AE / quarter with SDRs',unit:'logos',min:0,max:2,step:0.25,badge:'Assumed',note:'AEs stop qualifying, so each closes a bit more. Half in the first quarter.'},
   {k:'sdrMin',label:'Budget needed for SDR support',unit:'$k',min:0,max:1000,step:25,badge:'Mine',note:'SDRs only make sense once the budget creates enough qualified leads to keep them busy.'},
@@ -1718,17 +1729,17 @@ const GMETA=[
   {k:'paybackTarget',label:'Target CAC payback',unit:'months',min:6,max:36,step:1,badge:'Given',note:'Payback turns red above this.'},
   {k:'commission',label:'Partner commission (from revenue)',unit:'% of deal',min:10,max:20,step:1,badge:'Given',note:'10–20% of deal, paid from revenue, not the growth budget. Not in CAC or cost per opportunity.'},
   {k:'targetLogos',label:'2027 logo target',unit:'logos',min:20,max:120,step:1,badge:'Given',note:''},
-  {k:'targetArr',label:'2027 new ARR target',unit:'$M',min:1,max:6,step:0.1,badge:'Given',note:''},
+  {k:'targetArr',label:'2027 new ARR target',unit:'$M',min:1,max:6,step:0.1,badge:'Given',note:'Brief: ~$3M; 60 × ~$51k.'},
   {k:'abmThreshold',label:'ABM budget needed for uplift',unit:'$k',min:0,max:100,step:5,badge:'Assumed',note:'',grid:false},
   {k:'abmUplift',label:'ABM uplift on lead → opp (LinkedIn, Google, events)',unit:'pts',min:0,max:30,step:1,badge:'Assumed',note:'',grid:false},
   {k:'abmContactMin',label:'ABM tools budget for contact-level ABM',unit:'$k',min:0,max:200,step:5,badge:'Assumed',note:'From this budget, ABM reaches named people in the buying group, not just the account.',grid:false},
   {k:'abmContactUplift',label:'Contact-level ABM uplift on lead → opp',unit:'pts',min:0,max:40,step:1,badge:'Assumed',note:'Replaces the account-level uplift once contact-level ABM is funded.',grid:false},
-  {k:'entLogoShare',label:'Enterprise share of new logos',unit:'%',min:0,max:60,step:1,badge:'Assumed',note:'From the intro call with Fermat: about 20% of clients are enterprise. To confirm with CRM data.',grid:false},
+  {k:'entLogoShare',label:'Enterprise share of new logos',unit:'%',min:0,max:60,step:1,badge:'Assumed',note:'Today ~20% of clients are enterprise (intro call). The 2027 plan assumes 25% because ABM targets enterprise accounts.',grid:false},
   {k:'entAcv',label:'Enterprise average deal size (ABM)',unit:'$k',min:50,max:250,step:5,badge:'Assumed',note:'Not in the brief, which gives ACV $15k–$120k, blended about $50k, and Calle Brava at $120k. $100k is my working average for enterprise.',grid:false},
   {k:'midAcv',label:'Mid-market average deal size',unit:'$k',min:10,max:80,step:1,badge:'Assumed',note:'Average of the brief\'s three smaller sample customers: Harlow & Pine $50k, Nordvik Studio $40k, Maison Ferrand $15k.',grid:false},
   {k:'abmAccounts',label:"Target universe, upper end",unit:'accounts',min:100,max:2000,step:50,badge:'Assumed',note:'400–500 fashion brands at $100M–$5B, EU + US. Exact count depends on scope; locked with Sales and founders in month 1.',grid:false},
   {k:'cpaMid',label:'Contacts per mid-market account',unit:'contacts',min:1,max:20,step:1,badge:'Assumed',note:'~2x a typical 5–7 person buying group: we go deep because the universe is small.',grid:false},
-  {k:'cpaEnt',label:'Contacts per enterprise account',unit:'contacts',min:5,max:40,step:1,badge:'Assumed',note:'Rule of thumb: about 15 across brand, creative, growth and procurement.',grid:false},
+  {k:'cpaEnt',label:'Contacts per enterprise account',unit:'contacts',min:5,max:40,step:1,badge:'Assumed',note:'~2x a typical buying group; we go deep because the universe is small.',grid:false},
   {k:'contact2lead',label:'Contact → new lead',unit:'%',min:1,max:50,step:1,badge:'Assumed',note:'Share of targeted contacts who raise a hand or engage enough to become a lead.',grid:false},
   {k:'lead2mql',label:'New lead → MQL',unit:'%',min:5,max:100,step:1,badge:'Assumed',note:'Leads that hit the engagement score.',grid:false},
   {k:'mql2sql',label:'MQL → SQL',unit:'%',min:5,max:100,step:1,badge:'Assumed',note:'Qualified by SDR or marketing against the agreed definition.',grid:false},
@@ -1754,7 +1765,8 @@ function migrate(o){
   if(o.global.acReach==null)o.global.acReach=80;if(o.global.revGoal==null||+o.global.revGoal>100)o.global.revGoal=3.1;if(o.global.ovPerAcc==null)o.global.ovPerAcc=15;if(+o.global.lvISfrom<3)o.global.lvISfrom=3;if(!o.global.cac2){o.global.cacE=32;o.global.cacM=19;o.global.cac2=true;}
   if(!o.global.planA6&&o.scenarios&&o.scenarios.A){o.scenarios.A.budget.google=60;o.scenarios.A.budget.events=110;o.global.shEx=35;o.global.shDg=40;o.global.shPt=25;o.global.planA6=true;}
   if(!o.global.planA4&&o.scenarios&&o.scenarios.A){o.scenarios.A.budget.linkedin=65;o.global.aBuffer=30;o.global.planA4=true;}
-  if(!o.global.tam1){Object.assign(o.global,{ovPerAcc:15,tc1:30,tc2:20,tc3:12,tier3:245,abmAccounts:500,cpaMid:12,cpaEnt:30});o.global.tam1=true;}
+  if(!o.global.cons1){if(+o.global.targetArr===3)o.global.targetArr=3.1;if(+o.global.tier3===245)o.global.tier3=243;o.global.cons1=true;}
+  if(!o.global.tam1){Object.assign(o.global,{ovPerAcc:15,tc1:30,tc2:20,tc3:12,tier3:243,abmAccounts:500,cpaMid:12,cpaEnt:30});o.global.tam1=true;}
   if(!o.global.planA3&&o.scenarios&&o.scenarios.A){o.scenarios.A.budget={linkedin:65,google:60,chatgpt:10,reddit:5,events:110,partners:45,abm:25};o.scenarios.A.phasing=[25,25,25,25];o.scenarios.A.sdr=0;o.global.planA3=true;o.global.planA2=true;o.global.planA1=true;}
   if(!o.global.planA1&&o.scenarios&&o.scenarios.A&&!Object.values(o.scenarios.A.budget||{}).some(v=>+v>0)){o.scenarios.A.budget={linkedin:65,google:60,chatgpt:10,reddit:5,events:110,partners:45,abm:25};o.scenarios.A.phasing=[25,25,25,25];o.global.planA1=true;}
   if(!o.global.h2hire){o.global.lvAEfrom=2;o.global.lvISfrom=3;o.global.h2hire=true;}if(o.global.calcBudget==null)o.global.calcBudget=310;
@@ -1768,6 +1780,7 @@ function migrate(o){
   if(!o.global.tierV2){Object.assign(o.global,{ab1E:20,ab2E:11,ab3E:7.5,ab1M:30,ab2M:20,ab3M:15});o.global.tierV2=true;}
   if(!o.global.tier20){if(o.global.tier1===50)o.global.tier1=20;o.global.tier20=true;}
   if(!o.global.cSdr1){if(o.scenarios.C)o.scenarios.C.sdr=2;o.global.cSdr1=true;}
+  if(!o.global.deck1&&o.scenarios&&o.scenarios.A){o.scenarios.A.budget={linkedin:85,google:20,chatgpt:10,reddit:5,events:90,partners:45,abm:25};o.global.aBuffer=70;o.global.aRelease=20;o.global.csLift=0;o.global.deck1=true;}
   if(!o.global.aMix1){const A=o.scenarios.A;if(!A||!Object.values(A.budget||{}).some(v=>+v>0))o.scenarios.A=clone(DEFAULTS.scenarios.A);o.global.aMix1=true;}
   if(!o.global.v2){o.global.baseLeads=35;o.global.baseL2O=46;o.scenarios.A=clone(DEFAULTS.scenarios.A);Object.values(o.scenarios).forEach(x=>{delete x.ae4;delete x.ae4Start;});o.global.v2=true;}
   return o;
@@ -1868,11 +1881,11 @@ function run(sc){
   const sdrOn=sdrMode(sc)>0,sdrQ=sdrStartQ(sc)-1,sdrCost=sdrK(sc)*1000;
   const ch={};let spend=sdrCost,wins=0,arr=0,leads=0,opps=0,comm=0,commRev=0;
   for(const c of S.channels){
-    const sp=budget(sc,c.id)*1000;
+    const sp0=budget(sc,c.id)*1000,rel=sc==='A'?num(g.aRelease)*1000*(window.__relK==null?1:window.__relK)*(c.id==='events'?2/3:c.id==='partners'?1/3:0):0,sp=sp0+rel;
     if(c.kind==='abm'){spend+=sp;ch[c.id]={spend:sp,abm:true,active:abmOn};continue;}
     const l2o=Math.min(1,(num(c.l2o)+(abmOn&&c.abmBoost?abmLift:0))/100),o2w=num(c.o2w)/100;
     const a=[0,0,0,0,0,0],aU=[0,0,0,0,0,0],aE=[0,0,0,0,0,0];let L=0,O=0,W=0;
-    w.forEach((wq,q)=>{const s=sp*wq;const l=c.cpl>0?s/c.cpl*rq[q]*cf[q]:0;const o=l*Math.min(1,l2o+(sdrOn&&q>=sdrQ?num(g.sdrLift)/100:0));const x=o*o2w;L+=l;O+=o;W+=x;a[q+1]+=x*f1;a[q+2]+=x*f2;aU[q+1]+=x*f1*u[q];aU[q+2]+=x*f2*u[q];aE[q+1]+=x*f1*(1-u[q]);aE[q+2]+=x*f2*(1-u[q]);});
+    w.forEach((wq,q)=>{const s=sp0*wq+(q>=2?rel/2:0);const l=c.cpl>0?s/c.cpl*rq[q]*cf[q]:0;const o=l*Math.min(1,l2o+(sdrOn&&q>=sdrQ?num(g.sdrLift)/100:0));const x=o*o2w;L+=l;O+=o;W+=x;a[q+1]+=x*f1;a[q+2]+=x*f2;aU[q+1]+=x*f1*u[q];aU[q+2]+=x*f2*u[q];aE[q+1]+=x*f1*(1-u[q]);aE[q+2]+=x*f2*(1-u[q]);});
     const cm=c.commission?W*acvK(c)*1000*g.commission/100:0;
     lines[c.id]=a;LUS[c.id]=aU;LEU[c.id]=aE;acvOf[c.id]=acvK(c)*1000;
     ch[c.id]={spend:sp,leads:L,opps:O,wins:W,arr:W*acvK(c)*1000,comm:0,commRev:cm,l2o,o2w,cpo:O>0?sp/O:null,cpw:W>0?sp/W:null};
@@ -2254,14 +2267,14 @@ function renderAnswer(R){
        ${st('Opportunities','','O')}${ar(`ent ${pct('ovWinE')}`,`mm ${pct('ovWinM')}`,'won')}
        ${st('Contracts','','Lg')}
      </div>
-     <div class="wbo"><div><b data-pv="P"></b><span>pipeline to build</span></div><div><b data-pv="R"></b><span>new ARR</span></div><div><b data-pv="Pm"></b><span>new qualified leads a month</span></div></div>
+     <div class="wbo"><div><b data-pv="P"></b><span>total 2027 pipeline, before inbound converts better</span></div><div><b data-pv="R"></b><span>new ARR</span></div><div><b data-pv="Pm"></b><span>new qualified leads a month</span></div></div>
      <div class="wbb">
        <div class="wbi"><span>Extra logos growth adds</span><b data-pv="bX"></b><em data-pv="bXs"></em></div>
-       <div class="wbi"><span>Marketing CAC per extra logo ${pl('Assumed')}</span><b>ent $${inp('cacE',64,300)}k</b><b>mm $${inp('cacM',64,300)}k</b><em>Try it: change these or the goal</em></div>
+       <div class="wbi"><span>Marketing CAC per extra logo ${pl('Assumed')}</span><b>ent $${inp('cacE',64,300)}k</b><b>mm $${inp('cacM',64,300)}k</b><em class="cdef">marketing spend only, no sales hires</em><em>Try it: change these or the goal</em></div>
        <div class="wbi"><span>CAC payback</span><b data-pv="pbE"></b><b data-pv="pbM"></b><em data-pv="pbS"></em></div>
        <div class="wbi wbbr"><span>Marketing budget it takes in 2027</span><b data-pv="bB"></b><em data-pv="bBs"></em></div>
      </div>
-     <p class="wbnote">CAC here is marketing spend only: sales hires (EMEA AE, SDRs) come on top. It counts marketing spend against only the logos it adds on top of today's inbound, so it differs from the plan cards' CAC, which includes sales. I set the starting values so $3.1M lands near Plan A: they are a starting point to test, not proof of the budget.</p>
+     <p class="wbnote">Marketing spend only; sales hires come on top. The starting values are set so $3.1M lands near Plan A: a starting point to test, not proof. <span data-pv="cacS"></span></p>
      <p class="wbcap" id="wbcap" hidden></p>`);
    sv(ov,'A',f(A));sv(ov,'E',f(E));sv(ov,'H',f(H));sv(ov,'Q',f(Q));sv(ov,'O',f(Ot));sv(ov,'Lg',n0(T));
    sv(ov,'Tn',n0(T));sv(ov,'Tsub',`at ~${k$(rev/(T||1))} average deal (brief: 60)`);
@@ -2269,7 +2282,7 @@ function renderAnswer(R){
    ['ovEntSh','ovE2H','ovH2Q','ovQ2O','ovWinE','ovWinM','ovPerAcc'].forEach(k=>sv(ov,'v'+k,n0(g[k])));sv(ov,'eAcv',k$(ea));sv(ov,'mAcv',k$(ma));
    sv(ov,'P',M(Pt));sv(ov,'R',M(rev));sv(ov,'Pm',f(Q/12));
    {const X=Math.max(0,T-baseLogo),xE=X*es,xM=X*(1-es),cE=num(g.cacE)*1000,cM=num(g.cacM)*1000,B=xE*cE+xM*cM,mkA=(totalBudget('A')+num(g.aBuffer))*1000,slA=num(g.aeHireCost)*1000*0.75+2*num(g.isCost)*1000*0.5,mr=mkA/Math.max(1,mkA+slA);
-    sv(ov,'bX',`~${n0(X)}`);sv(ov,'bXs',`~${n0(xE)} enterprise + ~${n0(xM)} mid-market, on top of ~${n0(baseLogo)} from today's inbound. The bridge starts at ~49 because ~5 new-lead logos land even if nothing is fixed`);
+    sv(ov,'bX',`~${n0(X)}`);{const rA0=run('A'),wB=(num(g.ovEntSh)*num(g.ovWinE)+(100-num(g.ovEntSh))*num(g.ovWinM))/1e4;const oA=rA0.opps+Math.max(0,rA0.bl-num(g.baseLeads))*12*num(g.baseL2O)/100;if(oA>0.5)sv(ov,'cacS',`With the ${k$(slA)} of sales hires, blended CAC is ~$${Math.round((mkA+slA)/oA/wB/1000)}k.`);}sv(ov,'bXs',`~${n0(xE)} enterprise + ~${n0(xM)} mid-market, on top of ~${n0(baseLogo)} from today's inbound. The bridge starts at ~49 because ~5 new-lead logos land even if nothing is fixed`);
     const pb=(c,acv,gm)=>c/(acv*gm/12),rg=(c,acv)=>{const a=pb(c,acv,0.7),b=pb(c,acv,0.6);return Math.round(a)===Math.round(b)?`~${n0(a)}`:`~${n0(a)}–${n0(b)}`;},tgt=num(g.paybackTarget)||18,worst=Math.max(pb(cE,ea,0.6),pb(cM,ma,0.6));
     sv(ov,'pbE',`ent ${rg(cE,ea)} mo`);sv(ov,'pbM',`mm ${rg(cM,ma)} mo`);
     {const e=ov.querySelector('[data-pv="pbS"]');if(e)e.innerHTML=`At 60–70% gross margin. Target under ${n0(tgt)} months: <b class="${worst<tgt?'pbok':'pbno'}">${worst<tgt?'on track':'over target'}</b>`;}
@@ -2284,7 +2297,7 @@ function renderAnswer(R){
      step(3,`~${c0(W.Ot)} opportunities need ~${c0(W.Q)} qualified leads.`,`About ${n0(g.ovQ2O)}% of qualified leads become an opportunity, the middle of the brief's 30–50%. That's ~${n0(W.Q/12)} qualified leads a month. Today Fermat gets ~${n0(g.baseLeads)}.`)+
      step(4,`~${c0(W.Q)} qualified leads need ~${c0(W.H)} hot leads.`,`A hot lead has done 2+ things (visited, viewed, clicked) or left their details. I assume ${n0(g.ovH2Q)}% of them qualify when someone checks them. From my first call with Martí and Pol: AEs only look at hot leads today.`)+
      step(5,`~${c0(W.H)} hot leads need ~${c0(W.E)} people engaged.`,`I assume 1 in ${n0(100/Math.max(1,num(g.ovE2H)))} engaged people gets hot. This is the number marketing owns: reach, content, events and ads all feed it.`)+
-     step(6,`~${c0(W.E)} engaged people means reaching ~${c0(W.A)} accounts.`,`Fermat's universe is small: I estimate 400–500 fashion brands at $100M–$5B across the EU and US. So we go deep, not wide: ~${n0(g.ovPerAcc)} people engaged in each account, about twice a typical buying group. That means multi-threading across the buying committee: Design, Product, Digital, Sourcing, Merchandising, and regional and brand leads. ~${c0(W.A)} accounts × ~${n0(g.ovPerAcc)} people ≈ ~${c0(W.E)} engaged. The exact count depends on scope (pure apparel or also footwear, accessories, athleisure and denim; brand or group level; luxury maisons, licenses and sub-brands), which I lock with Sales and the founders in month 1. <b>A check on this:</b> ~${c0(W.Ot)} opportunities would be ~${n0(W.Ot/(W.A||1)*100)}% of ~${c0(W.A)} accounts if every one came from this list. Today's inbound already brings ~${c0(b0*12*num(g.baseL2O)/100)} a year, and new work needs ~${c0(D.newOpp)}, ~${n0(D.newOpp/(W.A||1)*100)}% of the list. How many inbound brands sit inside the 400–500 is the first thing I'd check. The ~${c0(W.E)} people count all channels and are an upper bound: at ${n0(g.acReach)}% reach, ads touch ~${c0(W.A*num(g.acReach)/100)} accounts.`)+
+     step(6,`~${c0(W.E)} engaged people means reaching ~${c0(W.A)} accounts.`,`Fermat's universe is small: I estimate 400–500 fashion brands at $100M–$5B across the EU and US. So we go deep, not wide: ~${n0(g.ovPerAcc)} people engaged in each account, about twice a typical buying group. That means multi-threading across the buying committee: Design, Product, Digital, Sourcing, Merchandising, and regional and brand leads. ~${c0(W.A)} accounts × ~${n0(g.ovPerAcc)} people ≈ ~${c0(W.E)} engaged. The exact count depends on scope (pure apparel or also footwear, accessories, athleisure and denim; brand or group level; luxury maisons, licenses and sub-brands), which I lock with Sales and the founders in month 1. <b>A check:</b> ~${c0(W.Ot)} opportunities would be ~${n0(W.Ot/(W.A||1)*100)}% of this list if all came from it. Inbound already brings ~${c0(b0*12*num(g.baseL2O)/100)}; new work needs ~${c0(D.newOpp)}. I'd check the overlap first.`)+
      `<p class="whynote">These are my assumptions until month 1, when I check them against real data in the CRM. Today's inbound converts a bit better than new leads, so the plan on the next tabs needs fewer qualified leads than this simple version.</p>`;}}
   // STEP 1
   const S1={T:num(g.targetLogos),Q:D.inQL+D.newQL};
@@ -2296,8 +2309,8 @@ function renderAnswer(R){
   sv(s1,'tK',`${n0(S1.T)} logos need`);sv(s1,'t',`${f(S1.Q)}`);sv(s1,'tS','qualified leads a year');
   sv(s1,'in',f(b0*12));sv(s1,'inS',`${n0(b0)} a month, with no new spend. They win ${f(baseLogo)} logos.`);
   {const gq=D.newQL+lift*12;sv(s1,'need',f(gq));svh(s1,'needS',`${f(gq/12)} a month. They win ${f(newWork)} logos:<span class="gsplit"><span><b>${f(D.newQL)}</b> new leads → ${f(srcLogo)} logos</span><span><b>+${f(lift*12)}</b> more inbound from ads → ${fL} logos</span><span class="up">Inbound grows from ${n0(b0)} to ${f(b0+lift)} a month (+${n0(num(g.inboundLift))}%)</span></span>`);
-   sv(s1,'cpl',M(pipeNew));sv(s1,'cplS',`sourced pipeline a year: ${f(D.newOpp)} opportunities from ${f(D.newQL)} new qualified leads, across ~${Math.round(D.tAcc).toLocaleString('en-US')} target accounts. Plus ${M(pipeLift)} influenced.`);}
-  document.getElementById('s1line').textContent=`${f(b0*12)} today + ${f(lift*12+D.newQL)} from growth = ${f(S1.Q)} qualified leads → ${f(allOpp)} opportunities → ${M(pipeAll)} pipeline.`;
+   sv(s1,'cpl',M(pipeNew));sv(s1,'cplS',`new sourced pipeline built in 2027: ${f(D.newOpp)} opportunities from ${f(D.newQL)} new qualified leads, across ~${Math.round(D.tAcc).toLocaleString('en-US')} target accounts. Plus ${M(pipeLift)} influenced.`);}
+  document.getElementById('s1line').textContent=`${f(b0*12)} today + ${f(lift*12+D.newQL)} from growth = ${f(S1.Q)} qualified leads → ${f(allOpp)} opportunities → ${M(pipeAll)} total 2027 pipeline.`;
   document.getElementById('s1arr').textContent=`${f(baseLogo+newWork)} logos, ${M((baseLogo+newWork)*D.acv)} new ARR: what the pipeline supports. It needs fewer qualified leads than the Workback plan's ~700, because today's inbound converts better than new leads.`;
   // STEP 2 · Row A: today's motion (baseline only, no new spend)
   const SRC=[['inEv','Events'],['inPt','Partners'],['inBr','Brand + inbound']];
@@ -2349,7 +2362,7 @@ function renderAnswer(R){
      <span class="mk" style="left:${pc(D.tg)}%"><em>${n0(D.tg)} target</em></span></div>
      <div class="rcleg"><span><i class="t"></i>${f(baseLogo)} today</span><span><i class="h"></i>${fL} influenced (inbound lift)</span><span><i class="n"></i>${f(srcLogo)} sourced (new leads)</span><span class="rcsi"><b>Sourced:</b> what I commit to · <b>Influenced:</b> measured as a trend, not by deal</span></div>
      <p class="rctxt">${f(baseLogo)} today + ${f(newWork)} new work = <b>${f(tot)} logos</b> the pipeline supports.</p>`;
-   document.getElementById('rcSum').innerHTML=`<span><b>New work:</b> ${M(pipeNew)} sourced pipeline · ${f(srcLogo)} logos · ${M(srcLogo*D.acv)} new ARR. Plus ${M(pipeLift)} influenced from the inbound lift.</span><span><b>All of 2027:</b> ${M(pipeAll)} pipeline · ${f(tot)} logos the pipeline supports · ${M(tot*D.acv)} new ARR.</span><span id="rcCap"></span>`;}
+   document.getElementById('rcSum').innerHTML=`<span><b>New work:</b> ${M(pipeNew)} new sourced pipeline built in 2027 · ${f(srcLogo)} logos · ${M(srcLogo*D.acv)} new ARR. Plus ${M(pipeLift)} influenced from the inbound lift.</span><span><b>All of 2027:</b> ${M(pipeAll)} total 2027 pipeline · ${f(tot)} logos the pipeline supports · ${M(tot*D.acv)} new ARR.</span><span id="rcCap"></span>`;}
   document.getElementById('jobs').innerHTML=`<span class="job j1"><b>Job 1 · Create:</b> ${M(pipeNew)} new pipeline (~${n0(D.newOpp/allOpp*100)}%)</span><span class="job j2"><b>Job 2 · Move:</b> help all ${M(pipeAll)} convert faster</span>`;
   // bets (inside the collapsible)
   const tAcc=D.tiers[0].acc+D.tiers[1].acc,aAcc=Math.max(0,D.tAcc-tAcc-D.paths[0].top);
@@ -2361,21 +2374,23 @@ function renderAnswer(R){
   const stat=(v,l)=>`<div class="fstat"><b>${v}</b><span>${l}</span></div>`;
   const pt=D.paths[0],ex=D.paths[1],dg=D.paths[2];window.__ptLogo=pt.logos;
   const pR=(()=>{const v=D.paths.map(x=>x.pipe/1e5),fl=v.map(Math.floor),tot=Math.round(v.reduce((a,b)=>a+b,0));let r=tot-fl.reduce((a,b)=>a+b,0);const ord=v.map((x,i)=>[x-fl[i],i]).sort((a,b)=>b[0]-a[0]);ord.forEach(([,i])=>{if(r>0){fl[i]++;r--;}});return fl.map(x=>'~$'+(x/10).toFixed(1)+'M');})();
-  const st3=x=>`<div class="fstats f3">${stat(f(x.q/12),'qualified leads a month')}${stat(pR[D.paths.indexOf(x)],'pipeline')}${stat(f(x.logos),'logos')}</div>`;
-  const spA=(()=>{const x=id=>budget('A',id)*1000,buf=num(g.aBuffer)*1000,mk=['linkedin','google','chatgpt','reddit','events','activations','partners','abm'].reduce((a,id)=>a+x(id),0)+buf,r5=v=>Math.round(v/5000)*5000,v=r5(mk*0.05),e=r5(mk*0.05);return {pt:x('partners'),ex:x('events')+x('activations')-e,dg:x('linkedin')+x('google')+x('chatgpt')+x('reddit')-v,abm:x('abm'),v,e,buf,tp:x('abm')+v+e+buf,mk};})();
-  const spl=v=>`<span class="fspend">Plan A spend <b>${k$(v)}</b> · ${n0(v/spA.mk*100)}% of budget</span>`;window.__SPL=[spl(spA.pt),spl(spA.ex),spl(spA.dg)];
-  {const t=document.getElementById('rowT');if(t)t.innerHTML=`<div class="tc-h"><b>Tools &amp; external production</b><span>Supports the bets</span></div>
-    <div class="tc-v"><b>${k$(spA.tp)}</b><span>${n0(spA.tp/spA.mk*100)}% of budget · no leads of its own, it makes the other three work</span></div>
-    <ul class="tc-l"><li>ABM tools (Clay, intent) <b>${k$(spA.abm)}</b></li><li>Open buffer: extra hands, production, outsourcing, decided as signals come in <b>${k$(spA.tp-spA.abm)}</b></li></ul>
-    <span class="tc-t">Plan A marketing: ${k$(spA.mk)}</span>`;}
+  const st3=x=>`<div class="fstats f3">${stat(x===dg?'~'+n1(x.q/12):f(x.q/12),'qualified leads a month')}${stat(pR[D.paths.indexOf(x)],'new sourced pipeline')}${stat(f(x.logos),'logos')}</div>`;
+  const spA=(()=>{const x=id=>budget('A',id)*1000,buf=num(g.aBuffer)*1000,mk=['linkedin','google','chatgpt','reddit','events','activations','partners','abm'].reduce((a,id)=>a+x(id),0)+buf,r5=v=>Math.round(v/5000)*5000,v=r5(mk*0.05),e=r5(mk*0.05);return {pt:x('partners'),ex:x('events')+x('activations'),paid:x('linkedin')+x('google')+x('chatgpt')+x('reddit'),abm:x('abm'),v,e,buf,mk,ch:x};})();
+  const spl=(v,t)=>`<span class="fspend">Plan A spend <b>${t||k$(v)}</b> · ${n0(v/spA.mk*100)}% of budget</span>`;window.__SPL=[spl(spA.pt),spl(spA.ex),spl(spA.paid)];
+  {const t=document.getElementById('rowT'),rl=Math.min(spA.buf,num(g.aRelease)*1000);if(t)t.innerHTML=`<div class="tc-h"><b>Tools &amp; production</b><span>Supports the bets</span></div>
+    <div class="tc-v"><b>${k$(spA.abm+spA.buf)}</b><span>${n0((spA.abm+spA.buf)/spA.mk*100)}% of budget</span></div>
+    <ul class="tc-l"><li>ABM tools (Clay, intent) <b>${k$(spA.abm)}</b></li><li>Held back <b>${k$(spA.buf)}</b></li><li class="tc-n">Held-back money released in H2 to what works (assumed: events and partners): ${k$(rl)}. The other ${k$(spA.buf-rl)} pays for production (video, events, media kits), with no leads.</li></ul>
+    <span class="tc-t">${k$(spA.pt)} + ${k$(spA.ex)} + ${k$(spA.paid)} + ${k$(spA.abm+spA.buf)} = ${k$(spA.mk)}</span>`;}
+  {const c0=id=>spA.ch(id),pc=id=>n0(c0(id)/(spA.paid||1)*100);['linkedin','google','chatgpt','reddit'].forEach(id=>{document.querySelectorAll(`[data-pa="${id}"]`).forEach(e=>e.textContent='~'+k$(c0(id)));document.querySelectorAll(`[data-pp="${id}"]`).forEach(e=>e.textContent=pc(id)+'%');document.querySelectorAll(`[data-pf="${id}"]`).forEach(e=>e.style.flex=String(c0(id)/1000));});
+   const t2=(k,v)=>document.querySelectorAll(`[data-pa="${k}"]`).forEach(e=>e.textContent=v);t2('paid','~'+k$(spA.paid));t2('abm',k$(spA.abm));t2('buf',k$(spA.buf));t2('prod','~'+k$(spA.v+spA.e));}
   document.getElementById('rowD').innerHTML=
     card(0,'p0','Partners',n0(pt.sh*100)+'%','Works today','hi',st3(pt),
-      `<div class="fsec"><span>My bet</span>Give partners a reason to refer: a clear offer and 10–20% commission. More intros from the partners we have, plus US partners who help close.</div><div class="fsec"><span>I'll know by day 90</span><ul><li>Intros a month from the first partners</li><li>${n0(g.ptQual)}% of intros qualify</li></ul></div>`)+
+      `<div class="fsec"><span>My bet</span>Give partners a reason to refer: a clear offer and 10–20% commission. More intros from the partners we have. Partners open doors and lend credibility. Whether US partners refer, help close or both, I test in Q1.</div><div class="fsec"><span>I'll know by day 90</span><ul><li>Intros a month from the first partners</li><li>${n0(g.ptQual)}% of intros qualify</li></ul></div>`)+
     card(1,'p1','Experiential',n0(ex.sh*100)+'%','Works today','hi',st3(ex),
       `<div class="fsec"><span>My bet</span>Use events to meet target accounts: book meetings before, host dinners around them, follow up within 48 hours.</div><div class="fsec"><span>I'll know by day 90</span><ul><li>Meetings per event</li><li>${n0(g.exMeet)}% of people met book a meeting, ${n0(g.exQual)}% of those qualify</li></ul></div><div class="fsec also"><span>Also moves open deals</span>Ads to people at the events we attend (US first; GDPR limits this in Europe), and dinner invites for accounts with an open deal.</div>`)+
     card(2,'p2','Digital',n0(dg.sh*100)+'%','New, to test','lo',
-      `<div class="fmot"><div class="fmrow"><span class="fml">Targeted ABM</span><b>${f(tgtM)}/mo</b></div><span class="fms">${f(tAcc)} named accounts</span>
-        <div class="fmrow"><span class="fml">Always-on</span><b>${f(aoM)}/mo</b></div><span class="fms">${f(aAcc)} accounts in 1:many ABM, plus ${f(lift)}/mo more inbound</span></div>${st3(dg)}`,
+      `<div class="fmot"><div class="fmrow"><span class="fml">Targeted ABM</span><b>~${n1(dg.q/12*tqS)}/mo</b></div><span class="fms">${f(tAcc)} named accounts</span>
+        <div class="fmrow"><span class="fml">Always-on</span><b>~${n1(Math.round(dg.q/12*10)/10-Math.round(dg.q/12*tqS*10)/10)}/mo</b></div><span class="fms">${f(aAcc)} accounts in 1:many ABM, plus ${f(lift)}/mo more inbound</span></div>${st3(dg)}`,
       `<div class="fsec"><span>Targeted ABM · my bet</span><ul><li><b>US: full digital ABM.</b> LinkedIn by account, Influ2 on top contacts, RB2B for site visitors.</li><li><b>EU: events first, SDRs from H2.</b> GDPR limits person-level ads, so LinkedIn targets companies.</li></ul></div>
        <div class="fsec"><span>Always-on · my bet</span>One LinkedIn campaign on our target list from month 4, plus US competitor search. <button class="toA" data-toA>↑ more inbound</button></div>
        <div class="fsec"><span>I'll know by day 90</span><ul><li>ABM pilot, months 2–4: 60–70% of the top 170 accounts reached, 25–30% with 2+ people engaging</li><li>Inbound vs end of 2026. Flat after 2 quarters: I stop always-on</li></ul></div>`);
@@ -2419,13 +2434,15 @@ function renderAnswer(R){
     const slipB=Math.max(0,gB.potWins-gB.closes),cMk=(totalBudget('C')*1000)-people;
     document.getElementById('abcLede').textContent=`Same goal, three budgets: ~${n0(need)} new leads needed. Open a plan to see where its money goes.`;
     const gmM=D.acv*num(g.gm)/100/12,made=leads=>leads*D.l2o*D.o2w+liftLogo,aeNow=(num(g.aesEU)+num(g.aesUS))*num(g.aeHireCost)*1000,sE=Math.min(0.99,Math.max(0.01,num(g.ovEntSh)/100)),oE=(sE/Math.max(0.001,num(g.ovWinE)/100))/((sE/Math.max(0.001,num(g.ovWinE)/100))+((1-sE)/Math.max(0.001,num(g.ovWinM)/100))),
-    met=(mkt,hires,leads,closes,extra)=>{const nw=made(leads)+(extra||0),sales=hires+aeNow*nw/Math.max(1,baseLogo+nw),tot=mkt+sales,cac=nw>0.5?tot/nw:0,cE=cac*oE/sE,cM=cac*(1-oE)/(1-sE),gm=num(g.gm)/100;return {cac,cE,cM,pbE:cE/(num(g.ovEntAcv)*1000*gm/12),pbM:cM/(num(g.ovMmAcv)*1000*gm/12),pb:cac&&gmM>0?cac/gmM:0,arr:closes*D.acv,nw,mk:tot>0?mkt/tot:1,mkt,sales};};
+    infO=r=>Math.max(0,((r&&r.bl)||0)-num(g.baseLeads))*12*num(g.baseL2O)/100,met=(mkt,hires,leads,closes,extra,src,inf)=>{const opps=(src||0)+(inf||0),nw=made(leads)+(extra||0),wE=num(g.ovWinE)/100,wM=num(g.ovWinM)/100,wB=sE*wE+(1-sE)*wM,cpo=opps>0.5?mkt/opps:0,cE=cpo/wE,cM=cpo/wM,cac=cpo/wB,gm=num(g.gm)/100;return {cac,cE,cM,cpo,wB,pbE:cE/(num(g.ovEntAcv)*1000*gm/12),pbM:cM/(num(g.ovMmAcv)*1000*gm/12),pb:cac&&gmM>0?cac/gmM:0,arr:closes*D.acv,nw,mkt,sales:hires,opps,src,inf};};
     const cSdr=rC.sdrCost||0,aeF=0.75,sdF=0.5,ppl27=num(g.aeHireCost)*1000*aeF+2*num(g.isCost)*1000*sdF;
     const fixLogos=gx=>(gx.fu?gx.fu.opp*gx.o2w:0)+(b0+lift)*12*num(g.hoLift)/100*D.inO2W;
-    const mA=met(aMk,ppl27,rA.leads,gA.closes,fixLogos(gA)),mB=met(totalBudget('B')*1000,0,rB.leads,gB.closes),mBf=met(totalBudget('B')*1000,ppl27,rB.leads,gBfix.closes,fixLogos(gBfix)),mC=met(totalBudget('C')*1000-cSdr,cSdr,rC.leads||0,gC.closes),mCf=met(totalBudget('C')*1000-people,ppl27,rA.leads,landRec,fixLogos(gA));
+    const mA=met(aMk,ppl27,rA.leads,gA.closes,fixLogos(gA),rA.opps,infO(rA)),mB=met(totalBudget('B')*1000,0,rB.leads,gB.closes,0,rB.opps,infO(rB)),mBf=met(totalBudget('B')*1000,ppl27,rB.leads,gBfix.closes,fixLogos(gBfix),rB.opps,infO(rB)),mC=met(totalBudget('C')*1000-cSdr,cSdr,rC.leads||0,gC.closes,0,rC.opps||0,infO(rC)),mCf=met(totalBudget('C')*1000-people,ppl27,rA.leads,landRec,fixLogos(gA),rA.opps*(totalBudget('C')*1000-people)/Math.max(1,aMk),infO(rA));window.__cacA=mA;
     const TP=(mk,abm)=>{const r5=v=>Math.round(v/5000)*5000,v=r5(mk*0.05),e=r5(mk*0.05);return {abm,v,e,t:abm+v+e};};
     const bm=(v,lo,hi)=>v>hi?'<b class="bmh">above</b>':v<lo?'<b class="bml">below</b>':'<b class="bmo">in range</b>';
-    const mHTML=m=>`<div class="abcm"><div><b>${m.cac?k$(m.cac):'n/a'}</b><span>CAC per new logo</span><span>${n0(m.mk*100)}% marketing</span></div><div><b>${m.pb?'~'+n0(m.pb)+' mo':'n/a'}</b><span>payback</span></div><div><b>${M(m.arr)}</b><span>2027 new ARR</span></div></div><div class="abcseg"><div><span>Enterprise · ${k$(num(g.ovEntAcv)*1000)} deals</span><b>${k$(m.cE)} CAC · ~${n0(m.pbE)} mo</b><em>${bm(m.cE,30000,70000)} · benchmark $30–70k, 18–24 mo</em></div><div><span>Mid-market · ${k$(num(g.ovMmAcv)*1000)} deals</span><b>${k$(m.cM)} CAC · ~${n0(m.pbM)} mo</b><em>${bm(m.cM,10000,25000)} · benchmark $10–25k, 12–18 mo</em></div></div>`;
+    const pbw=(v,lo,hi)=>v<lo?'faster than benchmark':v<=hi?'in range':'slower than benchmark';
+    const kk=v=>fin(v)&&v>0?'$'+Math.round(v/1000)+'k':'n/a';
+    const mHTML=m=>`<div class="abcseg"><div><span>Enterprise · ${k$(num(g.ovEntAcv)*1000)} deals · ${n0(num(g.ovWinE))}% win</span><b>${kk(m.cE)} CAC · ~${n0(m.pbE)} mo</b><em>CAC ${bm(m.cE,30000,70000)} (benchmark $30–70k) · payback <b>${pbw(m.pbE,18,24)}</b> (18–24 mo)</em></div><div><span>Mid-market · ${k$(num(g.ovMmAcv)*1000)} deals · ${n0(num(g.ovWinM))}% win</span><b>${kk(m.cM)} CAC · ~${n0(m.pbM)} mo</b><em>CAC ${bm(m.cM,10000,25000)} (benchmark $10–25k) · payback <b>${pbw(m.pbM,12,18)}</b> (12–18 mo)</em></div></div><div class="abcm"><div><b>${kk(m.cac)}</b><span>Blended: the average of enterprise and mid-market</span></div><div><b>${m.pb?'~'+n0(m.pb)+' mo':'n/a'}</b><span>payback</span></div><div><b>${M(m.arr)}</b><span>2027 new ARR</span></div></div><p class="cdef2">Marketing spend only. Sales hires come on top. ${kk(m.mkt)} ÷ ~${n0(m.opps)} new opportunities (~${n0(m.src)} sourced + ~${n0(m.inf)} influenced) = ~$${(m.cpo/1000).toFixed(1)}k each, ÷ win rate.</p>`;
     const FL=window.__abcFlip||(window.__abcFlip={});
     const chT=(r,extra,note)=>{const rows=S.channels.filter(c=>(r.ch[c.id]||{}).spend>0).map(c=>{const x=r.ch[c.id];return `<tr><td>${esc(c.name)}</td><td class="num">${k$(x.spend)}</td><td class="num">${x.leads>0.5?n0(x.leads):'—'}</td><td class="num">${x.opps>0.5?n0(x.opps):'—'}</td></tr>`;}).join('');
       const tl=S.channels.reduce((a,c)=>a+((r.ch[c.id]||{}).leads||0),0),to=S.channels.reduce((a,c)=>a+((r.ch[c.id]||{}).opps||0),0),ts=S.channels.reduce((a,c)=>a+((r.ch[c.id]||{}).spend||0),0);
@@ -2479,88 +2496,90 @@ function renderAnswer(R){
         {n:'Experiential',tag:'Works today',c:b('events')+b('activations'),pw:ex.logos*lr,col:'--magenta'},
         {n:'Digital · Targeted ABM',tag:'New, to test',c:b('abm')+b('linkedin')*sh,pw:dg.logos*sh*lr,col:'--blue',note:'US: LinkedIn, Influ2, RB2B · EU: LinkedIn by company'},
         {n:'Digital · Always-on',tag:'New, to test',c:b('linkedin')*(1-sh)+b('google')+b('chatgpt')+b('reddit'),pw:dg.logos*(1-sh)*lr+inLift+aoX,col:'--blue-light',note:'LinkedIn, search, small tests · incl. the inbound lift from ads'}];
-      MK.push({n:'Held-back reserve',tag:'Reserve',c:num(g.aBuffer)*1000,pw:0,col:'--surface-2',note:'Part of the open buffer: released only when a signal needs it'});
-      const SL=[{n:'Hand-off fix',c:0,pw:inUp,note:'more inbound converts'}];
+      {const rl=Math.min(num(g.aBuffer),num(g.aRelease))*1000;MK.push({n:'Held back, released in H2',tag:'Assumed',c:rl,pw:0,col:'--surface-2',note:'held-back money released in H2 to what works (assumed: events and partners). Its contracts are shared across the rows above'});MK.push({n:'Held back, production',tag:'No leads',c:num(g.aBuffer)*1000-rl,pw:0,col:'--surface-2',note:'video, events, media kits'});}
+      const SL=[{n:'Hand-off fix',c:0,pw:inUp,note:`more inbound converts. Its share of all wins, so higher than the bridge's +${(window.__brNums||{}).ho||3}`}];
       if(gx.fu&&gx.fu.opp>0.3)SL.push({n:'2 SDRs, from Q3',c:hires.sdr,pw:gx.fu.opp*gx.o2w,note:'2028 pipeline; adds almost nothing in 2027'});
-      SL.push({n:'EMEA AE, from Q2',c:hires.ae,pw:0,note:`lets AEs close ~${n0(hires.aeAdds)} more deals`});
+      SL.push({n:'EMEA AE, from Q2',c:hires.ae,pw:0,note:`lets AEs close ~${n0(hires.aeAdds)} more deals; converts the leads above; credit sits with the source`});
       const sdL=SL.find(x=>/SDR/.test(x.n)),sdW=sdL&&gx.noSDR!=null?Math.max(0,gx.closes-gx.noSDR):0;if(sdL)sdL.pw=0;
       const pot=inBase+[...MK,...SL].reduce((a,x)=>a+x.pw,0)||1,land=Math.min(1,(gx.closes-sdW)/pot);
       [...MK,...SL].forEach(x=>{x.won=x===sdL?sdW:x.pw*land;x.rev=x.won*D.acv;});
       {const cb=gx.carryBy||{},pOpp=D.pv/Math.max(0.001,gx.o2w),srcW=(pt.logos+ex.logos+dg.logos)*lr||1,srcPw=[pt.logos*lr,ex.logos*lr,dg.logos*sh*lr,dg.logos*(1-sh)*lr];
        MK.forEach((x,i)=>x.p28=(cb.nw||0)*(srcPw[i]||0)/srcW*pOpp);SL.forEach(x=>x.p28=/SDR/.test(x.n)?(cb.is||0)*pOpp:0);}
-      {const ao=MK[3],inf=(inLift+aoX)*land*D.acv,src=Math.max(0,ao.rev-inf);ao.note=`LinkedIn, search, small tests · revenue is a blend: ${k$(src)} sourced + ${k$(inf)} influenced (inbound lift from ads)`;}
+      {const ao=MK[3],inf=(inLift+aoX)*land*D.acv,src=Math.max(0,ao.rev-inf);ao.note='LinkedIn, search, small tests · influenced = inbound lift from ads';ao.two=`${k$(src)} sourced · ${k$(inf)} influenced`;window.__rcSrc=MK.reduce((y,x)=>y+x.won,0)-(inLift+aoX)*land;}
       const all=[...MK,...SL],mx=Math.max(...all.map(x=>x.rev),1),baseRev=inBase*land*D.acv,R$=v=>v>=995000?M(v):k$(v);
-      const row=x=>`<tr><td>${x.col?`<i class="rcdot" style="background:var(${x.col})"></i>`:''}<b>${esc(x.n)}</b>${x.tag?` <em class="rctag">${x.tag}</em>`:''}${x.note?`<span>${x.note}</span>`:''}</td><td class="num">${x.c>500?k$(x.c):'$0'}</td><td class="rcw"><i class="rcbi" style="width:${x.rev>500?Math.max(1,x.rev/mx*70):0}%"></i><em>${x.rev>500?R$(x.rev):'—'}</em></td><td class="num p28">${x.p28>500?R$(x.p28):'—'}</td></tr>`;
+      const row=x=>`<tr><td>${x.col?`<i class="rcdot" style="background:var(${x.col})"></i>`:''}<b>${esc(x.n)}</b>${x.tag?` <em class="rctag">${x.tag}</em>`:''}${x.note?`<span>${x.note}</span>`:''}</td><td class="num">${x.c>500?k$(x.c):'$0'}</td><td class="rcw"><i class="rcbi" style="width:${x.rev>500?Math.max(1,x.rev/mx*70):0}%"></i><em>${x.two?x.two:x.rev>500?R$(x.rev):'—'}</em></td><td class="num p28">${x.p28>500?R$(x.p28):'—'}</td></tr>`;
       const sum=a=>a.reduce((s,x)=>s+x,0),mkC=sum(MK.map(x=>x.c)),mkR=sum(MK.map(x=>x.rev)),slC=sum(SL.map(x=>x.c)),slR=sum(SL.map(x=>x.rev)),mkP=sum(MK.map(x=>x.p28||0)),slP=sum(SL.map(x=>x.p28||0)),tp=TP(mkC,b('abm')),bufC=num(g.aBuffer)*1000;
-      return `<div class="skh"><b>${title}</b><span>What we spend in 2027, what closes this year, and the pipeline it leaves for 2028 (deals still open at year end; the sales cycle is ~${n0(num(g.cycle))} months). Tentative attribution.</span></div>
-        <table class="rc rc2"><thead><tr><th>Marketing</th><th class="num">2027 spend</th><th>2027 closed ARR</th><th class="num">Pipeline for 2028</th></tr></thead>
+      return `<div class="skh"><b>${title}</b><span>What we spend in 2027, what closes this year, and the pipeline it leaves for 2028 (deals still open at year end; the sales cycle is ~${n1(num(g.cycle))} months). Tentative attribution.</span></div>
+        <table class="rc rc2"><thead><tr><th>Marketing</th><th class="num">2027 spend</th><th>2027 closed ARR</th><th class="num">Pipeline still open into 2028</th></tr></thead>
         <tbody>${MK.map(row).join('')}<tr class="sub"><td><b>Marketing total</b></td><td class="num">${k$(mkC)}</td><td><b>${R$(mkR)}</b></td><td class="num"><b>${R$(mkP)}</b></td></tr>
-        <tr class="tpr"><td colspan="4"><b>Inside the marketing total: tools &amp; external production, ${k$(tp.t+bufC)}</b><span>ABM tools ${k$(tp.abm)} · open buffer ${k$(tp.t+bufC-tp.abm)} for extra hands, production and outsourcing, decided as signals come in. The other ${k$(mkC-tp.t-bufC)} is program and channel spend.</span></td></tr></tbody>
+        <tr class="tpr"><td colspan="4"><span>Digital ${k$(MK[2].c+MK[3].c)} (ABM ${k$(MK[2].c)} + always-on ${k$(MK[3].c)}) = paid digital ${k$(MK[2].c+MK[3].c-b('abm'))} + ABM tools ${k$(b('abm'))}. Partners and Experiential show the base budget; the H2 release sits in its own row.</span><span>Tools &amp; production ${k$(tp.abm+bufC)} = ABM tools ${k$(tp.abm)} + ${k$(bufC)} held back.</span></td></tr></tbody>
         <thead><tr><th>Sales</th><th></th><th></th><th></th></tr></thead>
         <tbody>${SL.map(row).join('')}<tr class="sub"><td><b>Sales total</b></td><td class="num">${k$(slC)}</td><td><b>${R$(slR)}</b></td><td class="num"><b>${R$(slP)}</b></td></tr>
-        <tr class="tot"><td><b>Total new spend</b></td><td class="num">${k$(mkC+slC)}</td><td><b>${R$(mkR+slR)}</b> new ARR</td><td class="num"><b>${R$(mkP+slP)}</b></td></tr></tbody></table>
-        <p class="skp">Plus ${M(baseRev)} from today's inbound, with no new spend: <b>${M(gx.closes*D.acv)}</b> in total for 2027. This table shares out every 2027 win by source. Compared with changing nothing (~${n0((window.__brNums||{}).base||0)} logos), the <b>net gain is ~${n0(gx.closes-((window.__brNums||{}).base||0))} logos, ${M((gx.closes-((window.__brNums||{}).base||0))*D.acv)}</b>: that is the number I'd use.</p>`;};
+        <tr class="tot"><td><b>Total new spend</b></td><td class="num">${k$(mkC+slC)}</td><td><b>${R$(mkR+slR)}</b> new ARR</td><td class="num"><b>${R$(mkP+slP)}</b></td></tr>
+        <tr class="tot net"><td colspan="4"><b>Net vs. the baseline (the brief's $310k, no sales changes): ~+${n0(gx.closes-((window.__brNums||{}).base||0))} logos, ${M((gx.closes-((window.__brNums||{}).base||0))*D.acv).replace('~','~+')} in 2027</b> (the ${R$(mkR+slR)} shares out every win, including ones that would have happened anyway)</td></tr></tbody></table>
+        <p class="skp">Budget moves use sourced revenue only. The bridge's baseline already includes ~${n0(need)} new leads from marketing spend.</p>
+        <p class="skp">Plus ${M(baseRev)} from today's inbound, with no new spend: <b>${M(gx.closes*D.acv)}</b> in total for 2027.</p>`;};
     const col=(cls,tag,title,big,rows,m,back)=>`<div class="abcc ${cls}${window.__abcSel===cls?' sel':''}"><div class="abcf"><span class="abct">${tag}</span><b class="abch">${title}</b><b class="abcb">${big}</b>${m?mHTML(m):''}${rows.map(([k,v])=>`<div class="abcr"><span>${k}</span><p>${v}</p></div>`).join('')}<button type="button" class="fbtn" data-abcflip="${cls}">${window.__abcSel===cls?'Hide the receipt ↑':'See the receipt ↓'}</button></div>
       <div class="abck"><span class="abct">${tag} · channel by channel</span>${back}<button type="button" class="fbtn" data-abcflip="${cls}">↺ Back</button></div></div>`;
     window.__abcPanels={};
     const ppl=[['Hand-off fix (lead scoring)',0],['EMEA AE, hired Q2',num(g.aeHireCost)*1000],['2 SDRs, from Q3',2*num(g.isCost)*1000]];
     // A's mix, scaled to other budgets (for B and C "what if")
-    const Ab=S.scenarios.A.budget,keepA={...Ab},runMix=k=>{Object.keys(keepA).forEach(id=>Ab[id]=keepA[id]*k);try{return run('A');}finally{Object.keys(keepA).forEach(id=>Ab[id]=keepA[id]);}};
+    const Ab=S.scenarios.A.budget,keepA={...Ab},runMix=k=>{Object.keys(keepA).forEach(id=>Ab[id]=keepA[id]*k);window.__relK=k;try{return run('A');}finally{window.__relK=null;Object.keys(keepA).forEach(id=>Ab[id]=keepA[id]);}};
     const FX={...LV0,aeRegion:'EU'},HO={lvHO:true},ALL={lvHO:true,lvIS:true,lvISfrom:3,lvAE:true,lvAEfrom:2};
     const bsA=num(g.aBuffer)/Math.max(1,totalBudget('A')+num(g.aBuffer)),bMix=runMix(totalBudget('B')*(1-bsA)/Math.max(1,totalBudget('A'))),gBm=goalPlanV(R,sc,{...FX,fixNewQL:Math.max(0.01,bMix.leads),...QW(bMix)}),gBmh=goalPlanV(R,sc,{...FX,...HO,fixNewQL:Math.max(0.01,bMix.leads),...QW(bMix)}),gBall=goalPlanV(R,sc,{...FX,...ALL,fixNewQL:Math.max(0.01,bMix.leads),...QW(bMix)});
     const cMkt=totalBudget('C')*1000-people,cMix=runMix(cMkt*(1-bsA)/Math.max(1,totalBudget('A')*1000)),gCm=goalPlanV(R,sc,{...FX,...ALL,fixNewQL:Math.max(0.01,cMix.leads),...QW(cMix)}),gCm0=goalPlanV(R,sc,{...FX,...ALL,fixNewQL:Math.max(0.01,cMix.leads)});
-    const bMk=b=>{const x=id=>budget('A',id)*1000;return [['Partners',x('partners')],['Experiential',x('events')+x('activations')],['Digital',x('linkedin')+x('google')+x('chatgpt')+x('reddit')+x('abm')],['Extra hands &amp; buffer',num(g.aBuffer)*1000]];};
+    const bMk=b=>{const x=id=>budget('A',id)*1000;return [['Partners',x('partners')],['Experiential',x('events')+x('activations')],['Digital',x('linkedin')+x('google')+x('chatgpt')+x('reddit')],['Tools &amp; production',x('abm')+num(g.aBuffer)*1000,` (${k$(x('abm'))} ABM tools + ${k$(num(g.aBuffer)*1000)} held back; ${k$(num(g.aRelease)*1000)} of it released in H2 to what works, assumed: events and partners)`]];};
     const step=(lab,v,d)=>`<div class="stp"><span>${lab}</span><b>~${n0(v)}</b>${d!=null?`<em class="${Math.round(v)-Math.round(v-d)>0?'up':Math.round(v)-Math.round(v-d)<0?'dn':'flat'}">${(x=>x>0?'+'+x:x<0?'−'+(-x):'±0')(Math.round(v)-Math.round(v-d))}</em>`:''}</div>`;
     const card=(cls,tag,verdict,vcls,spend,m,body,btn)=>`<div class="abcc ${cls}${window.__abcSel===cls?' sel':''}"><div class="abcf"><span class="abct">${tag}</span>
       <b class="abcb">${verdict}</b><span class="vrd ${vcls}"></span><b class="abch">${spend}</b>${mHTML(m)}${body}${btn?`<button type="button" class="fbtn" data-abcflip="${cls}">${window.__abcSel===cls?'Hide the receipt ↑':'See the receipt ↓'}</button>`:''}</div></div>`;
     el.innerHTML=
-      card('a','A · My plan · works',`~${rgL(gA0.closes,gA.closes)} of ${n0(D.tg)}`,'ok',`2027: ${k$(aMk)} marketing + ${k$(ppl27)} sales`,mA,
-        `<div class="abcr"><span>Spend follows my bets</span><p>${bMk().map(([n,v])=>`${n} ${k$(v)}`).join(' · ')}</p></div>
+      card('a','A · My plan · works',`~${n0(gA.closes)} of ${n0(D.tg)}`,'ok',`2027: ${k$(aMk)} marketing + ${k$(ppl27)} sales`,mA,
+        `<div class="abcr"><span>Spend follows my bets</span><p>${bMk().map(([n,v,t])=>`${n} ${k$(v)}${t||''}`).join(' · ')}</p></div>
          <div class="abcr"><span>90-day plan</span><p>Month 1: hand-off fix, list to ~${Math.round(D.tAcc).toLocaleString('en-US')} · Q2: EMEA AE, always-on · Q3: 2 SDRs</p></div>`,true)+
       card('b','B · $310k (the brief) · falls short',`~${n0(gB.closes)} of ${n0(D.tg)}`,'bad',`2027: ${k$(totalBudget('B')*1000)} marketing, no sales change`,mB,
         `<div class="abcr"><span>Why it falls short</span><p>No hand-off planning: leads wait and go cold, and AEs fill up by H2.</p></div>
-         <div class="abcr"><span>How it gets better</span>${step('As given',gB.closes)}${step('Same $310k in my bets\' mix',gBm.closes,gBm.closes-gB.closes)}<p class="small">More leads alone don't help: without a hand-off plan they go cold.</p>${step('+ hand-off fix (free)',gBmh.closes,gBmh.closes-gBm.closes)}${step(`+ EMEA AE and SDRs (${k$(ppl27)} in 2027)`,gBall.closes,gBall.closes-gBmh.closes)}</div>`,false)+
+         <div class="abcr"><span>How it gets better</span>${step('As given',gB.closes)}${step('Same $310k in my bets\' mix, without the hand-off fix',gBm.closes,gBm.closes-gB.closes)}<p class="small">More leads alone don't help: without a hand-off plan they go cold.</p>${step('With the free hand-off fix',gBmh.closes,gBmh.closes-gBm.closes)}${step(`+ EMEA AE and SDRs (${k$(ppl27)} in 2027)`,gBall.closes,gBall.closes-gBmh.closes)}</div>`,false)+
       card('c','C · $550k · works if money moves to sales',`~${n0(gC.closes)} of ${n0(D.tg)}`,'mid',`2027: ${k$(totalBudget('C')*1000)} budget`,mC,
         `<div class="abcr"><span>Why it falls short as given</span><p>More leads than AEs can take: the extra ones go cold.</p></div>
-         <div class="abcr"><span>How it works</span>${step('As given',gC.closes)}${step(`Move ${k$(people)} to sales, ${k$(cMkt)} left in my bets' mix`,gCm.closes,gCm.closes-gC.closes)}<p class="small">Same total budget. ${cMkt>aMk?`${k$(cMkt-aMk)} more marketing than Plan A.`:''}</p></div>`,false);
+         <div class="abcr"><span>How it works</span>${step('As given',gC.closes)}${step(`Move ${k$(people)} to sales, ${k$(cMkt)} left in my bets' mix`,gCm.closes,gCm.closes-gC.closes).replace(`~${n0(gCm.closes)}`,`~${rgL(gCm0.closes,gCm.closes)}`)}<p class="small">Same total budget. ${cMkt>aMk?`${k$(cMkt-aMk)} more marketing than Plan A.`:''}</p></div>`,false);
     const aeAddsA=gA.closes-goalPlanV(R,sc,{...LV0,lvHO:true,lvIS:true,lvISfrom:3,lvAE:false,aeRegion:'EU',fixNewQL:Math.max(0.01,rA.leads),...QW(rA)}).closes;
     {const BQ=Math.max(0.01,need),bp=o=>goalPlanV(R,sc,{...FX,fixNewQL:BQ,...o}),s0=bp({}),s1=bp(HO),s2=bp({...HO,lvAE:true,lvAEfrom:2}),s3=bp({...HO,lvAE:true,lvAEfrom:2,lvIS:true,lvISfrom:3});
      const cl=(x,k)=>[x.simEU,x.simUS].reduce((a,sm)=>a+sm.closed.reduce((y,c)=>y+(c[k]||0),0),0),inB=cl(s0,'base'),nwB=Math.round(s0.closes)-Math.round(inB);
      const opp=s0.newQL*s0.l2o,gapL=gA.closes-s0.closes,av=D.acv,dl=(a,b)=>{const x=Math.round(a)-Math.round(b);return x>0?'+'+x:x<0?'−'+(-x):'±0';};
      const tile=(cls,lab,v,d,sub)=>`<div class="brt ${cls}"><span class="brl">${lab}</span><div class="brv"><b>~${n0(v)}</b>${d?`<em>${d}</em>`:''}</div><span class="brs">${sub}</span></div>`;
-     window.__brNums={base:s0.closes,end:gA.closes,endT:rgL(gA0.closes,gA.closes)};window.__aeAdd=Math.max(0,Math.round(s2.closes)-Math.round(s1.closes));window.__gA=gA;window.__tAcc=D.tAcc;window.__ptAcc=D.paths[0].top;
-     window.__bridgeHTML=`<div class="brg">${tile('base','Baseline: nothing changes',s0.closes,null,`<b>${M(s0.closes*av)}.</b> ~${n0(inB)} from today's inbound + ~${n0(nwB)} from ~${n0(s0.newQL)} new qualified leads. AEs can call ~${n0(s0.qualCap)} of ~${n0(s0.screens)} leads a month and carry ~${n0(s0.deals)} open deals vs ${n0(g.maxDeals)}, so most new leads go cold`)}
+     window.__brNums={ho:Math.round(s1.closes)-Math.round(s0.closes),base:s0.closes,end:gA.closes,endT:n0(gA.closes)};window.__aeAdd=Math.max(0,Math.round(s2.closes)-Math.round(s1.closes));window.__gA=gA;window.__tAcc=D.tAcc;window.__ptAcc=D.paths[0].top;
+     window.__bridgeHTML=`<div class="brg">${tile('base',"Baseline: the brief's $310k, no sales changes",s0.closes,null,`<b>${M(s0.closes*av)}.</b> ~${n0(inB)} from today's inbound + ~${n0(nwB)} from ~${n0(s0.newQL)} new qualified leads. I assume AEs take ~${n0(s0.qualCap)} first meetings a month; ~${n0(s0.screens)} leads arrive`)}
        ${tile('fx','+ Hand-off fix, month 1',s1.closes,dl(s1.closes,s0.closes),'Free. Hot leads reach an AE fast, so fewer go cold')}
        ${tile('fx','+ EMEA AE, from Q2',s2.closes,dl(s2.closes,s1.closes),'Ready when AEs fill up in H2')}
        ${tile('fx','+ 2 SDRs, from Q3',s3.closes,dl(s3.closes,s2.closes),`Mostly 2028: ~${n0((s3.carryBy||{}).is||0)} more deals close next year`)}
-       ${tile('fx',"+ Plan A's channel mix",gA.closes,dl(gA.closes,s3.closes),`~${n0(rA.leads)} leads instead of ~${n0(need)}, and more from events and partners, which close better (+${n0((window.__mixQ.A-1)*100)}% win rate vs the brief's mix)`)}
+       ${tile('fx',"+ Plan A's channel mix",gA.closes,dl(gA.closes,s3.closes),`~${n0(rA.leads)} new leads instead of ~${n0(need)} (inbound lift not included), more from events and partners: +${n0((window.__mixQ.A-1)*100)}% win rate, assumed`)}
        ${tile('brend','Plan A · 2027',gA.closes,null,`<b>${M(gA.closes*av)} new ARR.</b> Goal: ${n0(D.tg)}`)}</div>
-       <p class="brn">The gap is <b>~${n0(gapL)} logos, ${M(gapL*av)}</b>. New channels bring ~${n0(s0.newQL)} qualified leads (~${n0(opp)} opportunities); the hand-off fix and sales capacity turn them into contracts. Each step adds only its own logos, so nothing is counted twice. The last step leans on an assumption, that events and partners close better than paid: without it Plan A lands ~${n0(gA0.closes)}, so read it as <b>${rgL(gA0.closes,gA.closes)}</b>.</p>`;
+       <p class="brn">The baseline already counts ~${n0(nwB)} from new leads, so <b>~${n0(gapL)} logos, ${M(gapL*av)}</b> are left. Each step adds only its own logos. The last steps assume events and partners close better than paid (without it ~${n0(gA0.closes)}), and ${k$(num(g.aRelease)*1000)} of held-back money released in H2. Q4 leads mostly close in 2028, so the last logo is a little generous.</p>`;
      ['brG','brD','brM'].forEach(id=>{const x=document.getElementById(id);if(x)x.innerHTML=window.__bridgeHTML;});
-     {const c=document.getElementById('rcCap');if(c)c.innerHTML=`<b>What closes in 2027</b> depends on sales capacity: ~${n0(s0.closes)} with today's team, ~${rgL(gA0.closes,gA.closes)} with the fixes and Plan A. <button class="linkbtn" data-go="model" data-scrollto="brM">See the bridge →</button>`;}}
+     {const c=document.getElementById('rcCap');if(c)c.innerHTML=`<b>What closes in 2027</b> depends on sales capacity: ~${n0(s0.closes)} with today's team, ~${n0(gA.closes)} with the fixes and Plan A. <button class="linkbtn" data-go="model" data-scrollto="brM">See the bridge →</button>`;}}
     const hiresA={sdr:2*num(g.isCost)*1000*sdF,ae:num(g.aeHireCost)*1000*aeF,aeAdds:window.__aeAdd!=null?window.__aeAdd:Math.max(0,aeAddsA)},aBase=totalBudget('A')*1000;
     const atK=k=>{const r=runMix(k),gx=goalPlanV(R,sc,{...FX,...ALL,fixNewQL:Math.max(0.01,r.leads),...QW(r)});gx.noSDR=goalPlanV(R,sc,{...FX,...HO,lvAE:true,lvAEfrom:2,fixNewQL:Math.max(0.01,r.leads),...QW(r)}).closes;return {r,gx,k};};
     const REF={linkedin:95,google:45,chatgpt:10,reddit:5,events:80,partners:45,abm:25},runBud=bud=>{const keep={...Ab};Object.keys(Ab).forEach(id=>delete Ab[id]);Object.assign(Ab,bud);try{return run('A');}finally{Object.keys(Ab).forEach(id=>delete Ab[id]);Object.assign(Ab,keep);}};
     const rRef=runBud(REF),gl=(r,ids)=>ids.reduce((a,id)=>a+((r.ch[id]||{}).leads||0),0),DIG=['linkedin','google','chatgpt','reddit'],shA=window.__tqS||0.5;
     const fxA=(()=>{const dR=gl(rRef,DIG)||1,dN=gl(rA,DIG);return {p:gl(rA,['partners'])/(gl(rRef,['partners'])||1),e:gl(rA,['events','activations'])/(gl(rRef,['events','activations'])||1),ao:Math.max(0,1+(dN-dR)/(dR*(1-shA)))};})();
     window.__rcptA=k=>{const x=atK(k);return rcptA(x.gx,'A · My plan: the receipt',hiresA,k,x.r.leads/Math.max(1,rA.leads),fxA);};
-    const curve=[0.5,0.75,1,1.5,2,2.5].map(k=>{const x=atK(k),gx=x.gx;return {k,sp:aBase*k+num(g.aBuffer)*1000,c:gx.closes,arr:gx.closes*D.acv,pipe:(gx.nwSQL*gx.l2o+(gx.fu?gx.fu.opp:0))*D.pv,carry:Math.max(0,gx.potWins-gx.closes)};});
+    const curve=[0.5,0.75,1,1.5,2,2.5].map(k=>{const x=atK(k),gx=x.gx;rcptA(gx,'',hiresA,k,x.r.leads/Math.max(1,rA.leads),fxA);return {k,src:window.__rcSrc||0,sp:aBase*k+num(g.aBuffer)*1000,c:gx.closes,arr:gx.closes*D.acv,pipe:(gx.nwSQL*gx.l2o+(gx.fu?gx.fu.opp:0))*D.pv,carry:Math.max(0,gx.potWins-gx.closes)};});
     {const cap=Math.max(...curve.map(c=>c.c)),T0=num(g.targetLogos),wc=document.getElementById('wbcap'),bx=document.querySelector('#ov [data-pv="bB"]'),over=Math.round(T0)>Math.round(cap);
      if(wc){wc.hidden=!over;if(over){const per=Math.max(1,num(g.aeCap)*4),n=Math.ceil((T0-cap)/per),w=n===1?'AE':'AEs';
        wc.innerHTML=`<b>Marketing alone can't buy this goal.</b> With the planned hires the AEs close ~${n0(cap)} contracts in 2027. ${n0(T0)} needs about ${n} more ${w} in place from Q1 (~${k$(n*num(g.aeHireCost)*1000)} a year, ~${n0(per)} contracts each), on top of this marketing budget.${(window.__wb||{}).A>num(g.abmAccounts)?` It also needs ~${Math.round(window.__wb.A).toLocaleString('en-US')} accounts, more than the 400–500 brands in the market.`:''}`;
        if(bx)bx.textContent=bx.textContent.replace(/ \+.*$/,'')+` + ${n} more ${w}`;}}}
-    const kNow=window.__rk||1,curHTML=`<div class="rcv">${curve.map((p,i)=>{const prev=curve[i-1],d=prev?p.c-prev.c:null;return `<div class="${Math.abs(p.k-1)<0.01?'now':''}"><span>${k$(p.sp)}</span><b>~${n0(p.c)}</b><em>${M(p.arr)}</em><em class="pp">${M(p.pipe)} pipeline</em><em class="cy">~${n0(p.carry)} deals into 2028</em>${d!=null?`<i class="${d>=1?'up':'flat'}">${d>=0.5?'+'+n0(d):'+0'}</i>`:''}</div>`;}).join('')}</div>`;
+    const kNow=window.__rk||1,curHTML=`<div class="rcv">${curve.map((p,i)=>{const prev=curve[i-1],d=prev?p.c-prev.c:null;return `<div class="${Math.abs(p.k-1)<0.01?'now':''}"><span>${k$(p.sp)}</span><b>~${n0(p.c)}</b><em class="mk">~${n0(Math.round(p.c)-Math.round(p.src))} inbound, hand-off, AE, SDRs + ~${n0(p.src)} new leads</em><em>${M(p.arr)}</em><em class="pp">${M(p.pipe)} new pipeline, incl. SDR follow-up</em><em class="cy">~${n0(p.carry)} deals into 2028</em>${d!=null?`<i class="${d>=1?'up':'flat'}">${d>=0.5?'+'+n0(d):'+0'}</i>`:''}</div>`;}).join('')}</div>`;
     const sat=curve.find((p,i)=>i>2&&p.c-curve[i-1].c<1);
-    const sliderA=`<div class="rsl"><div class="rslh"><b>Try a bigger budget, same split</b><span>Marketing budget: <b id="rslv">${k$(aBase*kNow+num(g.aBuffer)*1000)}</b> · sales hires stay the same</span></div><p class="small" style="margin:4px 0 0">Each step: contracts and new ARR in 2027, the new pipeline it builds (marketing + SDR follow-up), and the deals that carry into 2028.</p>
+    const sliderA=`<div class="rsl"><div class="rslh"><b>Try a bigger budget, same split</b><span>Marketing budget: <b id="rslv">${k$(aBase*kNow+num(g.aBuffer)*1000)}</b> · sales hires stay the same</span></div><p class="small" style="margin:4px 0 0">New pipeline = the leads each budget buys + SDR follow-up. The ~${M(pipeNew).replace('~','')} sourced pipeline counts only the ~${n0(need)} leads the goal needs.</p>
       <input type="range" id="rsl" min="0.5" max="2.5" step="0.05" value="${kNow}" aria-label="Marketing budget">
       ${curHTML}<p class="small">${sat?`Past ~${k$(curve[curve.indexOf(sat)-1].sp)}, more marketing adds little in 2027: the AEs are full. It still builds pipeline (${M(curve[0].pipe)} at ${k$(curve[0].sp)} → ${M(curve[curve.length-1].pipe)} at ${k$(curve[curve.length-1].sp)}), and more deals carry into 2028. To turn that into 2027 revenue, add sales capacity first.`:'Each step still adds contracts at this level.'}</p></div>`;
     window.__abcPanels={a:sliderA+`<div id="rcptBody">${window.__rcptA(kNow)}</div>`,b:rcpt(rB,gB,'B · $310k: the receipt',{}),c:rcpt(rC,gC,'C · $550k: the receipt',{sdr:cSdr,sdrName:'SDR agency (in the budget)'})};
     {const pd=document.getElementById('abcd'),sel=window.__abcSel;if(pd){pd.innerHTML=sel&&window.__abcPanels[sel]?window.__abcPanels[sel]:'';pd.style.display=sel?'block':'none';}}
     {const bb=sc0=>{const x=id=>budget(sc0,id)*1000;return {paid:x('linkedin')+x('google')+x('chatgpt')+x('reddit'),ev:x('events')+x('activations'),pt:x('partners'),abm:x('abm')};};
-     const split=(v,mk,bs)=>{bs=bs||0;const raw=v.paid+v.ev+v.pt+v.abm||1,k=mk*(1-bs)/raw,w={paid:v.paid*k,ev:v.ev*k,pt:v.pt*k,abm:v.abm*k},t=TP(mk,w.abm);return {pt:w.pt,ev:w.ev-t.e,paid:w.paid-t.v,tp:t.t+mk*bs,mk};};
+     const split=(v,mk,bs)=>{bs=bs||0;const raw=v.paid+v.ev+v.pt+v.abm||1,k=mk*(1-bs)/raw,w={paid:v.paid*k,ev:v.ev*k,pt:v.pt*k,abm:v.abm*k},t=TP(mk,w.abm);return {pt:w.pt,ev:w.ev,paid:w.paid,tp:w.abm+mk*bs,prod:t.v+t.e,mk};};
      const cMk0=totalBudget('C')*1000-cSdr;
      const cols=[
-       {h:'Scenario B',sub:'$310k envelope · reallocated',m:split(bb('A'),totalBudget('B')*1000,bsA),sales:0,sn:'none; hand-off fix is free',x:gBmh,g0:gB,cls:''},
+       {h:'Scenario B',sub:'$310k envelope · reallocated',m:split(bb('A'),totalBudget('B')*1000,bsA),sales:0,sn:'none; hand-off fix is free',x:gBmh,g0:gB,wo:gBm,cls:''},
        {h:'Scenario C',sub:`$550k envelope · ${k$(people)} moved to sales`,m:split(bb('A'),cMkt,bsA),sales:people,sn:'EMEA AE + 2 SDRs, full year',x:gCm,g0:gC,cls:''},
        {h:'Recommended plan',sub:`${k$(aMk+ppl27)} in 2027 · hires start part-year`,m:split(bb('A'),aMk,bsA),sales:ppl27,sn:'EMEA AE from Q2, 2 SDRs from Q3',x:gA,g0:null,cls:'mine'}];
      const ks=v=>v>500?k$(v):'$0',gv=c=>c.g0?`<span>~${n0(c.g0.closes)} as given</span>`:'';
@@ -2569,17 +2588,17 @@ function renderAnswer(R){
      const el2=document.getElementById('realloc');if(el2)el2.innerHTML=`<table class="rl2"><thead><tr><th></th>${cols.map(c=>`<th class="${c.cls}"><b>${c.h}</b><span>${c.sub}</span></th>`).join('')}</tr></thead><tbody>
        ${sec('Marketing')}
        ${r('Partners',c=>ks(c.m.pt))}
-       ${r('Experiential',c=>ks(c.m.ev))}
+       ${r('Events &amp; experiential',c=>ks(c.m.ev))}
        ${r('Paid digital',c=>ks(c.m.paid))}
-       ${r('Tools &amp; external production',c=>ks(c.m.tp))}
+       ${r('Tools &amp; production',c=>ks(c.m.tp))}
        ${r('Marketing subtotal',c=>ks(c.m.mk),'sub')}
        ${sec('Sales')}
        ${r('Sales hires <span>2027 cost</span>',c=>`${ks(c.sales)}<span>${c.sn}</span>`)}
        ${r('Total 2027 spend',c=>ks(c.m.mk+c.sales),'tot')}
-       ${r('2027 logos',c=>`<b>~${c.x===gA?rgL(gA0.closes,gA.closes):c.x===gCm?rgL(gCm0.closes,gCm.closes):n0(c.x.closes)} of ${n0(D.tg)}</b>${c.g0?`<span>~${n0(c.g0.closes)} as given</span>`:''}`,'big')}
+       ${r('2027 logos',c=>`<b>~${c.x===gA?n0(gA.closes):c.x===gCm?rgL(gCm0.closes,gCm.closes):n0(c.x.closes)} of ${n0(D.tg)}</b>${c.wo?`<span>with the free hand-off fix (~${n0(c.wo.closes)} without)</span>`:''}${c.g0?`<span>~${n0(c.g0.closes)} as given</span>`:''}`,'big')}
        ${r('2027 new ARR',c=>`<b>${M(c.x.closes*D.acv)}</b>${c.g0?`<span>${M(c.g0.closes*D.acv)} as given</span>`:''}`,'big')}</tbody></table>
        <p class="small muted mt">Reallocated = the same envelope, spent in my bets' mix. Each plan's win rate follows its channel mix (events and partners close better than paid digital), measured against the brief's mix. Grey: the brief's split as given. B still needs hires on top to reach ~${n0(gBall.closes)}. The recommended plan and C reallocated fund the same marketing and the same hires: ${k$(aMk+ppl27)} is the 2027 cost because the AE starts in Q2 and the SDRs in Q3. Over a full year it runs at ${k$(aMk+people)}.</p>`;}
-    window.__abcM={A:{spend:aMk,hires:people,hireTxt:'EMEA AE (Q2) + 2 SDRs (Q3)',g:gA,m:mA},B:{spend:totalBudget('B')*1000,hires:0,hireTxt:'None',g:gB,m:mB},C:{spend:totalBudget('C')*1000,hires:0,hireTxt:rC.sdrCost?'SDR agency, in the budget':'None',g:gC,m:mC}};
+    window.__abcM={A:{spend:aMk,hires:ppl27,hireTxt:'EMEA AE (Q2) + 2 SDRs (Q3)',hireFull:`${k$(ppl27)} in 2027 (${k$(people)} full year): EMEA AE from Q2, 2 SDRs from Q3`,g:gA,m:mA},B:{spend:totalBudget('B')*1000,hires:0,hireTxt:'None',g:gB,m:mB},C:{spend:totalBudget('C')*1000,hires:0,hireTxt:rC.sdrCost?'SDR agency, in the budget':'None',g:gC,m:mC}};
     renderCompareTable(R);}}
   // DIAGNOSIS
   const B0=goalPlanV(R,sc,{...LV0}),autoAcc0=B0.autoAcc,fxA=num(g.tier1)+num(g.tier2)-(num(g.tier1)*num(g.tc1)+num(g.tier2)*num(g.tc2))/(num(g.tc3)||1);
@@ -2600,22 +2619,19 @@ function renderAnswer(R){
    const tot=[0,1,2,3,4,5].map(i=>CH.reduce((a,c)=>a+c.st[i],0));
    const cold=D2.unscreened,slip=Math.min(D2.lagSlip,Math.max(0,D2.potWins-D2.closes)),lost2=Math.max(0,D2.potWins-D2.closes-slip),need2=D2.potWins-slip;
    const mqlM=(D2.inQL+D2.newQL)/12;
-   const coldM=cold/12,cold0=D0.unscreened/12;document.getElementById('dgSub').innerHTML=`Marketing delivers <b>${f((D0.inQL+D0.newQL)/12)} qualified leads a month</b>. AEs can call ${f(D0.qualCap)} and close ${f(D0.ceiling)} logos a year.`;
+   const coldM=cold/12,cold0=D0.unscreened/12;document.getElementById('dgSub').innerHTML=`Marketing delivers <b>${f((D0.inQL+D0.newQL)/12)} qualified leads a month</b>. I assume AEs take ${f(D0.qualCap)} first meetings. AE capacity ${f(D0.ceiling)} a year; ${f(D0.closes)} close in the baseline.`;
    {const recL=goalPlanV(R,sc,{...LV0,...PU,lvHO:true,lvIS:true,lvISfrom:3,lvAEfrom:2,lvAE:true}).closes;
-    document.getElementById('dgLand').innerHTML=`<b>~${n0((window.__brNums||{}).base||D0.closes)}</b> logos if nothing changes → <b>~${(window.__brNums||{}).endT||n0(recL)}</b> with the three fixes below and Plan A's channels.${anyOn0?` <span class="muted">With ${onNames0.join(', ')}: ${f(D2.closes)}.</span>`:''}`;
-    document.getElementById('dgAcc').innerHTML=`${f(D0.fu.eng)} target accounts engage. ${cold0>0.5?'Nobody has time to follow them up.':''}`;}
+    document.getElementById('dgLand').innerHTML=`<b>~${n0((window.__brNums||{}).base||D0.closes)}</b> in the baseline → <b>~${(window.__brNums||{}).endT||n0(recL)}</b> with the three fixes and Plan A's channels.${anyOn0?` <span class="muted">With ${onNames0.join(', ')}: ${f(D2.closes)}.</span>`:''}`;
+    document.getElementById('dgAcc').innerHTML=``;}
    {const W=window.__wb,ex=document.getElementById('ex');if(W&&ex){
-     const Qn=D2.inQL+D2.newQL,hr=Qn>0?Math.max(0,Math.min(1,(Qn-D2.unscreened)/Qn)):1,orr=allOpp>0?D2.opps/allOpp:1;
-     const rows=[['Qualified leads',W.Q,W.Q*hr,'go unqualified: AEs have no time to call them'],['Opportunities',W.Ot,W.Ot*Math.min(orr,1.5),'never get created'],['Contracts',W.T,Math.min(D2.closes,W.T*1.5),'are missed in 2027']];
-     const lostL=Math.max(0,W.T-D2.closes),lostR=lostL*D.acv,on=anyOn0;
-     const bar=([lab,need,got,why])=>{const mx=Math.max(need,got),gap=Math.max(0,need-got),extra=Math.max(0,got-need);
-       return `<div class="exr"><div class="exl"><b>${lab}</b><span>needed ${f(need)}</span></div><div class="exb"><i class="got" style="width:${Math.min(got,need)/mx*100}%"><em>${f(got)}</em></i>${gap>0.5?`<i class="gap" style="width:${gap/mx*100}%"></i>`:''}${extra>0.5?`<i class="xtra" style="width:${extra/mx*100}%"></i>`:''}</div><div class="exn">${gap>0.5?`<b>−${n0(gap)}</b> ${why}`:extra>0.5?`<b class="ok">+${n0(extra)}</b> more than needed`:`<b class="ok">✓</b> covered`}</div></div>`;};
-     const goalT=`$${num(g.revGoal).toFixed(1)}M`,who=on?'the fixes ticked below still miss':'today\'s team misses';
-     ex.innerHTML=`<p class="exh">${lostL>0.5?`For a <b>${goalT}</b> goal, ${who} <b class="bad">~${n0(lostL)} ${Math.round(lostL)===1?'contract':'contracts'}</b>, about <b class="bad">${M(lostR)}</b> of revenue.`:`For a <b>${goalT}</b> goal, ${on?'the fixes ticked below get':'today\'s team gets'} there.`}</p>
-       <div class="exk"><span><i class="got"></i>What ${on?'we get with these fixes':'today\'s team delivers'}</span><span><i class="gap"></i>Lost</span></div>
-       ${rows.map(bar).join('')}
-       <p class="exw">Why: ${D2.screens>D2.qualCap*1.0001?`AEs can call ${f(D2.qualCap)} leads a month and the goal brings ${f(D2.screens)}, so the rest go cold.`:`AEs now have time to call every lead.`} ${D2.deals>num(g.maxDeals)+0.5?`Each AE carries ${f(D2.deals)} open deals against a limit of ${n0(g.maxDeals)}, so deals slow down.`:`Open deals per AE stay under ${n0(g.maxDeals)}.`}</p>`;}}
-   const H=200,mx2=Math.sqrt(Math.max(...tot,cold,1)),hh=v=>v>0.05?Math.max(4,Math.sqrt(v)/mx2*H):0;
+     const tdy=b0*12*num(g.baseL2O)/100*num(g.baseO2W)/100,cap=D0.ceiling,T=W.T,lim=Math.min(cap,T),room=Math.max(0,Math.round(lim)-Math.round(tdy)),past=Math.max(0,Math.round(T)-Math.round(lim)),gap=Math.max(0,Math.round(T)-Math.round(tdy));
+     const qv=n=>goalPlanV(R,sc,{...LV0,...PU,qualCalls:n}).closes,aeN=num(g.aesEU)+num(g.aesUS);
+     const sg=(cls,v,lab,sub)=>v>0?`<div class="gs ${cls}" style="flex:${Math.max(v,T*0.17)}"><b>${lab}</b><span>${sub}</span></div>`:'';
+     ex.innerHTML=`<p class="exh">Goal <b>${n0(T)}</b>, today about <b>${n0(tdy)}</b>. <b class="bad">${gap} to find</b>, ${M(gap*D.acv)}.</p>
+       <div class="gsb">${sg('g1',tdy,`~${n0(tdy)} today`,`brief: 10–12 a quarter`)}${sg('g2',room,`+${room} room left`,`${aeN} AEs can close about ${n0(cap)}`)}${sg('g3',past,`+${past} past the limit`,(n=>n===1?`needs a ${aeN+1}th AE`:`needs ${n} more AEs`)(Math.max(1,Math.ceil(past/Math.max(1,num(g.aeCap)*4)))))}</div>
+       <div class="hyp"><div><span class="pill given">From the brief</span><b>${aeN} AEs can close about ${n0(cap)} a year</b><p>${aeN} × 4–5 closes a quarter = ${n0(aeN*16)}–${n0(aeN*20)}. I use the middle.</p></div>
+       <div><span class="pill assumed">To check</span><b>Good leads get lost at the hand-off</b><p>You told me AEs only look at hot leads. I assume ${n0(g.qualCalls)} first meetings per AE a month. At 10 the baseline is ~${n0(qv(10))}, at ${n0(g.qualCalls)} ~${n0(D0.closes)}, at 20 ~${n0(qv(20))}. The order of fixes stays the same.</p></div></div>`;}}
+  const H=200,mx2=Math.sqrt(Math.max(...tot,cold,1)),hh=v=>v>0.05?Math.max(4,Math.sqrt(v)/mx2*H):0;
    const bar=(i,lab,sub)=>{let segs='';CH.forEach(c=>{const v=c.st[i];if(v<0.05)return;const prev=i>0?c.st[i-1]:0;segs+=`<i style="flex:${v};background:${c.c}" title="${c.n} · ${f(v)}${prev>0?` · ${n0(v/prev*100)}% of previous stage`:''}"></i>`;});
      return `<div class="pc"><span class="pt">${f(tot[i])}</span><div class="pb" style="height:${hh(tot[i])}px">${segs}</div><span class="pl">${lab}</span><span class="ps">${sub||''}</span></div>`;};
    const ar='<div class="pa"><i></i></div>';
@@ -2632,8 +2648,8 @@ function renderAnswer(R){
    const html=`<div class="pzs"><div class="pz mk"><span class="pzl">Marketing</span><div class="pzc">${bar(0,'Engaged contacts','')}${ar}${bar(1,'Hot leads','MQLs')}${ar}${bar(2,'Qualified leads','SQLs')}</div></div>
      ${neck}
      <div class="pz sl"><span class="pzl">Sales</span><div class="pzc">${bar(4,'Opportunities',`need ${f(allOpp)}`)}${ar.replace('class="pa"',`class="pa b2 ${b2}"`)}<div class="pwon">${bar(5,'Logos',`target ${n0(D.tg)}`)}${lost2>0.5?`<div class="pover">${f(lost2)} wait for an AE</div>`:''}</div></div></div></div>
-     <div class="pbns"><div class="pbn ${b1}"><b>Break 1 · Hand-off:</b> ${f(D2.screens)} leads a month, time for ${f(D2.qualCap)}. ${r1>1.0001?`~${n0(cold/12)} go cold.`:'Covered.'}</div>
-       <div class="pbn ${b2}"><b>Break 2 · Closing:</b> ${f(D2.deals)} open deals per AE (limit ${n0(g.maxDeals)}). ${b2==='idle'?'Breaks next.':lost2>0.5?`${f(lost2)} ${lost2<1.5?'deal waits':'deals wait'} for an AE.`:over2?'Deals slow down.':'Covered.'}</div></div>
+     <div class="pbns"><div class="pbn ${b1}"><b>Break 1 · Hand-off (assumed):</b> ${f(D2.screens)} leads a month, time for ${f(D2.qualCap)}. ${r1>1.0001?`~${n0(cold/12)} go cold.`:'Covered.'}</div>
+       <div class="pbn ${b2}"><b>Break 2 · Closing (assumed):</b> ${f(D2.deals)} open deals per AE (limit ${n0(g.maxDeals)}). ${b2==='idle'?'Breaks next.':lost2>0.5?`${f(lost2)} ${lost2<1.5?'deal waits':'deals wait'} for an AE.`:over2?'Deals slow down.':'Covered.'}</div></div>
      <div class="legend">${CH.map(c=>`<span><span class="dot" style="background:${c.c}"></span>${c.n}</span>`).join('')}</div>`;
    pp.innerHTML=html;if(!keepFocus)pu.innerHTML=top;else{const v=pu.querySelector('.pval');if(v)v.textContent=`${n0(accNow/(autoAcc0||1)*100)}% of the plan`;}
   }
@@ -2641,14 +2657,13 @@ function renderAnswer(R){
   {const T=D.tiers,N=D.tAcc,rp=Math.min(100,Math.max(0,num(g.acReach)))/100,rch=N*rp,
      eng=D.fu.eng,opp=T.reduce((a,t)=>a+t.opp,0),pct=(a,b)=>b>0?n0(a/b*100)+'%':'—';
    const tl=k=>T.map(t=>`${t.name} ${f(k(t)).replace('~','')}`).join(' · ');
-   document.getElementById('acsH').textContent=`Of our ${f(N)} target accounts: how many do we reach, how many engage, how many end up in pipeline?`;
+   document.getElementById('acsH').textContent=`Of our ${f(N)} target accounts: how many do we reach, how many engage?`;
    const blk=(cls,k,v,s,sub)=>`<div class="acb ${cls}"><span class="k">${k}</span><b>${v}</b><span class="s">${s}</span>${sub?`<span class="t">${sub}</span>`:''}</div>`;
    const arr=t=>`<div class="aca"><span>${t}</span><i></i></div>`;
    document.getElementById('acs').innerHTML=
      blk('','Target accounts',f(N),`from the Workback plan: ${n0(num(g.tier1))} 1:1 · ${n0(num(g.tier2))} 1:few · ~${n0(Math.max(0,N-num(g.tier1)-num(g.tier2)-D.paths[0].top))} 1:many · ~${n0(D.paths[0].top)} via partners`,`universe: 400–500 brands`)+arr(`${n0(rp*100)}% ${pl('Assumed')}`)+
      blk('','Reached',f(rch),'see our ads')+arr(pct(eng,rch))+
-     blk('eng','Engaged',f(eng),'accounts where 2+ people engage','needs people, not just ads ↓')+arr(pct(opp+(g.lvIS?D.fu.opp:0),eng))+
-     blk('won','In pipeline',f(opp+(g.lvIS?D.fu.opp:0)),`accounts with an open deal (one deal each)${g.lvIS?`: ${f(opp)} from ads + ${f(D.fu.opp)} from SDR follow-up`:''}`,M((opp+(g.lvIS?D.fu.opp:0))*D.pv)+' pipeline');
+     blk('eng','Engaged',f(eng),'accounts where 2+ people engage','needs people, not just ads ↓');
    const FU=g.lvIS?D.fu:goalPlanV(R,sc,{lvCS:false,...PU,lvIS:true,lvISfrom:3}).fu,fs=(k,v,s2)=>`<div class="fus"><b>${v}</b><span>${k}</span>${s2?`<em>${s2}</em>`:''}</div>`,fa=t=>`<div class="fua">${t}<i></i></div>`;
    const fuHTML=`<div class="fuh">${g.lvIS?'With the 2 SDRs':'What the 2 SDRs would add'} <span class="muted">· a year</span></div><div class="fuf${g.lvIS?'':' off'}">
      ${fs('engaged, not yet in pipeline',f(FU.open),`${f(FU.eng)} engaged − ${f(FU.adsOpp)} already in pipeline`)}${fa('SDRs call')}
@@ -2657,7 +2672,7 @@ function renderAnswer(R){
      ${fs('opportunities',f(FU.opp),M(FU.opp*D2.pv)+' pipeline')}${fa(`${n0(D2.o2w*100)}%`)}
      ${fs('logos',f(FU.opp*D2.o2w),(()=>{const ov={lvCS:false,...PU,lvIS:true,lvISfrom:g.lvIS?g.lvISfrom:3},d=goalPlanV(R,sc,ov).closes-goalPlanV(R,sc,{...ov,sdMeet:0}).closes;return `${f(Math.max(0,d))} close in 2027; the rest in 2028 or wait for an AE`;})())}</div>`;
    const coldM=D2.unscreened/12,spare=D2.qualCap-D2.screens;
-   const who=coldM>0.5?`<span class="bad">Nobody has time today.</span> AEs are full: ~${n0(coldM)} qualified leads a month already go cold. ${g.lvIS?'':'The 2 SDRs would own this.'}`
+   const who=coldM>0.5?`Nobody owns it today. ${g.lvIS?'The 2 SDRs do.':'The 2 SDRs would.'}`
      :g.lvIS?'The 2 SDRs own it, alongside hand-off calls.'
      :`AEs, in the time the hand-off fix frees up (~${n0(Math.max(0,spare))} calls a month). That's not enough for this many accounts, so the 2 SDRs own it.`;
    document.getElementById('acsup').innerHTML=`<p><b>It's a finite market: 400–500 brands, so we can't just add more accounts. We grow by going deeper in each one, and that takes a person.</b> Ads get an account to notice us; a person turns that into a conversation across the buying committee.</p>
@@ -2667,19 +2682,21 @@ function renderAnswer(R){
   // fixes, in order
   {const base=D0.closes,one=o=>goalPlanV(R,sc,{...LV0,...PU,...o}).closes;
    const qsel=k=>` · from <select data-p="global.${k}">${(k==='lvISfrom'?[3,4]:[1,2,3,4]).map(q=>`<option value="${q}" ${+g[k]===q?'selected':''}>Q${q}</option>`).join('')}</select>`;
-   const M3=[['lvHO','Fix the hand-off',`Score leads so AEs call the best first ${pl('Assumed')}`,0,`${n0(g.hoCut)}% fewer calls. Shrinks break 1.`,''],
-     ['lvAE','+1 EMEA AE',`Hire in Q2, ready when AEs pass ${n0(g.maxDeals)} open deals in H2`,num(g.aeHireCost)*1000,`~${n0(g.aeCap)} more closes a quarter ${pl('Assumed')}. Clears break 2.`,'lvAEfrom'],
+   const M3=[['lvHO','Fix the hand-off',`Score leads so AEs call the best first ${pl('Assumed')}`,0,`${n0(g.hoCut)}% fewer first meetings. Shrinks break 1.`,''],
+     ['lvAE','+1 EMEA AE',`Hire in Q2, ready when AEs pass ${n0(g.maxDeals)} open deals in H2`,num(g.aeHireCost)*1000,`~${n1(g.aeCap)} closes a quarter once ramped (half in the first quarter) ${pl('Assumed')}. Clears break 2.`,'lvAEfrom'],
      ['lvIS','+2 SDRs',`H2 only, once the pipeline needs follow-up`,2*num(g.isCost)*1000,`Follow up engaged accounts ${pl('Assumed')}. Builds the 2028 pipeline; little lands in 2027.`,'lvISfrom']];
    const mi=document.getElementById('mits');
    const cum=M3.map((m,i)=>Math.round(one(Object.fromEntries(M3.slice(0,i+1).map(x=>[x[0],true]))))),dOf=i=>cum[i]-(i?cum[i-1]:Math.round(base));
    if(!mi.contains(document.activeElement))mi.innerHTML=M3.map(([k,n,fx,cost,why,qk],i)=>{const d=dOf(i);
-     return `<label class="mit${g[k]?' on':''}"><input type="checkbox" data-p="global.${k}" ${g[k]?'checked':''}><span class="mn"><b>${n}</b><em>${fx}${qk?qsel(qk):''}</em><span>${why}</span></span><span class="mv"><b>${Math.round(d)>=0?'+':'−'}${Math.abs(Math.round(d))}</b><span>logos</span></span><span class="mv"><b>${cost?k$(cost):'$0'}</b><span>a year</span></span></label>`;}).join('');}
+     return `<label class="mit${g[k]?' on':''}"><input type="checkbox" data-p="global.${k}" ${g[k]?'checked':''}><span class="mn"><b>${n}</b><em>${fx}${qk?qsel(qk):''}</em><span>${why}</span></span><span class="mv"><b>${Math.round(d)>=0?'+':'−'}${Math.abs(Math.round(d))}</b><span>logos</span></span><span class="mv"><b>${cost?k$(cost):'$0'}</b><span>${cost?'a year (full run rate)':'a year'}</span></span></label>`;}).join('');
+   {document.querySelectorAll('[data-hire27]').forEach(hc=>hc.textContent=`2027 cost: AE ${k$(num(g.aeHireCost)*1000*0.75)}, SDRs ${k$(2*num(g.isCost)*1000*0.5)}.`);}}
   // Model tab: what the fixes cost
   {const ft=document.getElementById('fixTable');if(ft){const base=land0,gm=num(g.acv)*1000*num(g.gm)/100,one=o=>Math.round(goalPlanV(R,sc,{...LV0,aeRegion:'EU',fixNewQL:Math.max(0.01,D.newQL),...o}).closes)-Math.round(base);
    const be=c=>{if(!c)return '0';const v=c/gm,lo=Math.floor(v),hi=Math.ceil(v);return v-lo>0.25&&hi-v>0.25?`~${lo}–${hi}`:`~${Math.round(v)}`;};
-   const rows=[['Fix the hand-off',0,one({lvHO:true})],['+2 SDRs',2*num(g.isCost)*1000,one({lvIS:true})],['+1 EMEA AE',num(g.aeHireCost)*1000,one({lvAE:true})],['My recommendation: hand-off fix + 2 SDRs + EMEA AE',(num(g.aeHireCost)+2*num(g.isCost))*1000,one({lvHO:true,lvIS:true,lvISfrom:3,lvAEfrom:2,lvAE:true})]];
-   ft.innerHTML=`<thead><tr><th>Fix</th><th class="num">Cost a year</th><th class="num">Extra logos in 2027</th><th class="num">Break-even logos</th></tr></thead><tbody>${rows.map(([n,c,d])=>`<tr><td>${n}</td><td class="num">${c?k$(c):'$0'}</td><td class="num">+${Math.max(0,Math.round(d))}</td><td class="num">${be(c)}</td></tr>`).join('')}</tbody>`;
-   document.getElementById('fixWhy').innerHTML=`<li>Break-even logos = cost ÷ $${(gm/1000).toFixed(1).replace(/\.0$/,'')}k gross margin per logo a year (ACV × ${n0(g.gm)}%).</li><li>From ${f(land0)} logos if nothing changes to ${f(landRec)} with my recommendation.</li><li>Month 1: fix the hand-off. It's free and clears the first break on its own.</li><li>Q2: hire the EMEA AE, so they're ramped when AEs pass ${n0(g.maxDeals)} open deals in H2. Hiring in Q3 is too late.</li><li>Q3: add 2 SDRs. Their follow-up mostly fills the 2028 pipeline.</li>`;}}
+   const o1=one({lvHO:true}),o2=one({lvHO:true,lvAE:true,lvAEfrom:2}),o3=one({lvHO:true,lvAE:true,lvAEfrom:2,lvIS:true,lvISfrom:3});
+   const rows=[['Fix the hand-off',0,o1],['+1 EMEA AE',num(g.aeHireCost)*1000,o2-o1],['+2 SDRs',2*num(g.isCost)*1000,o3-o2],['My recommendation: hand-off fix + EMEA AE + 2 SDRs',(num(g.aeHireCost)+2*num(g.isCost))*1000,one({lvHO:true,lvIS:true,lvISfrom:3,lvAEfrom:2,lvAE:true})]];
+   ft.innerHTML=`<thead><tr><th>Fix</th><th class="num">Cost a year (full run rate)</th><th class="num">Extra logos in 2027</th><th class="num">Break-even logos</th></tr></thead><tbody>${rows.map(([n,c,d])=>`<tr><td>${n}</td><td class="num">${c?k$(c):'$0'}</td><td class="num">+${Math.max(0,Math.round(d))}</td><td class="num">${be(c)}</td></tr>`).join('')}</tbody>`;
+   document.getElementById('fixWhy').innerHTML=`<li>Break-even logos = cost ÷ $${(gm/1000).toFixed(1).replace(/\.0$/,'')}k gross margin per logo a year (ACV × ${n0(g.gm)}%).</li><li>From ${f(land0)} logos in the baseline to ${f(landRec)} with my recommendation.</li><li>Month 1: fix the hand-off. It's free and clears the first break on its own.</li><li>Q2: hire the EMEA AE, so they're ramped when AEs pass ${n0(g.maxDeals)} open deals in H2. Hiring in Q3 is too late.</li><li>Q3: add 2 SDRs. Their follow-up mostly fills the 2028 pipeline.</li>`;}}
   // assumptions (all inputs for steps 3–4)
   const s4=document.getElementById('s4');
   if(!s4.contains(document.activeElement)){
@@ -2774,7 +2791,7 @@ function renderCompareTable(R){
   const el=document.getElementById('cmpTable');if(!el)return;
   const g=S.global,list=SC.filter(s=>R[s].has&&(!window.__abcM||window.__abcM[s]));
   const P=window.__abcM;
-  const rows=P?[['Marketing budget',r=>k$(P[r.sc].spend)],['Sales hires',r=>P[r.sc].hires?`${k$(P[r.sc].hires)}: ${P[r.sc].hireTxt}`:P[r.sc].hireTxt],['2027 logos',r=>n0(P[r.sc].g.closes)+' / '+g.targetLogos],['New ARR 2027',r=>'~'+M$(P[r.sc].m.arr,1)],['CAC per new logo',r=>P[r.sc].m.cac?k$(P[r.sc].m.cac):'n/a'],['Payback',r=>P[r.sc].m.pb?'~'+n0(P[r.sc].m.pb)+' mo':'n/a'],['CAC · enterprise (benchmark $30–70k)',r=>k$(P[r.sc].m.cE)],['CAC · mid-market (benchmark $10–25k)',r=>k$(P[r.sc].m.cM)],['Wait for an AE or slip to 2028',r=>'~'+n0(Math.max(0,P[r.sc].g.potWins-P[r.sc].g.closes))]]
+  const rows=P?[['Marketing budget',r=>k$(P[r.sc].spend)],['Sales hires',r=>P[r.sc].hireFull?P[r.sc].hireFull:P[r.sc].hires?`${k$(P[r.sc].hires)}: ${P[r.sc].hireTxt}`:P[r.sc].hireTxt],['2027 logos',r=>n0(P[r.sc].g.closes)+' / '+g.targetLogos],['New ARR 2027',r=>'~'+M$(P[r.sc].m.arr,1)],['CAC per new logo',r=>P[r.sc].m.cac?k$(P[r.sc].m.cac):'n/a'],['Payback',r=>P[r.sc].m.pb?'~'+n0(P[r.sc].m.pb)+' mo':'n/a'],['CAC · enterprise (benchmark $30–70k)',r=>k$(P[r.sc].m.cE)],['CAC · mid-market (benchmark $10–25k)',r=>k$(P[r.sc].m.cM)],['Wait for an AE or slip to 2028',r=>'~'+n0(Math.max(0,P[r.sc].g.potWins-P[r.sc].g.closes))]]
    :[['Budget',r=>'$'+Math.round(totalBudget(r.sc))+'k'],['2027 logos',r=>n0(r.wins2027)+' / '+g.targetLogos],['New ARR 2027',r=>M$(r.arr2027,1)],['CAC',r=>k$(r.cac)],['Payback',r=>n1(r.payback)+' mo'],['SDR support',r=>sdrMode(r.sc)?SDRNAME[sdrMode(r.sc)]:'No'],['AEs full',r=>r.capHit?'Yes':'No']];
   el.innerHTML=`<thead><tr><th></th>${list.map(s=>`<th class="num col${s} on">${PLABEL[s]}</th>`).join('')}</tr></thead><tbody>${rows.map(([k,f])=>`<tr><td>${k}</td>${list.map(s=>`<td class="num" style="font-weight:600;color:var(--ink)">${f(R[s])}</td>`).join('')}</tr>`).join('')}</tbody>`;
 }
@@ -2786,7 +2803,7 @@ function renderKnown(){
     rows.push([`${c.name}: lead → opp / opp → won`,`${c.l2o}% / ${c.o2w}%`,b,c.abmBoost?`+${g.abmUplift} pts lead → opp with ABM.`:'']);
     rows.push([`${c.name}: ACV`,'$'+acvK(c)+'k',b,c.entDeal?'Enterprise deals via ABM on named accounts. Same input as the goal\'s enterprise deal size.':'']);});
   ['B','C'].forEach(s=>rows.push([`Scenario ${s} budget`,S.channels.filter(c=>budget(s,c.id)>0).map(c=>`${c.name} $${budget(s,c.id)}k`).join(' · ')||'—','Given','From the case brief. Phasing 25% a quarter is my default.']));
-  rows.push(['Scenario A budget',hasBudget('A')?S.channels.filter(c=>budget('A',c.id)>0).map(c=>`${c.name} $${budget('A',c.id)}k`).join(' · '):'Empty: build your own split.','Mine','']);
+  rows.push(['Scenario A budget',hasBudget('A')?(()=>{const x=id=>budget('A',id);return `Partners $${x('partners')}k · Experiential $${x('events')+x('activations')}k · Digital $${x('linkedin')+x('google')+x('chatgpt')+x('reddit')}k (LinkedIn $${x('linkedin')}k: ABM campaigns $45k, always-on $30k, creator pilot $10k · Google search $${x('google')}k · Paid ChatGPT $${x('chatgpt')}k · Reddit $${x('reddit')}k) · ABM tools $${x('abm')}k · Held back $${num(g.aBuffer)}k, of which $${num(g.aRelease)}k released in H2 (assumed) = $${x('partners')+x('events')+x('activations')+x('linkedin')+x('google')+x('chatgpt')+x('reddit')+x('abm')+num(g.aBuffer)}k`;})():'Empty: build your own split.','Mine','']);
   rows.push(['Sales cycle lag','Wins land in the next 1–2 quarters','Assumed',`At ${g.cycle} months: ${pct(lagSplit()[0])} next quarter, ${pct(lagSplit()[1])} the one after.`]);
   document.getElementById('knownTable').innerHTML=`<thead><tr><th>Input</th><th>Value</th><th>Badge</th><th>Note</th></tr></thead><tbody>${rows.map(([a,b,c,d])=>`<tr><td>${esc(a)}</td><td style="font-weight:600;color:var(--ink)">${esc(b)}</td><td><span class="pill ${c.toLowerCase()}">${c}</span></td><td class="small muted">${esc(d)}</td></tr>`).join('')}</tbody>`;
 }
@@ -2832,7 +2849,7 @@ const TL=[
    q:['How do we define the handoff?','How do we pitch each account type?','Which tools do we keep?','Do we open the EMEA AE role now, so they are ready for H2?','What triggers the 2 SDRs in Q3?'],
    cols:[
     ['Tiers 1:1 / 1:few / 1:many','Playbook per segment','Narrative decision: product-led or founder-led'],
-    ['US: ads to named contacts in 1:1 and 1:few accounts (Influ2, 6-month pilot), one message per role, and AEs get an alert when an account engages','EU: event invites for engaged accounts, followed up by AEs and me (SDRs start in H2)','Partner pilots live: EU sourcing + US co-selling'],
+    ['US: ads to named contacts in 1:1 and 1:few accounts (Influ2, 6-month pilot), one message per role, and AEs get an alert when an account engages','EU: event invites for engaged accounts, followed up by AEs and me (SDRs start in H2)','Partner pilots live: EU sourcing + US test (refer or help close)'],
     ['ABM pilot mid-read: 60–70% of the top 170 reached, 25–30% with 2+ people engaging','Engaged accounts, meetings and first opportunities by channel','Buying-group coverage per account','First budget move toward the cheapest opportunities'],
     ['Pre- and post-event plays on the next event','Always-on campaign built and ready for month 4']],
    own:['ABM strategy, contact-based campaigns, narrative recommendation','AEs and founders (sign-off), brand and comms (media kit)','Headcount decisions'],
@@ -2841,7 +2858,7 @@ const TL=[
    q:['Did the ABM pilot move engaged accounts and meetings? Which tools do we keep for the year?','Is the always-on campaign reaching the right accounts?','Is pipeline growing toward the quarterly target?'],
    cols:[
     ['Always-on in the winning story','Targeted bets now the signals are in: a one-off US event, a freelance SEO test','ABM pilot read-out: keep, cut or scale each tool, compared with accounts we did not target','Budget split by region: shift toward the US if signals convert'],
-    ['Media kit and podcast with brand and comms','Monthly budget review'],
+    ['Media kit and podcast with brand and comms','Budget review at the QBR'],
     ['Pipeline vs quarterly target','Cost per opportunity by channel and region'],
     ['Always-on campaign live in both markets','US activations and dinners around the New York office','Paid scaled with an agency, if needed']],
    own:['Always-on campaign, budget moves, reporting','Brand and comms (media kit, podcast), agency (paid at scale)','Brand identity and PR'],
