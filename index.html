@@ -1254,6 +1254,10 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
 .hyp{display:grid;grid-template-columns:1fr 1.3fr;gap:8px}.hyp>div{background:var(--surface);padding:14px 16px}.hyp b{display:block;font-family:'Inter Tight';font-size:18px;font-weight:600;color:var(--ink);margin:8px 0 4px}.hyp p{font-size:14px;margin:0;max-width:none}
 @media (max-width:640px){.hyp{grid-template-columns:1fr}.gsb{flex-direction:column}}
 .abcc p.cdef2{font-size:11px;color:var(--muted);margin:6px 0 0;max-width:none}
+.cout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 12px}.cout>div{background:var(--surface);padding:14px 16px;display:flex;flex-direction:column;gap:2px}.cout span{font-size:13px;color:var(--text)}.cout b{font-family:'Inter Tight';font-size:30px;font-weight:600;color:var(--ink);letter-spacing:-.02em}.cout em{font-size:12.5px;font-style:normal;color:var(--muted)}.cout .cbig{background:var(--magenta-light)}
+.wbcall{font-size:14px;color:var(--white);margin:10px 0 0;opacity:.9}
+.wbrev em{color:var(--ink);font-style:normal;font-size:12.5px}
+@media (max-width:860px){.cout{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -1264,6 +1268,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
     <button class="ptab" role="tab" data-go="answer">Goal setting</button>
     <button class="ptab" role="tab" data-go="diagnosis">Diagnosis</button>
     <button class="ptab" role="tab" data-go="model">Model</button>
+    <button class="ptab" role="tab" data-go="calc">Calculator</button>
     <button class="ptab" role="tab" data-go="channels">Channels</button>
     <button class="ptab" role="tab" data-go="ninety">90 days</button>
     <button class="ptab app" role="tab" data-go="appendix">Appendix</button>
@@ -1309,7 +1314,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
     <h1>Growth plan <span class="hl hl-m">2027</span></h1>
     <p class="sub">Fermat 2027 new-logo plan.</p>
   </header>
-  <div class="wb mt2" id="ov"></div>
+  <p class="ctaline mt2">Try other budgets: <button class="linkbtn" data-go="calc">Calculator →</button></p>
   <h3 class="mt3" id="whyH">What I think it takes to get to 60 logos</h3>
   <div class="why" id="why"></div>
   <h3 class="mt3">From today's ~49 to 60</h3>
@@ -1361,7 +1366,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
         <p class="jobs" id="jobs" hidden></p>
         <div class="betc mt" id="rowD"></div>
         <div class="tcard" id="rowT"></div>
-        <p class="s1muted">Do more of what works, test what's missing. Money moves once a quarter, at each QBR, toward the cheapest opportunities. Mid-quarter only if something clearly fails, like the ABM pilot missing its day-90 signal. What each bet costs and earns is in Plan A's receipt.</p>
+        <p class="s1muted">Do more of what works, test what's missing. Money moves once a quarter, at each QBR, toward the cheapest opportunities. Mid-quarter only if something clearly fails, like the ABM pilot missing its day-90 signal. Other budgets are in the Calculator.</p>
         <div class="measure" hidden><b>How I'll track what ads do for inbound</b><ul><li>Inbound leads vs end of 2026</li><li>How many inbound leads come from our target accounts</li><li>"How did you hear about us?" on the demo form</li><li>People searching for "Fermat"</li></ul><p>If inbound doesn't grow in 6 months, I stop the ads.</p></div>
         <div class="paths mt" id="paths" hidden></div>
         <details class="more mt" id="tierBox" hidden><summary>Digital, by account group</summary><div class="abm mt" id="abmFlow"></div><p class="tiercheck" id="tierCheck"></p></details>
@@ -1422,6 +1427,13 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
 </div></section>
 
 <!-- CHANNELS -->
+<section class="page" data-page="calc"><div class="wrap">
+  <h2>One <span class="hl hl-m">calculator</span>.</h2>
+  <p class="lede">The goal, the funnel behind it, and what each marketing budget buys. Marketing spend only. Sales hires come on top.</p>
+  <div class="wb mt2" id="ov"></div>
+  <div class="calc mt2" id="calcOut"></div>
+</div></section>
+
 <section class="page" data-page="channels"><div class="wrap">
   <h2>Where I'd <span class="hl hl-g">put the money</span>.</h2>
   <p class="lede">Ranked by how fast each one creates opportunities AEs can close.</p>
@@ -1780,6 +1792,7 @@ function migrate(o){
   if(!o.global.tierV2){Object.assign(o.global,{ab1E:20,ab2E:11,ab3E:7.5,ab1M:30,ab2M:20,ab3M:15});o.global.tierV2=true;}
   if(!o.global.tier20){if(o.global.tier1===50)o.global.tier1=20;o.global.tier20=true;}
   if(!o.global.cSdr1){if(o.scenarios.C)o.scenarios.C.sdr=2;o.global.cSdr1=true;}
+  if(!o.global.calc1){o.global.revGoal=3.1;o.global.calc1=true;}
   if(!o.global.deck1&&o.scenarios&&o.scenarios.A){o.scenarios.A.budget={linkedin:85,google:20,chatgpt:10,reddit:5,events:90,partners:45,abm:25};o.global.aBuffer=70;o.global.aRelease=20;o.global.csLift=0;o.global.deck1=true;}
   if(!o.global.aMix1){const A=o.scenarios.A;if(!A||!Object.values(A.budget||{}).some(v=>+v>0))o.scenarios.A=clone(DEFAULTS.scenarios.A);o.global.aMix1=true;}
   if(!o.global.v2){o.global.baseLeads=35;o.global.baseL2O=46;o.scenarios.A=clone(DEFAULTS.scenarios.A);Object.values(o.scenarios).forEach(x=>{delete x.ae4;delete x.ae4Start;});o.global.v2=true;}
@@ -2161,6 +2174,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-fliptog]')
   document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='rowB')tog(e.target);});})();
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cb]');if(!b)return;S.global.calcBudget=+b.dataset.cb;save();update();});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-abcflip]');if(!b)return;const k=b.dataset.abcflip;window.__abcSel=window.__abcSel===k?null:k;document.querySelectorAll('.abcc').forEach(c=>c.classList.toggle('sel',c.classList.contains(window.__abcSel||'_')));document.querySelectorAll('.abcf [data-abcflip]').forEach(x=>x.textContent=x.dataset.abcflip===window.__abcSel?'Hide the receipt ↑':'See the receipt ↓');const pd=document.getElementById('abcd');if(pd){pd.innerHTML=window.__abcSel?(window.__abcPanels||{})[window.__abcSel]||'':'';pd.style.display=window.__abcSel?'block':'none';if(window.__abcSel)pd.scrollIntoView({block:'nearest'});}});
+document.addEventListener('input',e=>{if(e.target.id!=='csl'||!window.__calcAt)return;const B=+e.target.value;window.__cB=B;const v=document.getElementById('cslv'),r=document.getElementById('cres');if(v)v.textContent=k$(B);if(r)r.innerHTML=window.__calcOut(window.__calcAt(B));});
 document.addEventListener('input',e=>{if(e.target.id!=='rsl')return;const k=+e.target.value;window.__rk=k;const v=document.getElementById('rslv'),b=document.getElementById('rcptBody');if(window.__rcptA&&b)b.innerHTML=window.__rcptA(k);if(v){const t=b&&b.querySelector('tr.sub td.num');v.textContent=t?t.textContent:'';}});
 document.addEventListener('click',e=>{if(e.target.closest('[data-fixjump]'))setTimeout(()=>{const b=document.getElementById('abc');if(b)b.scrollIntoView({block:'start'});},60);});
 document.addEventListener('click',e=>{if(!e.target.closest('[data-pushreset]'))return;S.global.mktPush=0;save();update();});
@@ -2252,9 +2266,9 @@ function renderAnswer(R){
    const pct=k=>`<b class="wbv" data-pv="v${k}"></b>%`;
    const st=(lab,sub,k)=>`<div class="wbs"><span>${lab}</span><b data-pv="${k}"></b><em>${sub}</em></div>`,ar=(...ls)=>`<div class="wba">${ls.map(l=>`<span class="wbr">${l}</span>`).join('')}<i></i></div>`;
    const ov=once('ov',()=>`
-     <div class="wbh"><span class="wbtt">Workback plan</span></div>
+     <div class="wbh"><span class="wbtt">1 · The goal</span></div>
      <div class="wbg">
-       <label class="wbi wbrev"><span>Revenue goal · new ARR in 2027</span><span class="wbask">Insert your goal here →</span><b>$${inp('revGoal',120,100)}M</b></label>
+       <div class="wbi wbrev"><span>New ARR in 2027 · fixed</span><b>~$3M</b><em>15 × $100k + 45 × $35k</em></div>
        <div class="wbi"><span>Enterprise</span><b><b class="wbv" data-pv="vovEntSh"></b>% at <b class="wbv" data-pv="eAcv"></b></b><em data-pv="entL"></em></div>
        <div class="wbi"><span>Mid-market</span><b>at <b class="wbv" data-pv="mAcv"></b></b><em data-pv="mmL"></em></div>
        <div class="wbi"><span>Contracts to win</span><b data-pv="Tn"></b><em data-pv="Tsub"></em></div>
@@ -2264,25 +2278,24 @@ function renderAnswer(R){
        ${st('People engaged','visited, viewed, clicked','E')}${ar(pct('ovE2H'),'get hot')}
        ${st('Hot leads','MQLs','H')}${ar(pct('ovH2Q'),'qualify')}
        ${st('Qualified leads','SQLs','Q')}${ar(pct('ovQ2O'),`→ opp ${pl('Given')}`)}
-       ${st('Opportunities','','O')}${ar(`ent ${pct('ovWinE')}`,`mm ${pct('ovWinM')}`,'won')}
+       ${st('Opportunities','<span data-pv="Osplit"></span>','O')}${ar(`ent ${pct('ovWinE')}`,`mm ${pct('ovWinM')}`,'won')}
        ${st('Contracts','','Lg')}
      </div>
-     <div class="wbo"><div><b data-pv="P"></b><span>total 2027 pipeline, before inbound converts better</span></div><div><b data-pv="R"></b><span>new ARR</span></div><div><b data-pv="Pm"></b><span>new qualified leads a month</span></div></div>
-     <div class="wbb">
+     <p class="wbcall" data-pv="per100"></p>
+     <div class="wbb" hidden>
        <div class="wbi"><span>Extra logos growth adds</span><b data-pv="bX"></b><em data-pv="bXs"></em></div>
-       <div class="wbi"><span>Marketing CAC per extra logo ${pl('Assumed')}</span><b>ent $${inp('cacE',64,300)}k</b><b>mm $${inp('cacM',64,300)}k</b><em class="cdef">marketing spend only, no sales hires</em><em>Try it: change these or the goal</em></div>
+
        <div class="wbi"><span>CAC payback</span><b data-pv="pbE"></b><b data-pv="pbM"></b><em data-pv="pbS"></em></div>
-       <div class="wbi wbbr"><span>Marketing budget it takes in 2027</span><b data-pv="bB"></b><em data-pv="bBs"></em></div>
+
      </div>
-     <p class="wbnote">Marketing spend only; sales hires come on top. The starting values are set so $3.1M lands near Plan A: a starting point to test, not proof. <span data-pv="cacS"></span></p>
-     <p class="wbcap" id="wbcap" hidden></p>`);
-   sv(ov,'A',f(A));sv(ov,'E',f(E));sv(ov,'H',f(H));sv(ov,'Q',f(Q));sv(ov,'O',f(Ot));sv(ov,'Lg',n0(T));
+     `);
+   sv(ov,'A',f(A));sv(ov,'E',f(E));sv(ov,'H',f(H));sv(ov,'Q',f(Q));sv(ov,'O',f(Ot));sv(ov,'Lg',n0(T));{const ab=x=>Math.round(x).toLocaleString('en-US'),e1=100*num(g.ovPerAcc),h1=e1*num(g.ovE2H)/100,w1=h1*num(g.ovH2Q)/100*num(g.ovQ2O)/100*(L[0]/O[0]*O[0]/Ot+L[1]/O[1]*O[1]/Ot);sv(ov,'per100',`Every 100 brands: ~${ab(e1)} people engaged → ~${ab(h1)} hot leads → ~${n0(w1)} contracts`);}
    sv(ov,'Tn',n0(T));sv(ov,'Tsub',`at ~${k$(rev/(T||1))} average deal (brief: 60)`);
    sv(ov,'entL',`${n0(L[0])} contracts`);sv(ov,'mmL',`${n0(L[1])} contracts`);
    ['ovEntSh','ovE2H','ovH2Q','ovQ2O','ovWinE','ovWinM','ovPerAcc'].forEach(k=>sv(ov,'v'+k,n0(g[k])));sv(ov,'eAcv',k$(ea));sv(ov,'mAcv',k$(ma));
    sv(ov,'P',M(Pt));sv(ov,'R',M(rev));sv(ov,'Pm',f(Q/12));
    {const X=Math.max(0,T-baseLogo),xE=X*es,xM=X*(1-es),cE=num(g.cacE)*1000,cM=num(g.cacM)*1000,B=xE*cE+xM*cM,mkA=(totalBudget('A')+num(g.aBuffer))*1000,slA=num(g.aeHireCost)*1000*0.75+2*num(g.isCost)*1000*0.5,mr=mkA/Math.max(1,mkA+slA);
-    sv(ov,'bX',`~${n0(X)}`);{const rA0=run('A'),wB=(num(g.ovEntSh)*num(g.ovWinE)+(100-num(g.ovEntSh))*num(g.ovWinM))/1e4;const oA=rA0.opps+Math.max(0,rA0.bl-num(g.baseLeads))*12*num(g.baseL2O)/100;if(oA>0.5)sv(ov,'cacS',`With the ${k$(slA)} of sales hires, blended CAC is ~$${Math.round((mkA+slA)/oA/wB/1000)}k.`);}sv(ov,'bXs',`~${n0(xE)} enterprise + ~${n0(xM)} mid-market, on top of ~${n0(baseLogo)} from today's inbound. The bridge starts at ~49 because ~5 new-lead logos land even if nothing is fixed`);
+    sv(ov,'bX',`~${n0(X)}`);{const rA0=run('A'),wB=(num(g.ovEntSh)*num(g.ovWinE)+(100-num(g.ovEntSh))*num(g.ovWinM))/1e4;const oA=rA0.opps+Math.max(0,rA0.bl-num(g.baseLeads))*12*num(g.baseL2O)/100;}sv(ov,'bXs',`~${n0(xE)} enterprise + ~${n0(xM)} mid-market, on top of ~${n0(baseLogo)} from today's inbound.`);
     const pb=(c,acv,gm)=>c/(acv*gm/12),rg=(c,acv)=>{const a=pb(c,acv,0.7),b=pb(c,acv,0.6);return Math.round(a)===Math.round(b)?`~${n0(a)}`:`~${n0(a)}–${n0(b)}`;},tgt=num(g.paybackTarget)||18,worst=Math.max(pb(cE,ea,0.6),pb(cM,ma,0.6));
     sv(ov,'pbE',`ent ${rg(cE,ea)} mo`);sv(ov,'pbM',`mm ${rg(cM,ma)} mo`);
     {const e=ov.querySelector('[data-pv="pbS"]');if(e)e.innerHTML=`At 60–70% gross margin. Target under ${n0(tgt)} months: <b class="${worst<tgt?'pbok':'pbno'}">${worst<tgt?'on track':'over target'}</b>`;}
@@ -2535,7 +2548,7 @@ function renderAnswer(R){
     el.innerHTML=
       card('a','A · My plan · works',`~${n0(gA.closes)} of ${n0(D.tg)}`,'ok',`2027: ${k$(aMk)} marketing + ${k$(ppl27)} sales`,mA,
         `<div class="abcr"><span>Spend follows my bets</span><p>${bMk().map(([n,v,t])=>`${n} ${k$(v)}${t||''}`).join(' · ')}</p></div>
-         <div class="abcr"><span>90-day plan</span><p>Month 1: hand-off fix, list to ~${Math.round(D.tAcc).toLocaleString('en-US')} · Q2: EMEA AE, always-on · Q3: 2 SDRs</p></div>`,true)+
+         <div class="abcr"><span>90-day plan</span><p>Month 1: hand-off fix, list to ~${Math.round(D.tAcc).toLocaleString('en-US')} · Q2: EMEA AE, always-on · Q3: 2 SDRs</p></div><p class="small"><button class="linkbtn" data-go="calc">Try other budgets in the Calculator →</button></p>`,false)+
       card('b','B · $310k (the brief) · falls short',`~${n0(gB.closes)} of ${n0(D.tg)}`,'bad',`2027: ${k$(totalBudget('B')*1000)} marketing, no sales change`,mB,
         `<div class="abcr"><span>Why it falls short</span><p>No hand-off planning: leads wait and go cold, and AEs fill up by H2.</p></div>
          <div class="abcr"><span>How it gets better</span>${step('As given',gB.closes)}${step('Same $310k in my bets\' mix, without the hand-off fix',gBm.closes,gBm.closes-gB.closes)}<p class="small">More leads alone don't help: without a hand-off plan they go cold.</p>${step('With the free hand-off fix',gBmh.closes,gBmh.closes-gBm.closes)}${step(`+ EMEA AE and SDRs (${k$(ppl27)} in 2027)`,gBall.closes,gBall.closes-gBmh.closes)}</div>`,false)+
@@ -2573,6 +2586,23 @@ function renderAnswer(R){
     const sliderA=`<div class="rsl"><div class="rslh"><b>Try a bigger budget, same split</b><span>Marketing budget: <b id="rslv">${k$(aBase*kNow+num(g.aBuffer)*1000)}</b> · sales hires stay the same</span></div><p class="small" style="margin:4px 0 0">New pipeline = the leads each budget buys + SDR follow-up. The ~${M(pipeNew).replace('~','')} sourced pipeline counts only the ~${n0(need)} leads the goal needs.</p>
       <input type="range" id="rsl" min="0.5" max="2.5" step="0.05" value="${kNow}" aria-label="Marketing budget">
       ${curHTML}<p class="small">${sat?`Past ~${k$(curve[curve.indexOf(sat)-1].sp)}, more marketing adds little in 2027: the AEs are full. It still builds pipeline (${M(curve[0].pipe)} at ${k$(curve[0].sp)} → ${M(curve[curve.length-1].pipe)} at ${k$(curve[curve.length-1].sp)}), and more deals carry into 2028. To turn that into 2027 revenue, add sales capacity first.`:'Each step still adds contracts at this level.'}</p></div>`;
+    {const aB=num(g.aBuffer)*1000,wE=num(g.ovWinE)/100,wM=num(g.ovWinM)/100,sE=num(g.ovEntSh)/100,wBl=sE*wE+(1-sE)*wM,gm=num(g.gm)/100,eA=num(g.ovEntAcv)*1000,mA2=num(g.ovMmAcv)*1000,kk=v=>'$'+Math.round(v/1000)+'k';
+     const at=B=>{const k=(B-aB)/Math.max(1,aBase),x=atK(k),src=x.r.opps,inf=Math.max(0,(x.r.bl||0)-num(g.baseLeads))*12*num(g.baseL2O)/100,op=src+inf,cpo=B/op,cE=cpo/wE,cM=cpo/wM;return {B,logos:x.gx.closes,src,inf,op,cpo,cE,cM,cB:cpo/wBl,pbE:cE/(eA*gm/12),pbM:cM/(mA2*gm/12)};};
+     window.__calcAt=at;
+     const o350=at(aBase+aB),ex=document.querySelector('#ov [data-pv="Osplit"]');if(ex&&window.__wb)ex.textContent=`today's inbound ~${n0(Math.round((window.__wb.Ot-o350.op)/10)*10)} + new work ~${n0(o350.op)}`;
+     const out=c=>`<div class="cout"><div class="cbig"><span>Logos in 2027</span><b>~${n0(c.logos)}</b><em>of 60 · with the planned sales hires</em></div>
+       <div><span>Net new opportunities</span><b>~${n0(c.op)}</b><em>~${n0(c.src)} sourced + ~${n0(c.inf)} influenced</em></div>
+       <div><span>Cost per opportunity</span><b>~$${(c.cpo/1000).toFixed(1)}k</b><em>budget ÷ new opportunities</em></div>
+       <div><span>CAC · enterprise</span><b>${kk(c.cE)}</b><em>÷ ${n0(wE*100)}% win · ~${n0(c.pbE)} mo payback</em></div>
+       <div><span>CAC · mid-market</span><b>${kk(c.cM)}</b><em>÷ ${n0(wM*100)}% win · ~${n0(c.pbM)} mo payback</em></div>
+       <div><span>CAC · blended</span><b>${kk(c.cB)}</b><em>average of both</em></div></div>`;
+     window.__calcOut=out;const cb=window.__cB||aBase+aB;
+     const el=document.getElementById('calcOut');if(el)el.innerHTML=`<div class="wbh"><span class="wbtt" style="color:var(--ink)">2 · Your marketing budget</span></div>
+       <div class="rsl"><div class="rslh"><b>Marketing budget: <span id="cslv">${k$(cb)}</span></b><span>Sales hires stay fixed at ${k$(ppl27)}</span></div>
+       <input type="range" id="csl" min="210000" max="770000" step="10000" value="${cb}" aria-label="Marketing budget"></div>
+       <div id="cres">${out(at(cb))}</div>
+       <p class="small">Past ~$350k, more marketing adds little in 2027: the AEs are full. Add sales capacity first.</p>
+       <p class="small muted">Marketing spend only. Sales hires come on top. Payback at ${n0(gm*100)}% margin on ${k$(eA)} and ${k$(mA2)} deals. CAC = cost per opportunity ÷ win rate.</p>`;}
     window.__abcPanels={a:sliderA+`<div id="rcptBody">${window.__rcptA(kNow)}</div>`,b:rcpt(rB,gB,'B · $310k: the receipt',{}),c:rcpt(rC,gC,'C · $550k: the receipt',{sdr:cSdr,sdrName:'SDR agency (in the budget)'})};
     {const pd=document.getElementById('abcd'),sel=window.__abcSel;if(pd){pd.innerHTML=sel&&window.__abcPanels[sel]?window.__abcPanels[sel]:'';pd.style.display=sel?'block':'none';}}
     {const bb=sc0=>{const x=id=>budget(sc0,id)*1000;return {paid:x('linkedin')+x('google')+x('chatgpt')+x('reddit'),ev:x('events')+x('activations'),pt:x('partners'),abm:x('abm')};};
@@ -2946,7 +2976,7 @@ function renderGraphs(){
 }
 
 /* ---------- page tabs ---------- */
-const PAGES=['memo','answer','diagnosis','model','channels','ninety','appendix'];
+const PAGES=['memo','answer','diagnosis','model','calc','channels','ninety','appendix'];
 let page=(location.hash||'').slice(1);
 if(!PAGES.includes(page)){try{page=localStorage.getItem('fermat-page')||'';}catch(e){}}
 if(!PAGES.includes(page))page='memo';
@@ -2957,7 +2987,7 @@ function showPage(p){
   try{localStorage.setItem('fermat-page',p);}catch(e){}
   try{history.replaceState(null,'','#'+p);}catch(e){}
   window.scrollTo(0,0);
-  if(p==='model'||p==='answer')update();
+  if(p==='model'||p==='answer'||p==='calc')update();
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)showPage(b.dataset.go);});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-scrollto]');if(!b)return;setTimeout(()=>{const t=document.getElementById(b.dataset.scrollto);if(t)t.scrollIntoView({block:'start'});},80);});
