@@ -1279,6 +1279,9 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
 .n90{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}.n90>div{background:var(--surface);padding:14px 16px}.n90 .k{display:block;font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);margin-bottom:6px}.n90 li{font-size:14px}.n90 .n90q{background:var(--magenta-light)}
 @media (max-width:860px){.g6,.n90{grid-template-columns:1fr 1fr}}
 .whynot>div{background:var(--surface);padding:12px 16px;margin:8px 0 0}.whynot b{color:var(--ink);font-size:15px}.whynot p{margin:4px 0 0;font-size:14px}
+.mq td span{display:block;font-size:12.5px;color:var(--muted);font-weight:400}.mq tr.tot td{border-top:2px solid var(--ink)}.mq.dt{max-width:520px}.mqline{margin:10px 0 0;font-size:15px;color:var(--ink);font-weight:500}
+.hlbox{border:2px dashed var(--magenta,#e85aa8);padding:16px 18px;position:relative;margin-bottom:8px}.hlk{position:absolute;top:-11px;left:14px;background:var(--bg,#fff);padding:0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--magenta-deep,#c0307f)}.hlh{margin:0 0 10px;font-size:14px;color:var(--muted)}.hlg{display:grid;grid-template-columns:1fr 1fr;gap:16px}.hlg b{color:var(--ink);font-size:15px}.hlg p{margin:4px 0;font-size:14.5px;color:var(--ink)}.hlg ul{margin:4px 0 0;padding-left:18px;font-size:13.5px}.hln{margin:12px 0 0;font-size:13.5px;font-style:italic}@media(max-width:640px){.hlg{grid-template-columns:1fr}}
+.aq td{vertical-align:top;font-size:14px}.aq td b{color:var(--ink);display:block;font-size:15px}.aq td span{display:block;margin-top:4px;color:var(--muted);font-size:13.5px}.aq td.aqn{font-weight:700;color:var(--ink);width:24px}
 </style>
 </head>
 <body>
@@ -1311,7 +1314,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
     <ol class="mm-list">
       <li><b>Goal setting.</b> ~$3M means 60 contracts: 15 enterprise at ~$100k and 45 mid-market at ~$35k. That's ~280 opportunities: ~200 from today's channels + ~80 new. New work starts from <span data-pba>~500</span> priority brands, our ABM list, inside a larger market. <button class="linkbtn" data-go="answer">Goal setting →</button></li>
       <li><b>Diagnosis.</b> Today ~44 contracts a year; ~54 at full capacity (the brief's 4–5 per AE a quarter); goal 60. I think good leads also get lost at the hand-off: first thing to check. <button class="linkbtn" data-go="diagnosis">Diagnosis →</button></li>
-      <li><b>Model.</b> Three plans. A ($350k + sales hires) lands 60. B (the brief's $310k) ~49: today's team tops out at ~54. C (the brief's $550k) ~46: more leads than the team can follow up. <button class="linkbtn" data-go="model">Model →</button></li>
+      <li><b>Model.</b> Three plans. A ($350k + sales hires) lands 60. B (the brief's $310k) ~49: today's team tops out at ~54. C (the brief's $550k) ~46: more marketing without sales capacity doesn't win. <button class="linkbtn" data-go="model">Model →</button></li>
       <li><b>Channels.</b> Partners and events work today; digital is new and gets tested. The EU and the US get different motions. <button class="linkbtn" data-go="channels">Channels →</button></li>
       <li><b>90 days.</b> What I do first, and what I measure before money moves. <button class="linkbtn" data-go="ninety">90 days →</button></li>
     </ol>
@@ -1337,7 +1340,15 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
     <p class="sub">Fermat 2027 new-logo plan.</p>
   </header>
   <p class="ctaline mt2">Try other budgets: <button class="linkbtn" data-go="calc">Calculator →</button></p>
-  <h3 class="mt3">From today to 60</h3>
+  <h3 class="mt3">From today's ~44 to 60</h3>
+  <div class="hlbox mt"><span class="hlk">Assumption</span>
+    <p class="hlh">Hot leads: warm leads coming in, before qualifying.</p>
+    <div class="hlg">
+      <div><b>Today</b><p>~63 hot leads a month → ~35 qualified</p><ul><li>~40 from partners &amp; events, 7 in 10 qualify (~28)</li><li>~23 from inbound, 3 in 10 qualify (~7)</li></ul></div>
+      <div><b>2027 plan</b><p>~105 hot leads a month (~1,270 a year) → ~58 qualified → ~280 opportunities → 60 contracts</p><ul><li>~50 from partners &amp; events, 7 in 10 qualify (~35)</li><li>~30 from ABM, 5 in 10 qualify (~15)</li><li>~26 from inbound (+10–15% on today), 3 in 10 qualify (~8)</li></ul></div>
+    </div>
+    <p class="hln">My assumption: you said most leads come from referrals, events and partners, so ~4 in 5 today. First thing I check in the CRM, month 1.</p>
+  </div>
   <div class="g60 mt" id="g60"></div>
   <p class="mt"><button class="btn" data-go="diagnosis">Where it breaks →</button></p>
 </div></section>
@@ -1373,8 +1384,17 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
       <li>Talk to 3 clients we won and 2 we lost</li>
       <li>Agree with sales what counts as a good lead</li>
     </ul>
-    <div class="xq"><span class="k">Additional questions</span><ul class="clean"><li>Can we increase ACV?</li><li>Can we focus more on enterprise in the US?</li></ul></div>
   </div>
+  <h3 class="mt3">Additional questions I've missed</h3>
+  <div class="tw mt"><table class="aq">
+    <thead><tr><th></th><th>Question</th><th>How I'd confirm it in 30 days</th></tr></thead>
+    <tbody>
+      <tr><td class="aqn">1</td><td><b>Can we increase the ACV?</b><span>Why: At ~$60k, 60 becomes ~50 deals. The cheapest lever.</span></td><td>Pull last year's closed deals from Attio by segment, check deal size, seats and discounts, and ask sales what holds deals back from getting bigger.</td></tr>
+      <tr><td class="aqn">2</td><td><b>What % of partner and event leads convert?</b><span>Why: I assume 7 in 10 qualify. It decides how hard we lean on them.</span></td><td>Tag lead source in Attio for the last 6–12 months and measure hot → qualified → opportunity by source.</td></tr>
+      <tr><td class="aqn">3</td><td><b>What extra market do we plan to win in the US?</b><span>Why: The enterprise vs mid-market split changes win rates and deal size.</span></td><td>Size the US fashion ICP in Clay, split enterprise vs mid-market, and agree the 2027 target with the founders.</td></tr>
+      <tr><td class="aqn">4</td><td><b>What is the EMEA TAM, and how much do we plan to reach in 2027?</b><span>Why: It decides where the EMEA AE and the SDRs focus.</span></td><td>Same sizing in Clay for EMEA, then agree with sales how many priority brands we reach in 2027.</td></tr>
+    </tbody>
+  </table></div>
 </div></section>
 
 <!-- MODEL -->
@@ -1383,8 +1403,8 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
       <div id="betBox" class="mt2"><h3>My bets, and why</h3>
         <p class="betlede">Start with what already works: partners and events carry more than half of new opportunities. Digital is new, to test. Tools for research, and $70k held back for what works.</p>
         <div class="bets mt">
-          <div><span class="k">Partners</span><b>Partners open the US faster</b><em>Signal: 6 in 10 intros qualify</em></div>
-          <div><span class="k">Experiential</span><b>Meetings beat clicks</b><em>Signal: 3 in 10 people we meet book a call</em></div>
+          <div><span class="k">Partners</span><b>Partners open the US faster</b><em>Signal: 7 in 10 intros qualify</em></div>
+          <div><span class="k">Experiential</span><b>Meetings beat clicks</b><em>Signal: 3 in 10 people we meet book a call · 7 in 10 of those qualify</em></div>
           <div><span class="k">Digital</span><b>Ads warm up our list</b><em>Signal: 1 in 4 top brands active by month 3</em></div>
         </div>
         <div hidden>
@@ -1397,18 +1417,17 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
         <details class="more mt" id="tierBox" hidden><summary>Digital, by account group</summary><div class="abm mt" id="abmFlow"></div><p class="tiercheck" id="tierCheck"></p></details>
         </div>
       </div>
+  <h3 class="mt3">From today's ~44 to 60</h3>
+  <div class="g60 mt" id="g60M"></div>
   <h3 class="mt3">Three plans</h3>
   <p class="small muted" id="abcLede"></p>
   <div class="abc mt" id="abc"></div>
   <div class="kpi mt2" id="mKpi"></div>
-  <details class="more mt2" id="mDetails"><summary>Details</summary>
-  <h3 class="mt3">Two markets, two motions</h3>
-  <div class="regions"><div class="rgn eu"><span class="k">EU</span><b>Events, SDR outreach support, umbrella campaigns</b><p>More regulated (GDPR) and multi-language. Ads to named people and website visitor ID are limited, so events and dinners do the heavy lifting, SDRs follow up the accounts that engage from H2, and umbrella campaigns (company-level, by language) keep Fermat visible.</p></div><div class="rgn us"><span class="k">US</span><b>Contact-level marketing, plus high-touch events</b><p>Matching contacts is easier, so ads can reach named people (LinkedIn, Influ2, RB2B). The market is noisy, so pair it with bespoke experiences: dinners and one-off events around New York.</p></div></div>
+  <details class="more mt2" id="mDetails"><summary>The brief's budgets</summary>
   <div hidden><div id="brM"></div></div>
   <p class="small muted mt">Benchmark CAC for sales-led B2B, sales + marketing: mid-market (~$35k deals) $10–25k, payback 12–18 months; enterprise (~$100k deals) $30–70k, payback 18–24 months. Rule of thumb: 0.3–0.7× first-year ACV. Sources: SaaS benchmark summaries (widelly.com, digitalapplied.com).</p>
   <div class="abcd" id="abcd" style="display:none"></div>
-  <h3 class="mt3">Plan A, line by line</h3>
-  <p class="small muted">The plan I commit to. ARR at ~$50k per contract on average.</p>
+  <p class="small muted mt">B and C are the brief's splits as given. A is my plan. ARR at ~$50k per contract on average.</p>
   <div class="tw mt" id="realloc"></div>
   </details>
 
@@ -1464,17 +1483,41 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
 
 <section class="page" data-page="channels"><div class="wrap">
   <h2>Where I'd <span class="hl hl-g">put the money</span>.</h2>
-  <p class="lede">Ranked by how fast each one creates opportunities AEs can close.</p>
-  <h3 class="mt2">Two markets, two motions</h3>
-  <div class="regions"><div class="rgn eu"><span class="k">EU</span><b>Events, SDR outreach support, umbrella campaigns</b><p>More regulated (GDPR) and multi-language. Ads to named people and website visitor ID are limited, so events and dinners do the heavy lifting, SDRs follow up the accounts that engage from H2, and umbrella campaigns (company-level, by language) keep Fermat visible.</p></div><div class="rgn us"><span class="k">US</span><b>Contact-level marketing, plus high-touch events</b><p>Matching contacts is easier, so ads can reach named people (LinkedIn, Influ2, RB2B). The market is noisy, so pair it with bespoke experiences: dinners and one-off events around New York.</p></div></div>
-  <div class="grid g2">
-    <ol class="rank5">
-      <li><b>Partners and referrals.</b> Highest win rate and larger deals; pay only on won deals.</li>
-      <li><b>ABM on named accounts.</b> One list of $100M–$5B brands, and every channel points at it.</li>
-      <li><b>Events: attend and host, no booths.</b> Meetings booked before the trip, dinners for named accounts.</li>
-      <li><b>Paid enterprise, as an ABM layer.</b> LinkedIn on the named list, search for buyers already looking.</li>
-      <li><b>Organic: AI search and the podcast.</b> Show up in AI answers; guests from target brands.</li>
-    </ol>
+  <p class="lede">Three bets, judged together on cost per opportunity.</p>
+
+  <h3 class="mt2">Where the money goes</h3>
+  <div class="tw mt"><table class="mq">
+    <thead><tr><th>Bet</th><th class="num">Q1</th><th class="num">Q2</th><th class="num">Q3</th><th class="num">Q4</th><th class="num">2027</th><th class="num">Hot leads/yr</th><th class="num">Qualify</th></tr></thead>
+    <tbody>
+      <tr><td><b>Partners</b><span>partner events · co-hosted dinners · webinars</span></td><td class="num">$5k</td><td class="num">$10k</td><td class="num">$15k</td><td class="num">$15k</td><td class="num"><b>$45k</b></td><td class="num">~250</td><td class="num">7 in 10</td></tr>
+      <tr><td><b>Experiential</b><span>trade shows, fashion weeks · hosted dinners · direct mail</span></td><td class="num">$20k</td><td class="num">$25k</td><td class="num">$20k</td><td class="num">$25k</td><td class="num"><b>$90k</b></td><td class="num">~350</td><td class="num">7 in 10</td></tr>
+      <tr><td><b>Digital</b><span>ABM + inbound · see Digital, by tactic</span></td><td class="num">$15k</td><td class="num">$30k</td><td class="num">$35k</td><td class="num">$40k</td><td class="num"><b>$120k</b></td><td class="num">~670</td><td class="num">5 in 10 ABM, 3 in 10 inbound</td></tr>
+      <tr><td><b>Tools &amp; production</b><span>Clay, intent data · $70k held back</span></td><td class="num">$10k</td><td class="num">$20k</td><td class="num">$30k</td><td class="num">$35k</td><td class="num"><b>$95k</b></td><td class="num">–</td><td class="num">–</td></tr>
+      <tr class="tot"><td><b>Total</b></td><td class="num">$50k</td><td class="num">$85k</td><td class="num">$100k</td><td class="num">$115k</td><td class="num"><b>$350k</b></td><td class="num"><b>~1,270</b></td><td class="num"></td></tr>
+    </tbody>
+  </table></div>
+  <p class="mqline">~58 qualified a month → ~280 opportunities → 60 contracts. Judged as a whole, not per channel.</p>
+
+  <h3 class="mt2">Three bets</h3>
+  <div class="bets mt">
+    <div><span class="k">Partners</span><b>A partner intro &gt; going alone in the US</b><em>Signal: 7 in 10 intros qualify</em></div>
+    <div><span class="k">Experiential</span><b>A meeting at a conference &gt; an eBook download</b><em>Signal: 3 in 10 people we meet book a call · 7 in 10 of those qualify</em></div>
+    <div><span class="k">Digital</span><b>Ads &amp; AI search visibility &gt; no warm-up</b><em>Signal: 1 in 4 top brands active by month 3</em></div>
+  </div>
+
+  <h3 class="mt2">Digital, by tactic</h3>
+  <div class="tw mt"><table class="mq dt">
+    <thead><tr><th>Tactic</th><th class="num">2027</th></tr></thead>
+    <tbody>
+      <tr><td><b>ABM campaigns</b><span>LinkedIn, Influ2 or alternative</span></td><td class="num">$45k</td></tr>
+      <tr><td><b>Intent</b><span>Google $20k, ChatGPT $10k</span></td><td class="num">$30k</td></tr>
+      <tr><td><b>Experimental</b><span>creators $10k, Reddit $5k</span></td><td class="num">$15k</td></tr>
+      <tr><td><b>Always-on</b><span>LinkedIn, Influ2</span></td><td class="num">$30k</td></tr>
+      <tr class="tot"><td><b>Total</b></td><td class="num"><b>$120k</b></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="mt2">
     <div class="card ink">
       <h3>What I won't do</h3>
       <ul class="clean" style="color:#ddd">
@@ -1485,27 +1528,18 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
       </ul>
     </div>
   </div>
-  <h3 class="mt2">Three bets: X beats Y</h3>
-  <div class="bets mt">
-    <div><span class="k">Partners</span><b>A partner intro &gt; going alone in the US</b><em>Signal: 6 in 10 intros qualify</em></div>
-    <div><span class="k">Experiential</span><b>A meeting at a conference &gt; an eBook download</b><b>A handwritten note &gt; a cold email</b><em>Signal: 3 in 10 people we meet book a call</em></div>
-    <div><span class="k">Digital</span><b>Ads &amp; AI search visibility &gt; no warm-up</b><em>~10–15% inbound lift; the model uses 10%. Signal: 1 in 4 top accounts active by month 3</em></div>
-  </div>
-  <h3 class="mt2">How I measure them</h3>
-  <p class="northstar"><b>The north star is cost per opportunity across all marketing.</b> Per-channel numbers are early signals for where to move money, not credit for who sourced the deal.</p>
-  <p class="small muted">Same four stages for every channel, so they can be compared. Each channel defines them its own way. The early stages give a read in 30–60 days, before pipeline shows.</p>
-  <div class="tw mt"><table class="msr">
-    <thead><tr><th>Channel</th><th>Reached</th><th>Engaged</th><th>Hot <span>raised a hand</span></th><th>Pipeline</th><th>Keep or cut</th></tr></thead>
-    <tbody>
-      <tr><td>ABM</td><td>% of the <span data-pba>~500</span> priority brands seeing ads</td><td>Accounts with 2+ people engaging</td><td>Accounts with a demo request, form or reply</td><td>Opportunities from named accounts</td><td>Keep if engaged accounts convert at 2x non-engaged ones</td></tr>
-      <tr><td>Events</td><td>Target accounts invited or met</td><td>People who booked a meeting</td><td>Follow-up meeting within 48 hours</td><td>Opportunities within 60 days</td><td>Cut events with no opportunity in 60 days</td></tr>
-      <tr><td>Partners</td><td>—</td><td>Intros made</td><td>Intros that take a meeting</td><td>Partner-sourced opportunities and win rate</td><td>By Q2, scale the partner types that bring opportunities, drop the rest</td></tr>
-      <tr><td>Paid enterprise</td><td>ICP people reached, searches on our terms</td><td>Visits and clicks from ICP accounts</td><td>Demo requests and lead-gen forms</td><td>Cost per opportunity</td><td>Move budget from the highest cost per opportunity to the lowest</td></tr>
-      <tr><td>Organic</td><td>Share of AI answers, podcast listens</td><td>ICP site visits, subscribers</td><td>Inbound that mentions the podcast or Pol</td><td>ICP meetings within 2 quarters</td><td>Keep if ICP meetings come from it within 2 quarters</td></tr>
-    </tbody>
-  </table></div>
-  <p class="mt"><b style="color:var(--ink)">Money moves once a quarter, at each QBR.</b> Once a channel shows opportunities, move 10–20% of budget from the highest cost per opportunity to the lowest. Mid-quarter only if something clearly fails, like the ABM pilot missing its day-90 signal. Moving money more often just sends us in circles. Cut any channel with no opportunities after 2 quarters.</p>
-  <h3 class="mt3">Partner motion</h3>
+
+  <h3 class="mt2">How money moves</h3>
+  <p class="northstar"><b>North star: cost per opportunity.</b></p>
+  <ul class="clean mt">
+    <li>At each QBR, shift 10–20% of budget from the highest cost per opportunity to the lowest.</li>
+    <li>Cut any channel with no opportunities after 2 quarters.</li>
+  </ul>
+
+  <details class="more mt2"><summary>Details</summary>
+  <h3 class="mt2">Two markets, two motions</h3>
+  <div class="regions"><div class="rgn eu"><span class="k">EU</span><b>Events, SDR outreach support, umbrella campaigns</b><p>More regulated (GDPR) and multi-language. Ads to named people and website visitor ID are limited, so events and dinners do the heavy lifting, SDRs follow up the accounts that engage from H2, and umbrella campaigns (company-level, by language) keep Fermat visible.</p></div><div class="rgn us"><span class="k">US</span><b>Contact-level marketing, plus high-touch events</b><p>Matching contacts is easier, so ads can reach named people (LinkedIn, Influ2, RB2B). The market is noisy, so pair it with bespoke experiences: dinners and one-off events around New York.</p></div></div>
+  <h3 class="mt2">Partner motion</h3>
   <p class="lede">A partnership has to work three ways: for Fermat, for the partner and for the brand.</p>
   <div class="card m"><div class="eyebrow" style="color:var(--magenta-deep)">Day 30 deliverable</div><h3>Partnership value map.</h3><p>Who refers today and why, which partner types sell to the same buyer, what each side gains, and which partners to pilot first.</p></div>
   <div class="grid g3 mt">
@@ -1534,44 +1568,6 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
       <li><b>Exit criteria:</b> no referred meeting in 1 quarter → restructure; no opportunity in 2 quarters → wind down. Defined upfront.</li>
     </ul>
   </details>
-  <details class="more big mt2"><summary>Paid: four channels, four jobs</summary>
-  <div class="paidsplit" aria-label="Plan A paid split">
-    <div data-pf="linkedin" style="flex:85;background:var(--blue)"><b>LinkedIn</b><span data-pa="linkedin">~$85k</span></div>
-    <div data-pf="google" style="flex:20;background:var(--blue-light)"><b>Google</b><span data-pa="google">~$20k</span></div>
-    <div data-pf="chatgpt" style="flex:10;background:var(--surface-2)"><b>ChatGPT</b><span data-pa="chatgpt">~$10k</span></div>
-    <div data-pf="reddit" style="flex:5;background:var(--surface)"><b>Reddit</b><span data-pa="reddit">~$5k</span></div>
-  </div>
-  <p class="small"><b>LinkedIn <span data-pa="linkedin">~$85k</span></b> = ABM campaigns $45k + always-on $30k + creator pilot, fashion designers $10k.</p>
-  <p class="small muted">How Plan A's <span data-pa="paid">~$120k</span> paid digital budget splits. ABM tools (<span data-pa="abm">$25k</span>) and the <span data-pa="buf">$70k</span> held back sit outside it.</p>
-
-  <div class="grid g2 mt2 pj4">
-    <article class="pjob">
-      <div class="pjhead"><span class="pn">1</span><div><div class="eyebrow">LinkedIn</div><h3>Warm the whole buying group</h3></div><div class="pshare"><b data-pp="linkedin">46%</b><span><span data-pa="linkedin">~$65k</span> of Plan A</span></div></div>
-      <p><b>Why:</b> the ICP is a list we can name. LinkedIn targets it by account and role, so the buying group knows Fermat before sales calls.</p>
-      <p><b>Audience:</b> the <span data-pba>~500</span> priority brands: the whole buying group at enterprise brands, the designer and buyer at mid-market. US: named people; EU: companies (GDPR).</p>
-      <dl><dt>Leading</dt><dd>% of target accounts reached, accounts with 2+ contacts engaged, buying-group coverage (decision maker / champion / gatekeeper)</dd><dt>Lagging</dt><dd>Opportunities from target accounts; engaged vs non-engaged conversion</dd></dl>
-      <div class="keep"><b>Keep or cut</b>Keep if engaged accounts convert to opportunities at 2x the rate of non-engaged ones.</div>
-    </article>
-    <article class="pjob">
-      <div class="pjhead"><span class="pn">2</span><div><div class="eyebrow">Google search</div><h3>Capture buyers already looking</h3></div><div class="pshare"><b data-pp="google">43%</b><span><span data-pa="google">~$60k</span> of Plan A</span></div></div>
-      <p><b>Why:</b> some brands already compare AI design tools. Search catches them on category and competitor terms.</p>
-      <dl><dt>Leading</dt><dd>Impression share on category and competitor terms, click-through rate, branded search volume for "Fermat" (our awareness score: it rises when every other channel works)</dd><dt>Lagging</dt><dd>Demo requests and opportunities from search, cost per opportunity</dd></dl>
-      <div class="keep"><b>Keep or cut</b>Cut competitor terms if their cost per opportunity is 2x category terms.</div>
-    </article>
-    <article class="pjob">
-      <div class="pjhead"><span class="pn">3</span><div><div class="eyebrow">Paid ChatGPT</div><h3>Create champions inside ICP accounts</h3></div><div class="pshare"><b data-pp="chatgpt">7%</b><span><span data-pa="chatgpt">~$10k</span> test</span></div></div>
-      <p><b>Why:</b> designers ask AI which tools to use. A designer already on Fermat is the warmest way in.</p>
-      <dl><dt>Leading</dt><dd>Sign-ups and trials, <b>matched to company domain</b></dd><dt>Lagging</dt><dd>Sign-ups from ICP accounts → handed to sales and added to LinkedIn targeting; opportunities where a champion was already active</dd></dl>
-      <div class="keep"><b>Keep or cut</b>Keep if 10%+ of sign-ups come from ICP accounts after one quarter.</div>
-    </article>
-    <article class="pjob">
-      <div class="pjhead"><span class="pn">4</span><div><div class="eyebrow">Reddit</div><h3>Earn trust in designer communities</h3></div><div class="pshare"><b data-pp="reddit">4%</b><span><span data-pa="reddit">~$5k</span>, mostly time</span></div></div>
-      <p><b>Why:</b> designers trust peers over vendors. Being useful there makes champions.</p>
-      <dl><dt>Leading</dt><dd>Mentions, upvoted answers, referral traffic from Reddit</dd><dt>Lagging</dt><dd>Free sign-ups from ICP companies</dd></dl>
-      <div class="keep"><b>Keep or cut</b>Pause if there are no ICP sign-ups after one quarter.</div>
-    </article>
-  </div>
-
   </details>
 </div></section>
 
@@ -2042,8 +2038,8 @@ function renderChanTable(){
   const tbl=cs=>cs.length?`<details class="more mt"><summary>Channels in this bet</summary><div class="tw"><table><thead><tr><th>Channel</th><th>Cost per lead ($)</th><th>Lead → opp (%)</th><th>Opp → won (%)</th><th>ACV ($k)</th><th>Badge</th></tr></thead><tbody>${cs.map(row).join('')}</tbody></table></div></details>`:'';
   const ch=ids=>S.channels.filter(c=>ids.includes(c.id));
   const BETS=[
-    ['Partners','',k$(x('partners')),'','Signal: 6 in 10 intros qualify',ch(['partners'])],
-    ['Experiential','events, dinners, direct mail',k$(x('events')+x('activations')),'','Signal: 3 in 10 people we meet book a call',ch(['events','activations'])],
+    ['Partners','',k$(x('partners')),'','Signal: 7 in 10 intros qualify',ch(['partners'])],
+    ['Experiential','events, dinners, direct mail',k$(x('events')+x('activations')),'','Signal: 3 in 10 people we meet book a call · 7 in 10 of those qualify',ch(['events','activations'])],
     ['Digital','LinkedIn, Google, ChatGPT, Reddit, creators',k$(x('linkedin')+x('google')+x('chatgpt')+x('reddit')),'','Signal: 1 in 4 top brands active by month 3',[...ch(['linkedin','google','chatgpt','reddit']),...S.channels.filter(c=>c.custom)]],
     ['Tools &amp; held back','',`${k$(x('abm'))} + ${k$(num(g.aBuffer)*1000)}`,'No leads of its own',`Tools for research. The held-back money goes to what works.`,[]]];
   document.getElementById('chanTable').innerHTML=`<p class="betnote">Budget is judged on cost per opportunity across all bets; per-channel numbers are early signals, not credit.</p>`+
@@ -2631,9 +2627,9 @@ function renderAnswer(R){
     const card=(cls,tag,verdict,vcls,spend,m,body,why,alt)=>`<div class="abcc ${cls}"><div class="abcf"><span class="abct">${tag}</span><b class="abch">${spend}</b>
       <b class="abcb">${verdict}</b>${alt?`<span class="abcalt">${alt}</span>`:''}<span class="vrd ${vcls}"></span><span class="abcarr">${cls==='a'?'~$'+Math.round(m.arr/1e6)+'M':M(m.arr)} new ARR in 2027</span><p class="abcwhy">${why}</p>
       <details class="more abcdet"><summary>Details</summary>${mHTML(m)}${body}</details></div></div>`;
-    el.innerHTML=[['a','A · $350k + sales hires',gA.closes,'The plan: marketing creates the opportunities, the extra AE and SDRs close them.'],
-      ['b',"B · The brief's $310k",gB.closes,`Today's team tops out at ~${n0((num(g.aesEU)+num(g.aesUS))*4*num(g.aeCap))}. No more sales capacity, no ${n0(D.tg)}.`],
-      ['c',"C · The brief's $550k",gC.closes,"More leads than the team can follow up. Good leads wait, so it wins fewer than B."]]
+    el.innerHTML=[['a','A · $350k + $125k sales',gA.closes,'Marketing creates the opportunities, the extra AE and SDRs close them.'],
+      ['b',"B · $310k, no sales hires",gB.closes,`Without the extra AE we can't reach ${n0(D.tg)}: today's team tops out at ~${n0((num(g.aesEU)+num(g.aesUS))*4*num(g.aeCap))}.`],
+      ['c','C · $550k marketing',gC.closes,"More marketing without sales capacity doesn't win; the extra opportunities have no one to close them."]]
       .map(([c,t,v,w])=>`<div class="abcc ${c}"><div class="abcf"><span class="abct">${t}</span><b class="abcb">~${n0(v)} <small>contracts</small></b><p class="abcwhy">${w}</p></div></div>`).join('');
     const aeAddsA=gA.closes-goalPlanV(R,sc,{...LV0,lvHO:true,lvIS:true,lvISfrom:3,lvAE:false,aeRegion:'EU',fixNewQL:Math.max(0.01,rA.leads),...QW(rA)}).closes;
     {const BQ=Math.max(0.01,need),bp=o=>goalPlanV(R,sc,{...FX,fixNewQL:BQ,...o}),s0=bp({}),s1=bp(HO),s2=bp({...HO,lvAE:true,lvAEfrom:2}),s3=bp({...HO,lvAE:true,lvAEfrom:2,lvIS:true,lvISfrom:3});
@@ -2673,12 +2669,12 @@ function renderAnswer(R){
      window.__newOp=opT(o350.op);
      {const g6=document.getElementById('g60')||{},W=window.__wb;if(W){const t0=b0*12*num(g.baseL2O)/100*num(g.baseO2W)/100,aeN=num(g.aesEU)+num(g.aesUS),cap=aeN*4*num(g.aeCap),add=Math.floor(num(g.aeCap)*3),nw=opT(o350.op),td=Math.round((W.Ot-nw)/10)*10,T=W.T,cy=o350.carry,mx=Math.max(cap+add,T+cy)*1.04,pc=v=>v/mx*100;
       const st=(n,h,p)=>`<div class="g6s"><span class="g6n">${n}</span><b>${h}</b><p>${p}</p></div>`;
-      const g6html=`<div class="g6">${st(1,`Today: ~${n0(t0)} contracts`,`~${td} opportunities a year. Today's ${n0(aeN)} AEs could close ~${n0(cap)} at full capacity. Not ${n0(T)}.`)}
-        ${st(2,`+ Marketing: ~${c0r(W.Ot)} opportunities`,`~${nw} new opportunities from the ~${Math.round(num(g.abmAccounts))} priority brands. ~${c0r(W.O[0])} enterprise × ${n0(g.ovWinE)}% = ${n0(W.L[0])}, ~${c0r(W.O[1])} mid-market × ${n0(g.ovWinM)}% = ${n0(W.L[1])}.`)}
-        ${st(3,`+ EMEA AE from Q2: capacity ~${n0(cap)} → ~${n0(cap+add)}`,`Adds ~${add} closing capacity in 2027 (${num(g.aeCap)} × 3 quarters), so the ${n0(T)} can actually be closed.`)}
-        ${st(4,`= ${n0(T)} contracts, ~$3M. + 2 SDRs from Q3`,`Outbound into EU priority brands, and qualifying inbound so AEs only take real sales calls. Most of what they build closes in early 2028 (~${n0(cy)} deals).`)}</div>
+      const g6html=`<div class="g6">${st(1,`Today: ~${n0(t0)} contracts`,`${n0(aeN)} AEs, max ~${n0(cap)} a year.`)}
+        ${st(2,`+ Marketing: ~${nw} new opportunities`,`~${c0r(W.Ot)} in all: ~${td} from today's channels + ~${nw} new.`)}
+        ${st(3,`+ EMEA AE from Q2: capacity ~${n0(cap+add)}`,`Enough capacity to close ${n0(T)}.`)}
+        ${st(4,`= ${n0(T)} contracts, ~$3M`,`~${n0(cy)} more deals close early 2028, mostly from the 2 SDRs (from Q3).`)}</div>
         <div class="g6bar"><i class="t" style="width:${pc(t0)}%">~${n0(t0)} today</i><i class="n" style="width:${pc(T-t0)}%">+${n0(T-t0)}</i><i class="c" style="width:${pc(cy)}%">+~${n0(cy)} early 2028</i>
-          <span class="mk" style="left:${pc(cap)}%"><em>~${n0(cap)} today's capacity</em></span><span class="mk m2" style="left:${pc(cap+add)}%"><em>~${n0(cap+add)} with the EMEA AE</em></span></div>`;g6.innerHTML=g6html;const g6d=document.getElementById('g60D');if(g6d)g6d.innerHTML=g6html;}}
+          <span class="mk" style="left:${pc(cap)}%"><em>~${n0(cap)} today's capacity</em></span><span class="mk m2" style="left:${pc(cap+add)}%"><em>~${n0(cap+add)} with the EMEA AE</em></span></div>`;g6.innerHTML=g6html;['g60D','g60M'].forEach(id=>{const x=document.getElementById(id);if(x)x.innerHTML=g6html;});}}
      {const PBn=Math.max(1,num(g.abmAccounts)),tdy0=b0*12*num(g.baseL2O)/100*num(g.baseO2W)/100,lo=Math.round(o350.src/PBn*100),hi=Math.round(o350.op/PBn*100),nc=Math.round(Math.max(0,o350.logos-tdy0)/PBn*100),pe=document.querySelector('#ov [data-pv="per100"]');
       if(pe)pe.textContent=`Every 100 priority brands → ~${lo}–${hi} new opportunities → ~${nc} new contracts`;
       const cs=document.querySelector('#s1 [data-pv="cplS"]'),cv=document.querySelector('#s1 [data-pv="cpl"]');if(cv)cv.textContent=`~${opT(o350.op)}`;if(cs)cs.textContent=`net new opportunities: ~${opS(o350.op,o350.inf)} from the named list + ~${opI(o350.inf)} extra inbound that ads help create.`;
@@ -2706,7 +2702,9 @@ function renderAnswer(R){
      const split=(v,mk,bs)=>{bs=bs||0;const raw=v.paid+v.ev+v.pt+v.abm||1,k=mk*(1-bs)/raw,w={paid:v.paid*k,ev:v.ev*k,pt:v.pt*k,abm:v.abm*k},t=TP(mk,w.abm);return {pt:w.pt,ev:w.ev,paid:w.paid,tp:w.abm+mk*bs,prod:t.v+t.e,mk};};
      const cMk0=totalBudget('C')*1000-cSdr;
      const cols=[
-       {h:'A · My plan',sub:'$350k marketing + sales hires',m:split(bb('A'),aMk,bsA),sales:ppl27,sn:'EMEA AE from Q2, 2 SDRs from Q3',x:gA,cls:'mine'}];
+       {h:'A · My plan',sub:'$350k marketing + sales hires',m:split(bb('A'),aMk,bsA),sales:ppl27,sn:'EMEA AE from Q2, 2 SDRs from Q3',x:gA,cls:'mine'},
+       {h:'B · The brief',sub:'$310k, no sales hires',m:split(bb('B'),totalBudget('B')*1000,0),sales:0,sn:'none',x:gB,cls:''},
+       {h:'C · The brief',sub:'$550k, no sales hires',m:split(bb('C'),totalBudget('C')*1000,0),sales:0,sn:'none',x:gC,cls:''}];
      const ks=v=>v>500?k$(v):'$0',gv=c=>c.g0?`<span>~${n0(c.g0.closes)} as given</span>`:'';
      const r=(lab,fn,cls)=>`<tr class="${cls||''}"><td>${lab}</td>${cols.map(c=>`<td class="num ${c.cls}">${fn(c)}</td>`).join('')}</tr>`;
      const sec=t=>`<tr class="sec"><td colspan="${cols.length+1}">${t}</td></tr>`;
@@ -2715,7 +2713,7 @@ function renderAnswer(R){
        ${r('Partners',c=>ks(c.m.pt))}
        ${r('Events &amp; experiential',c=>ks(c.m.ev))}
        ${r('Paid digital',c=>ks(c.m.paid))}
-       ${r('Tools &amp; held back',c=>ks(c.m.tp))}
+       ${r('Tools &amp; production',c=>ks(c.m.tp))}
        ${r('Marketing subtotal',c=>ks(c.m.mk),'sub')}
        ${sec('Sales')}
        ${r('Sales hires <span>2027 cost</span>',c=>`${ks(c.sales)}<span>${c.sn}</span>`)}
@@ -2723,8 +2721,8 @@ function renderAnswer(R){
        ${r('2027 contracts',c=>`<b>~${n0(c.x.closes)} of ${n0(D.tg)}</b>`,'big')}
        ${r('2027 new ARR',c=>`<b>~$${Math.round(c.x.closes)>=Math.round(D.tg)?n0(Math.round(D.tg)*0.05):(Math.round(c.x.closes)*0.05).toFixed(1)}M</b>`,'big')}</tbody></table>
        <div class="whynot mt2"><h3>Why not B or C</h3>
-         <div><b>B · The brief's $310k: ~${n0(gB.closes)} contracts.</b><p>Today's 3 AEs close ~${n0((num(g.aesEU)+num(g.aesUS))*4*num(g.aeCap))} a year at most. No more sales capacity, no ${n0(D.tg)}.</p></div>
-         <div><b>C · The brief's $550k: ~${n0(gC.closes)} contracts.</b><p>More leads than the team can follow up. Good leads wait, so it wins fewer than B.</p></div>
+         <div><b>B · The brief's $310k: ~${n0(gB.closes)} contracts.</b><p>Without the extra AE we can't reach ${n0(D.tg)}: today's team tops out at ~${n0((num(g.aesEU)+num(g.aesUS))*4*num(g.aeCap))}.</p></div>
+         <div><b>C · The brief's $550k: ~${n0(gC.closes)} contracts.</b><p>More marketing without sales capacity doesn't win; the extra opportunities have no one to close them.</p></div>
        </div>`;}
     window.__abcM={A:{spend:aMk,hires:ppl27,hireTxt:'EMEA AE (Q2) + 2 SDRs (Q3)',hireFull:`${k$(ppl27)} in 2027 (${k$(people)} full year): EMEA AE from Q2, 2 SDRs from Q3`,g:gA,m:mA},B:{spend:totalBudget('B')*1000,hires:0,hireTxt:'None',g:gB,m:mB},C:{spend:totalBudget('C')*1000,hires:0,hireTxt:rC.sdrCost?'SDR agency, in the budget':'None',g:gC,m:mC}};
     renderCompareTable(R);}}
