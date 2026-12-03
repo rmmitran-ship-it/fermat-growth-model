@@ -1271,6 +1271,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
 .kpi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.kpi>div{background:var(--ink);color:var(--white);padding:14px 16px;display:flex;flex-direction:column;gap:2px}.kpi span{font-size:13px;opacity:.8}.kpi b{font-family:'Inter Tight';font-size:26px;font-weight:600;letter-spacing:-.02em}.kpi em{font-size:12.5px;font-style:normal;opacity:.8}
 @media (max-width:860px){.bets{grid-template-columns:1fr}.kpi{grid-template-columns:1fr 1fr}}
 .abcc .abch{display:block;font-size:14px;font-weight:500;color:var(--text);margin:2px 0 10px}.abcc .abcb{display:block;font-family:'Inter Tight';font-size:40px;font-weight:600;letter-spacing:-.02em;color:var(--ink);line-height:1.05}.abcalt{display:block;font-size:13.5px;color:var(--text);margin-top:2px}.abcarr{display:block;font-size:15px;font-weight:600;color:var(--ink);margin-top:6px}.abcwhy{font-size:14.5px;color:var(--ink);margin:10px 0 8px;line-height:1.45}.abcdet{margin-top:6px}.abcpb{font-size:13.5px;color:var(--ink);margin:8px 0}
+.betnote{font-size:14.5px;color:var(--ink);margin:6px 0 10px}.betrow{background:var(--surface);padding:14px 16px;margin:0 0 8px}.betrh b{font-size:16px;color:var(--ink)}.betrh span{font-size:13px;color:var(--muted);margin-left:8px}.betrv{display:flex;gap:12px;align-items:baseline;margin-top:4px}.betrv b{font-family:'Inter Tight';font-size:24px;font-weight:600;color:var(--ink)}.betrv span{font-size:14px;color:var(--text)}.betrs{font-size:13.5px;color:var(--text);margin:4px 0 0}
 </style>
 </head>
 <body>
@@ -1430,8 +1431,8 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
     <div class="tw mt"><table id="fixTable"></table></div><ul class="clean mt" id="fixWhy"></ul></div>
   </details>
   <details class="more mt"><summary>Assumptions</summary>
-    <h3 class="mt2">By channel</h3>
-    <div class="tw"><table id="chanTable"></table></div>
+    <h3 class="mt2">By bet</h3>
+    <div id="chanTable"></div>
     <div class="addrow" id="addRow" hidden>
       <label>Custom channel<input type="text" id="nName" placeholder="e.g. Customer referrals"></label>
       <label>Cost per lead ($)<input type="number" id="nCpl" value="1500" min="1"></label>
@@ -1441,7 +1442,7 @@ b.asv{font-weight:700;color:var(--ink);font-size:13.5px}
       <button class="btn" data-act="addch">Add channel</button>
     </div>
     <h3 class="mt2">Global inputs</h3>
-    <div class="grid g4" id="globals"></div>
+    <div id="globals"></div>
     <p class="mt" hidden><button class="btn sm ghost" data-act="reset">Reset to defaults</button></p>
   </details>
 </div></section>
@@ -1730,10 +1731,10 @@ const GMETA=[
   {k:'exQual',label:'Experiential: meetings that qualify',unit:'%',min:1,max:100,step:1,badge:'Assumed',note:''},
   {k:'dgEng',label:'Digital: contacts reached who engage',unit:'%',min:1,max:100,step:1,badge:'Assumed',note:''},
   {k:'dgQual',label:'Digital: engaged contacts who qualify',unit:'%',min:1,max:100,step:1,badge:'Assumed',note:'Set by Goal setting Step 1 (engaged → hot × hot → qualified).'},
-  {k:'out1',label:'Share of qualified leads from new outbound, Q1',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:'The one ramp in the model: its shape sets how fast new channels ramp; the budget sets the volume.'},
-  {k:'out2',label:'Share of qualified leads from new outbound, Q2',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:''},
-  {k:'out3',label:'Share of qualified leads from new outbound, Q3',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:''},
-  {k:'out4',label:'Share of qualified leads from new outbound, Q4',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:''},
+  {k:'out1',label:'New-channel ramp, Q1',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:'The one ramp in the model: its shape sets how fast new channels ramp; the budget sets the volume.'},
+  {k:'out2',label:'New-channel ramp, Q2',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:''},
+  {k:'out3',label:'New-channel ramp, Q3',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:''},
+  {k:'out4',label:'New-channel ramp, Q4',unit:'%',min:0,max:100,step:1,badge:'Assumed',note:''},
   {k:'wbO2W',label:'New work: opp → won',unit:'%',min:5,max:50,step:0.01,badge:'Assumed',note:'Blended from the enterprise / mid-market win rates in Goal setting Step 1 (brief: 15–25%).'},
   {k:'wbL2O',label:'New work: qualified lead → opp',unit:'%',min:10,max:80,step:1,badge:'Given',note:'Set in Goal setting Step 1 (brief: 30–50%).'},
   {k:'aeHireCost',label:'+1 AE, loaded cost a year',unit:'$k',min:40,max:250,step:5,badge:'Assumed',note:'EMEA AE, from Q2. Sales budget. Half capacity in the first quarter while ramping.'},
@@ -2002,22 +2003,36 @@ function renderBudgetTable(){
   el.innerHTML=sw+`<div class="planed" style="border-top-color:var(${SCVAR[s]})"><h3>${PLABEL[s]}</h3>${isA?intro:introBC}<div class="pgrid"><div>${left}</div><div>${right}</div></div></div>`;
 }
 function renderChanTable(){
-  const g=S.global;
-  let h=`<thead><tr><th>Channel</th><th>Cost per qualified lead ($)</th><th>Lead → opp (%)</th><th>Opp → won (%)</th><th>ACV ($k)</th><th>Badge</th></tr></thead><tbody>`;
-  for(const c of S.channels){
-    if(c.kind==='abm'){
-      h+=`<tr><td><span class="dot" style="background:${chColor(c)}"></span>${esc(c.name)}</td><td colspan="4">No leads of its own. Adds ${ctl('global.abmUplift',g.abmUplift,0,30,1)} pts lead → opp to LinkedIn, Google search and events when ABM budget ≥ $k ${ctl('global.abmThreshold',g.abmThreshold,0,100,5)}</td><td><span class="pill assumed">Assumed</span></td></tr>`;
-      continue;
-    }
-    const name=c.custom?`<input type="text" data-p="chan.${c.id}.name" value="${esc(c.name)}">`:esc(c.name)+(c.entDeal?`<div class="small muted">Enterprise deals via ABM</div>`:'')+(c.commission?`<div class="small muted">${g.commission}% commission, paid from revenue</div>`:'');
-    h+=`<tr><td><span class="dot" style="background:${chColor(c)}"></span>${name}${c.custom?`<label class="small muted" style="display:block;margin-top:4px"><input type="checkbox" data-p="chan.${c.id}.abmBoost" ${c.abmBoost?'checked':''}> gets ABM uplift</label>`:''}</td>
-      <td>${ctl(`chan.${c.id}.cpl`,c.cpl,100,6000,50)}</td><td>${ctl(`chan.${c.id}.l2o`,c.l2o,0,100,1)}</td><td>${ctl(`chan.${c.id}.o2w`,c.o2w,0,100,1)}</td><td>${c.entDeal?ctl('global.entAcv',S.global.entAcv,50,250,5)+'<div class="small muted">Enterprise deal size, shared with the goal</div>':ctl(`chan.${c.id}.acv`,c.acv,10,150,1)}</td>
-      <td><span class="pill ${c.custom?'mine':'assumed'}">${c.custom?'Custom':'Assumed'}</span></td></tr>`;
-  }
-  document.getElementById('chanTable').innerHTML=h+'</tbody>';
+  const g=S.global,x=id=>budget('A',id)*1000;
+  const row=c=>{const name=c.custom?`<input type="text" data-p="chan.${c.id}.name" value="${esc(c.name)}">`:esc(c.name)+(c.entDeal?`<div class="small muted">Enterprise deals via ABM</div>`:'')+(c.commission?`<div class="small muted">${g.commission}% commission, paid from revenue</div>`:'');
+    return `<tr><td><span class="dot" style="background:${chColor(c)}"></span>${name}</td>
+      <td>${ctl(`chan.${c.id}.cpl`,c.cpl,100,6000,50)}</td><td>${ctl(`chan.${c.id}.l2o`,c.l2o,0,100,1)}</td><td>${ctl(`chan.${c.id}.o2w`,c.o2w,0,100,1)}</td><td>${c.entDeal?ctl('global.entAcv',S.global.entAcv,50,250,5):ctl(`chan.${c.id}.acv`,c.acv,10,150,1)}</td>
+      <td><span class="pill ${c.custom?'mine':'assumed'}">${c.custom?'Custom':'Assumed'}</span></td></tr>`;};
+  const tbl=cs=>cs.length?`<details class="more mt"><summary>Channels in this bet</summary><div class="tw"><table><thead><tr><th>Channel</th><th>Cost per qualified lead ($)</th><th>Lead → opp (%)</th><th>Opp → won (%)</th><th>ACV ($k)</th><th>Badge</th></tr></thead><tbody>${cs.map(row).join('')}</tbody></table></div></details>`:'';
+  const ch=ids=>S.channels.filter(c=>ids.includes(c.id));
+  const BETS=[
+    ['Partners','',k$(x('partners')),`${n0(g.shPt)}% of new qualified leads`,'Signal: 6 in 10 intros qualify',ch(['partners'])],
+    ['Experiential','events, dinners, direct mail',k$(x('events')+x('activations')),`${n0(g.shEx)}% of new qualified leads`,'Signal: 3 in 10 people we meet book a call',ch(['events','activations'])],
+    ['Digital','LinkedIn, Google, ChatGPT, Reddit, creators',k$(x('linkedin')+x('google')+x('chatgpt')+x('reddit')),`${n0(g.shDg)}% of new qualified leads`,'Signal: 1 in 4 top brands active by month 3',[...ch(['linkedin','google','chatgpt','reddit']),...S.channels.filter(c=>c.custom)]],
+    ['Tools &amp; held back','',`${k$(x('abm'))} + ${k$(num(g.aBuffer)*1000)}`,'No leads of its own',`ABM tools add ${n0(g.abmUplift)} pts lead → opp to LinkedIn, Google search and events once they get $${n0(g.abmThreshold)}k or more. ${k$(num(g.aRelease)*1000)} of the held-back money is released in H2 to events and partners.`,[]]];
+  document.getElementById('chanTable').innerHTML=`<p class="betnote">Budget is judged on cost per opportunity across all bets; per-channel numbers are early signals, not credit.</p>`+
+    BETS.map(([n,sub,sp,sh,sig,cs])=>`<div class="betrow"><div class="betrh"><b>${n}</b>${sub?`<span>${sub}</span>`:''}</div><div class="betrv"><b>${sp}</b><span>${sh}</span></div><p class="betrs">${sig}</p>${tbl(cs)}</div>`).join('');
 }
 function renderGlobals(){
-  document.getElementById('globals').innerHTML=GMETA.filter(m=>m.grid!==false).map(m=>`<div class="ginput"><div class="top"><div class="lab">${m.label}${m.unit?` <span class="muted" style="font-weight:400">(${m.unit})</span>`:''}</div><span class="pill ${m.badge.toLowerCase()}">${m.badge}</span></div>${ctl('global.'+m.k,S.global[m.k],m.min,m.max,m.step)}${m.note?`<div class="note">${m.note}</div>`:''}</div>`).join('');
+  const g=S.global,card=m=>`<div class="ginput"><div class="top"><div class="lab">${m.label}${m.unit?` <span class="muted" style="font-weight:400">(${m.unit})</span>`:''}</div><span class="pill ${m.badge.toLowerCase()}">${m.badge}</span></div>${ctl('global.'+m.k,S.global[m.k],m.min,m.max,m.step)}${m.note?`<div class="note">${m.note}</div>`:''}</div>`;
+  const BRIEF=['baseLeads','cycle','gm','paybackTarget','targetLogos','targetArr','commission','wbL2O'],KEY=['inboundLift','shPt','shEx','shDg'];
+  const by=k=>GMETA.find(m=>m.k===k),fixed=(lab,val,note)=>`<div class="ginput"><div class="top"><div class="lab">${lab}</div><span class="pill assumed">Assumed</span></div><b class="asv">${val}</b>${note?`<div class="note">${note}</div>`:''}</div>`;
+  const aeN=num(g.aesEU)+num(g.aesUS);
+  const key=fixed('AE capacity',`~${num(g.aeCap)} a quarter per AE`,`~${n0(aeN*4*num(g.aeCap))} a year for ${n0(aeN)} AEs. The middle of the brief's 4–5.`)
+    +fixed('Enterprise share of contracts',`${n0(g.ovEntSh)}%`,'Up from ~20% today. I check by Q2.')
+    +fixed('Win rates',`${n0(g.ovWinE)}% / ${n0(g.ovWinM)}%`,"Enterprise / mid-market. The two ends of the brief's 15–25%.")
+    +fixed('Deal size (ACV)',`$${n0(g.ovEntAcv)}k / $${n0(g.ovMmAcv)}k`,'Enterprise / mid-market.')
+    +card({...by('inboundLift'),note:'10–15% range; the model uses this.'})
+    +fixed('Share of new qualified leads by bet',`${n0(g.shPt)} / ${n0(g.shEx)} / ${n0(g.shDg)}%`,'Partners / experiential / digital.');
+  const HIDE=['sdrMin','sdrAgCost','isLeads'],mech=GMETA.filter(m=>m.grid!==false&&!BRIEF.includes(m.k)&&!KEY.includes(m.k)&&!HIDE.includes(m.k)).map(card).join('');
+  document.getElementById('globals').innerHTML=`<details class="more mt"><summary>From the brief</summary><div class="grid g4 mt">${BRIEF.map(by).filter(Boolean).map(m=>card({...m,badge:'Given'})).join('')}</div></details>
+    <details class="more mt" open><summary>My key assumptions</summary><div class="grid g4 mt">${key}</div></details>
+    <details class="more mt"><summary>Model mechanics</summary><div class="grid g4 mt">${mech}</div></details>`;
 }
 function renderTabs(){
   document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===view?'true':'false'));
@@ -2908,7 +2923,7 @@ function update(){
   listify();
 }
 // assumptions are listed, not edited: inputs become plain values
-function listify(){['s4','chanTable','globals'].forEach(id=>{const el=document.getElementById(id);if(!el)return;el.querySelectorAll('input,select').forEach(i=>{const b=document.createElement('b');b.className='asv';b.textContent=i.tagName==='SELECT'?((i.options[i.selectedIndex]||{}).text||''):i.type==='checkbox'?(i.checked?'Yes':'No'):i.value;i.replaceWith(b);});});}
+function listify(){['s4','chanTable','globals'].forEach(id=>{const el=document.getElementById(id);if(!el)return;el.querySelectorAll('input[type=range]').forEach(i=>i.parentNode.removeChild(i));el.querySelectorAll('input,select').forEach(i=>{const b=document.createElement('b');b.className='asv';b.textContent=i.tagName==='SELECT'?((i.options[i.selectedIndex]||{}).text||''):i.type==='checkbox'?(i.checked?'Yes':'No'):i.value;i.replaceWith(b);});});}
 
 /* ---------- 90-day timeline ---------- */
 const TL=[
