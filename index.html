@@ -2603,7 +2603,7 @@ function renderAnswer(R){
        ${tile('fx','+ Hand-off fix, month 1',s1.closes,dl(s1.closes,s0.closes),'Free. Hot leads reach an AE fast, so fewer go cold')}
        ${tile('fx','+ EMEA AE, from Q2',s2.closes,dl(s2.closes,s1.closes),'Ready when AEs fill up in H2')}
        ${tile('fx','+ 2 SDRs, from Q3',s3.closes,dl(s3.closes,s2.closes),`Mostly 2028: ~${n0((s3.carryBy||{}).is||0)} more deals close next year`)}
-       ${tile('fx',"+ Plan A's channel mix",gA.closes,dl(gA.closes,s3.closes),`More from events and partners, which close better (assumed)`)}
+       ${tile('fx',"+ Plan A's marketing mix",gA.closes,dl(gA.closes,s3.closes),`More from events and partners, which close better (assumed)`)}
        ${tile('brend','Plan A · 2027',gA.closes,null,`<b>${M(gA.closes*av)} new ARR.</b> Goal: ${n0(D.tg)}`)}</div>
        <p class="brn">The baseline already counts ~${n0(nwB)} from new leads, so <b>~${n0(gapL)} logos, ${M(gapL*av)}</b> are left. Each step adds only its own logos. The last steps assume events and partners close better than paid (without it ~${n0(gA0.closes)}), and ${k$(num(g.aRelease)*1000)} of held-back money released in H2. Q4 leads mostly close in 2028, so the last logo is a little generous.</p>`;
      ['brG','brD','brM'].forEach(id=>{const x=document.getElementById(id);if(x)x.innerHTML=window.__bridgeHTML;});
@@ -2698,7 +2698,7 @@ function renderAnswer(R){
    const mqlM=(D2.inQL+D2.newQL)/12;
    const coldM=cold/12,cold0=D0.unscreened/12;document.getElementById('dgSub').innerHTML=`Marketing delivers <b>${f((D0.inQL+D0.newQL)/12)} qualified leads a month</b>. I assume AEs take ${f(D0.qualCap)} first meetings. AE capacity ${f(D0.ceiling)} a year; ${f(D0.closes)} close in the baseline.`;
    {const recL=goalPlanV(R,sc,{...LV0,...PU,lvHO:true,lvIS:true,lvISfrom:3,lvAEfrom:2,lvAE:true}).closes;
-    document.getElementById('dgLand').innerHTML=`<b>~${n0((window.__brNums||{}).base||D0.closes)}</b> in the baseline → <b>~${(window.__brNums||{}).endT||n0(recL)}</b> with the three fixes and Plan A's channels.${anyOn0?` <span class="muted">With ${onNames0.join(', ')}: ${f(D2.closes)}.</span>`:''}`;
+    document.getElementById('dgLand').innerHTML=`<b>~${n0((window.__brNums||{}).base||D0.closes)}</b> with the brief's $310k (today ~${n0(b0*12*num(g.baseL2O)/100*num(g.baseO2W)/100)}) → <b>~${(window.__brNums||{}).endT||n0(recL)}</b> with Plan A: the three fixes below, plus ${k$((totalBudget('A')+num(g.aBuffer))*1000)} of marketing in my mix.`;
     document.getElementById('dgAcc').innerHTML=``;}
    {const W=window.__wb,ex=document.getElementById('ex');if(W&&ex){
      const tdy=b0*12*num(g.baseL2O)/100*num(g.baseO2W)/100,cap=D0.ceiling,T=W.T,lim=Math.min(cap,T),room=Math.max(0,Math.round(lim)-Math.round(tdy)),past=Math.max(0,Math.round(T)-Math.round(lim)),gap=Math.max(0,Math.round(T)-Math.round(tdy));
